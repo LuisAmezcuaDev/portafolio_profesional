@@ -1,6 +1,7 @@
 import { ArrowRight, Check } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { services } from "@/config/content";
+import { servicePath } from "@/config/routes";
 import type { Locale } from "@/i18n/routing";
 import { cn, whatsappOrContact } from "@/lib/utils";
 import type { ServiceId } from "@/types";
@@ -49,7 +50,9 @@ export async function Services({ locale }: { locale: Locale }) {
                       id={`service-${id}`}
                       className={cn("mt-6 font-bold text-balance text-ice", featured ? "text-2xl sm:text-3xl" : "text-xl sm:text-2xl")}
                     >
-                      {t(`items.${id}.title`)}
+                      <a href={servicePath(locale, id)} className="transition-colors hover:text-accent">
+                        {t(`items.${id}.title`)}
+                      </a>
                     </h3>
                     <p className="mt-2 text-sm font-medium text-accent">{t(`items.${id}.tech`)}</p>
 
@@ -66,16 +69,24 @@ export async function Services({ locale }: { locale: Locale }) {
                     ) : null}
 
                     {featured ? (
+                      <div className="mt-8 hidden flex-wrap items-center gap-x-6 gap-y-3 lg:flex">
                       <ButtonLink
                         href={cta.href}
                         external={cta.external}
                         newTabLabel={tCommon("opensInNewTab")}
-                        className="mt-8 hidden w-fit lg:inline-flex"
+                        className="w-fit"
                         icon={<ArrowRight size={16} aria-hidden="true" className="transition-transform group-hover:translate-x-0.5" />}
                         iconPosition="end"
                       >
                         {t(`items.${id}.cta`)}
                       </ButtonLink>
+                      <a
+                        href={servicePath(locale, id)}
+                        className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-ice transition-colors hover:text-accent"
+                      >
+                        {t("viewDetails")}
+                      </a>
+                      </div>
                     ) : null}
                   </div>
 
@@ -103,7 +114,7 @@ export async function Services({ locale }: { locale: Locale }) {
                       </div>
                     ) : null}
 
-                    <div className={cn("mt-auto pt-8", featured && "lg:hidden")}>
+                    <div className={cn("mt-auto flex flex-col gap-3 pt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6", featured && "lg:hidden")}>
                       <ButtonLink
                         href={cta.href}
                         external={cta.external}
@@ -115,6 +126,12 @@ export async function Services({ locale }: { locale: Locale }) {
                       >
                         {t(`items.${id}.cta`)}
                       </ButtonLink>
+                      <a
+                        href={servicePath(locale, id)}
+                        className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-ice transition-colors hover:text-accent"
+                      >
+                        {t("viewDetails")}
+                      </a>
                     </div>
                   </div>
                 </article>

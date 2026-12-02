@@ -1,7 +1,8 @@
 "use client";
 
 import type { MouseEvent } from "react";
-import { usePathname, useRouter } from "next/navigation";
+import { useRouter } from "next/navigation";
+import { alternatePath, homePath } from "@/config/routes";
 import { routing, type Locale } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 
@@ -15,7 +16,7 @@ interface LocaleSwitcherProps {
 
 const NAV_OFFSET = 120;
 
-/** Sección visible en este momento (para conservarla al cambiar de idioma). */
+/** Sección visible en este momento (solo en la página de inicio, para conservarla al cambiar de idioma). */
 function currentSectionHash(): string {
   if (window.location.hash) return window.location.hash;
   const sections = Array.from(document.querySelectorAll<HTMLElement>("main section[id]"));
@@ -28,13 +29,12 @@ function currentSectionHash(): string {
 
 /**
  * Selector ES | EN.
- * Funciona sin JavaScript como enlace normal; con JavaScript conserva la sección actual (#hash).
- * Al navegar, el layout de [locale] se vuelve a renderizar y actualiza <html lang>, textos y metadatos.
+ * Sin JavaScript lleva al inicio del otro idioma. Con JavaScript traduce la URL actual,
+ * incluidos los slugs (/es/servicios/tiendas-en-linea → /en/services/online-stores),
+ * y en la página de inicio conserva la sección visible (#hash).
  */
 export function LocaleSwitcher({ currentLocale, groupLabel, localeLabels, className }: LocaleSwitcherProps) {
-  const pathname = usePathname();
   const router = useRouter();
-  const rest = pathname.replace(new RegExp(`^/(${routing.locales.join("|")})(?=/|$)`), "");
 
   function handleClick(event: MouseEvent<HTMLAnchorElement>, target: Locale) {
     if (target === currentLocale) {
@@ -43,7 +43,9 @@ export function LocaleSwitcher({ currentLocale, groupLabel, localeLabels, classN
     }
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
     event.preventDefault();
-    router.push(`/${target}${rest}${currentSectionHash()}`);
+    const destination = alternatePath(window.location.pathname, target);
+    const hash = destination === homePath(target) ? currentSectionHash() : "";
+    router.push(`${destination}${hash}`);
   }
 
   return (
@@ -58,7 +60,7 @@ export function LocaleSwitcher({ currentLocale, groupLabel, localeLabels, classN
               </span>
             ) : null}
             <a
-              href={`/${locale}${rest}`}
+              href={homePath(locale)}
               hrefLang={locale}
               lang={locale}
               aria-label={localeLabels[locale]}

@@ -1,17 +1,37 @@
 import type { MetadataRoute } from "next";
-import { siteConfig } from "@/config/site";
-import { routing } from "@/i18n/routing";
-import { languageAlternates } from "@/lib/seo";
+import { projects, services } from "@/config/content";
+import { homePath, pathsFor, projectPath, projectsPath, servicePath } from "@/config/routes";
+import { routing, type Locale } from "@/i18n/routing";
+import { absoluteUrl, languageAlternates } from "@/lib/seo";
 
-/** sitemap.xml con cada versión lingüística y sus alternativas hreflang. */
+type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>;
+
+/** sitemap.xml con cada página en cada idioma y sus alternativas hreflang. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
 
-  return routing.locales.map((locale) => ({
-    url: `${siteConfig.url}/${locale}`,
-    lastModified,
-    changeFrequency: "monthly",
-    priority: locale === routing.defaultLocale ? 1 : 0.9,
-    alternates: { languages: languageAlternates() },
-  }));
+  const pages: Array<{ paths: Record<Locale, string>; priority: number; changeFrequency: ChangeFrequency }> = [
+    { paths: pathsFor(homePath), priority: 1, changeFrequency: "monthly" },
+    ...services.map(({ id }) => ({
+      paths: pathsFor((locale) => servicePath(locale, id)),
+      priority: 0.9,
+      changeFrequency: "monthly" as const,
+    })),
+    { paths: pathsFor(projectsPath), priority: 0.8, changeFrequency: "monthly" },
+    ...projects.map(({ id }) => ({
+      paths: pathsFor((locale) => projectPath(locale, id)),
+      priority: 0.7,
+      changeFrequency: "monthly" as const,
+    })),
+  ];
+
+  return pages.flatMap(({ paths, priority, changeFrequency }) =>
+    routing.locales.map((locale) => ({
+      url: absoluteUrl(paths[locale]),
+      lastModified,
+      changeFrequency,
+      priority: locale === routing.defaultLocale ? priority : Math.round((priority - 0.1) * 10) / 10,
+      alternates: { languages: languageAlternates(paths) },
+    })),
+  );
 }

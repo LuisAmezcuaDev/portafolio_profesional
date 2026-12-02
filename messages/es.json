@@ -12,7 +12,9 @@
   "Common": {
     "skipToContent": "Saltar al contenido",
     "opensInNewTab": "se abre en una pestaña nueva",
-    "brandHome": "AMEVAR, ir al inicio"
+    "brandHome": "AMEVAR, ir al inicio",
+    "breadcrumbLabel": "Ruta de navegación",
+    "home": "Inicio"
   },
   "Nav": {
     "label": "Navegación principal",
@@ -38,7 +40,11 @@
     "ctaPrimary": "Contactar por WhatsApp",
     "ctaSecondary": "Ver proyectos y servicios",
     "whatsappMessage": "Hola Luis, vi tu sitio amevar.com y me gustaría platicar sobre un proyecto.",
-    "highlights": ["Sitios web y tiendas en línea", "SEO técnico", "Aplicaciones a medida"]
+    "highlights": [
+      "Sitios web y tiendas en línea",
+      "SEO técnico",
+      "Aplicaciones a medida"
+    ]
   },
   "About": {
     "eyebrow": "Perfil",
@@ -46,16 +52,29 @@
     "subtitle": "Desarrollo de software con criterio comercial y enfoque en posicionamiento.",
     "profileTitle": "Perfil profesional",
     "profile": [
-      "Soy pasante de Ingeniería en Tecnologías de la Información y Comunicaciones y trabajo en el punto donde se cruzan el desarrollo de software y el posicionamiento en buscadores. Construyo sitios y aplicaciones web pensando desde el primer día en cómo los va a encontrar Google y en cómo van a convertir visitas en clientes.",
+      "Estudié Ingeniería en Tecnologías de la Información y Comunicaciones y trabajo en el punto donde se cruzan el desarrollo de software y el posicionamiento en buscadores. Construyo sitios y aplicaciones web pensando desde el primer día en cómo los va a encontrar Google y en cómo van a convertir visitas en clientes.",
       "Desde hace aproximadamente un año trabajo de forma práctica en consultoría SEO, auditoría técnica de sitios web y creación de contenido digital. He participado en la gestión de estrategias SEO para proyectos comerciales de una empresa fundada por colegas de carrera, donde aprendí a detectar problemas técnicos, priorizar lo que más impacto tiene y dar seguimiento al rendimiento.",
       "Desde la universidad desarrollo plantillas web enfocadas en SEO, proyectos independientes y prototipos funcionales. Me gusta resolver problemas reales con soluciones claras, bien estructuradas y fáciles de mantener, y sigo aprendiendo con cada proyecto."
     ],
-    "pillars": ["Desarrollo de software", "SEO técnico", "Perspectiva comercial"],
+    "pillars": [
+      "Desarrollo de software",
+      "SEO técnico",
+      "Perspectiva comercial"
+    ],
     "factsTitle": "Datos rápidos",
     "facts": {
-      "education": { "label": "Formación", "value": "Pasante de Ingeniería en TIC" },
-      "experience": { "label": "Experiencia", "value": "+1 año en SEO Técnico y Desarrollo Web" },
-      "mode": { "label": "Modalidad", "value": "100% Remoto" }
+      "education": {
+        "label": "Formación",
+        "value": "Ingeniería en TIC"
+      },
+      "experience": {
+        "label": "Experiencia",
+        "value": "+1 año en SEO Técnico y Desarrollo Web"
+      },
+      "mode": {
+        "label": "Modalidad",
+        "value": "100% Remoto"
+      }
     }
   },
   "Services": {
@@ -85,7 +104,37 @@
         "priceNote": "Precio de referencia. El monto final depende del alcance y los requerimientos de tu proyecto.",
         "modes": [],
         "cta": "Solicitar cotización",
-        "whatsappMessage": "Hola Luis, me interesa cotizar un sitio web o tienda en línea con WordPress y WooCommerce."
+        "whatsappMessage": "Hola Luis, me interesa cotizar un sitio web o tienda en línea con WordPress y WooCommerce.",
+        "metaTitle": "Desarrollo de Tiendas en Línea con WordPress y WooCommerce | AMEVAR",
+        "metaDescription": "Diseño y desarrollo de páginas web y tiendas en línea con WordPress y WooCommerce para emprendedores y pymes en México. Paquete inicial desde $7,500 MXN.",
+        "headline": "Desarrollo de páginas web y tiendas en línea con WordPress y WooCommerce",
+        "intro": [
+          "Si vendes productos o servicios y todavía dependes solo de redes sociales o de mensajes para cerrar cada venta, una tienda en línea te da un espacio propio donde tus clientes conocen tu catálogo y compran a cualquier hora.",
+          "Construyo sitios con WordPress y WooCommerce: diseño a medida y responsivo, carrito de compras, pasarelas de pago y una base técnica optimizada para cargar rápido y posicionarse en Google. Al final te enseño a administrarlo para que puedas actualizar tus productos sin depender de nadie."
+        ],
+        "problems": [
+          "Vender en Internet con un catálogo propio y no solo por redes sociales",
+          "Recibir pagos en línea de forma ordenada",
+          "Tener un sitio rápido que Google pueda entender y posicionar"
+        ],
+        "process": [
+          {
+            "title": "Diagnóstico",
+            "text": "Platicamos sobre tu negocio, tus productos y lo que necesitas que haga el sitio."
+          },
+          {
+            "title": "Propuesta",
+            "text": "Defino el alcance, los entregables y la inversión de acuerdo con tus requerimientos."
+          },
+          {
+            "title": "Desarrollo",
+            "text": "Diseño y construyo el sitio, configuro la tienda y cargo el catálogo inicial."
+          },
+          {
+            "title": "Entrega y capacitación",
+            "text": "Reviso velocidad y funcionamiento, publico el sitio y te capacito para administrarlo."
+          }
+        ]
       },
       "seo": {
         "title": "Consultoría y Auditoría SEO",
@@ -104,9 +153,42 @@
         ],
         "price": "",
         "priceNote": "",
-        "modes": ["Auditoría única", "Plan mensual de seguimiento según objetivos"],
+        "modes": [
+          "Auditoría única",
+          "Plan mensual de seguimiento según objetivos"
+        ],
         "cta": "Solicitar auditoría SEO",
-        "whatsappMessage": "Hola Luis, me interesa una auditoría SEO para mi sitio web."
+        "whatsappMessage": "Hola Luis, me interesa una auditoría SEO para mi sitio web.",
+        "metaTitle": "Auditoría y Consultoría SEO para Negocios | AMEVAR",
+        "metaDescription": "Auditoría SEO técnica y de contenidos, investigación de palabras clave y optimización On-Page con Rank Math, Search Console y GA4 para mejorar tu visibilidad en Google.",
+        "headline": "Consultoría y auditoría SEO para mejorar tu visibilidad en Google",
+        "intro": [
+          "Tener un sitio web no garantiza que tus clientes te encuentren. Si tu página no aparece en Google cuando buscan lo que ofreces, esas visitas terminan con la competencia.",
+          "Reviso tu sitio a nivel técnico y de contenidos, identifico qué frena su posicionamiento y te entrego un reporte claro con hallazgos y recomendaciones priorizadas. También configuro las herramientas de medición para que sepas qué está funcionando."
+        ],
+        "problems": [
+          "Aparecer en Google cuando tus clientes buscan lo que vendes",
+          "Detectar los errores técnicos que frenan el posicionamiento",
+          "Medir visitas y resultados con Search Console y Google Analytics 4"
+        ],
+        "process": [
+          {
+            "title": "Auditoría inicial",
+            "text": "Analizo la estructura técnica, el contenido y la situación actual de tu sitio en Google."
+          },
+          {
+            "title": "Investigación",
+            "text": "Identifico las palabras clave con las que te buscan tus clientes."
+          },
+          {
+            "title": "Optimización",
+            "text": "Aplico mejoras On-Page, de estructura semántica y de configuración con Rank Math."
+          },
+          {
+            "title": "Medición y seguimiento",
+            "text": "Configuro Search Console y GA4, y te entrego un reporte con hallazgos y siguientes pasos."
+          }
+        ]
       },
       "apps": {
         "title": "Desarrollo de Aplicaciones Web a Medida",
@@ -122,11 +204,54 @@
         ],
         "price": "",
         "priceNote": "",
-        "modes": ["Cotización personalizada según alcance y complejidad"],
+        "modes": [
+          "Cotización personalizada según alcance y complejidad"
+        ],
         "cta": "Consultar proyecto",
-        "whatsappMessage": "Hola Luis, quiero platicar sobre una aplicación web a medida."
+        "whatsappMessage": "Hola Luis, quiero platicar sobre una aplicación web a medida.",
+        "metaTitle": "Desarrollo de Aplicaciones Web a Medida con Next.js y Django | AMEVAR",
+        "metaDescription": "Desarrollo de aplicaciones web a medida, paneles administrativos, automatización de procesos y MVPs con Next.js y Django, desplegados en la nube.",
+        "headline": "Desarrollo de aplicaciones web a medida con Next.js y Django",
+        "intro": [
+          "Cuando una plantilla o un plugin ya no alcanzan, necesitas una aplicación construida para tu forma de trabajar: con tu propia lógica, tus datos y tus procesos.",
+          "Desarrollo aplicaciones web completas, del frontend al backend, con Next.js y Django. Diseño la base de datos, integro las APIs que necesites y despliego el proyecto en la nube con Railway o Render, con control de versiones en Git y GitHub desde el primer día."
+        ],
+        "problems": [
+          "Automatizar procesos que hoy se hacen a mano o en hojas de cálculo",
+          "Contar con un panel administrativo a la medida de tu operación",
+          "Validar una idea con un MVP funcional antes de invertir de más"
+        ],
+        "process": [
+          {
+            "title": "Definición",
+            "text": "Entendemos el problema, a los usuarios y las funciones indispensables."
+          },
+          {
+            "title": "Arquitectura",
+            "text": "Diseño la base de datos, las integraciones y la estructura de la aplicación."
+          },
+          {
+            "title": "Desarrollo por etapas",
+            "text": "Construyo por partes y comparto avances para validar cada una."
+          },
+          {
+            "title": "Despliegue",
+            "text": "Publico la aplicación en la nube y documento lo necesario para darle continuidad."
+          }
+        ]
       }
-    }
+    },
+    "viewDetails": "Ver detalles del servicio",
+    "problemsTitle": "Qué resuelve",
+    "includesTitle": "Qué incluye",
+    "investmentTitle": "Inversión y modalidad",
+    "processTitle": "Cómo trabajamos",
+    "relatedProjectsTitle": "Proyectos relacionados",
+    "otherServicesTitle": "Otros servicios",
+    "ctaTitle": "¿Listo para empezar?",
+    "ctaText": "Cuéntame sobre tu negocio y te preparo una propuesta de acuerdo con tus objetivos.",
+    "remoteNote": "Trabajo 100% remoto con clientes en México y otros países.",
+    "idealTitle": "Para quién es"
   },
   "Projects": {
     "eyebrow": "Portafolio",
@@ -137,12 +262,11 @@
     "toolsLabel": "Herramientas",
     "demoLabel": "Ver demostración",
     "imagePending": "Capturas disponibles próximamente",
-    "note": "Las capturas y enlaces de demostración se publican conforme cada proyecto está listo para mostrarse.",
+    "note": "Las capturas de cada proyecto se publican conforme está listo para mostrarse.",
     "status": {
-      "active": "En desarrollo activo",
-      "case": "Caso SEO · 1 año",
-      "mvp": "Prototipo / MVP",
-      "web": "Desarrollo Web"
+      "completed": "Completo",
+      "prototype": "Prototipo",
+      "in-progress": "En proceso"
     },
     "items": {
       "fitness": {
@@ -168,8 +292,42 @@
         "description": "Desarrollo de estructuras web ligeras enfocadas en velocidad de carga, organización semántica y posicionamiento orgánico.",
         "challenge": "Da a cada sitio una base rápida y semántica, lista para posicionarse desde su publicación.",
         "imageAlt": "Captura de una plantilla web optimizada para SEO"
+      },
+      "weather": {
+        "title": "App de Registro y Consulta del Clima",
+        "description": "Aplicación desarrollada en Kotlin para registrar el clima y consultar datos meteorológicos a partir de las APIs de Open-Meteo y CONAGUA.",
+        "challenge": "Reúne en una sola app el registro de las condiciones del clima y la consulta de datos meteorológicos de fuentes abiertas.",
+        "imageAlt": "Captura de la app de registro y consulta del clima"
       }
-    }
+    },
+    "category": {
+      "webApp": "Aplicación web",
+      "seoCase": "Caso SEO · 1 año",
+      "web": "Desarrollo web",
+      "kotlinApp": "App en Kotlin"
+    },
+    "viewProject": "Ver proyecto",
+    "viewAll": "Ver más proyectos",
+    "indexMetaTitle": "Proyectos de Desarrollo Web, SEO y Aplicaciones | AMEVAR",
+    "indexMetaDescription": "Portafolio de Luis Antonio Amezcua Vargas: aplicaciones web con Django, una app en Kotlin, plantillas web optimizadas para SEO y gestión SEO de proyectos comerciales.",
+    "indexTitle": "Proyectos",
+    "indexSubtitle": "Aplicaciones, sitios y trabajo de SEO que he desarrollado. Cada proyecto indica su estatus real: completo, prototipo o en proceso.",
+    "statusLabel": "Estatus",
+    "descriptionLabel": "Descripción",
+    "githubLabel": "Código fuente",
+    "githubRepo": "Ver repositorio en GitHub",
+    "githubProfile": "Ver mi perfil de GitHub",
+    "githubPrivate": "Proyecto realizado para un cliente. El código y los datos no son públicos.",
+    "screenshotsLabel": "Capturas de pantalla",
+    "screenshotsPending": "Las capturas de este proyecto se publicarán próximamente.",
+    "screenshotAlt": "{title}, captura {number}",
+    "ctaTitle": "¿Necesitas algo similar para tu negocio?",
+    "ctaText": "Cuéntame tu idea y revisamos juntos cómo llevarla a cabo.",
+    "ctaButton": "Platicar mi proyecto",
+    "ctaWhatsapp": "Hola Luis, vi el proyecto \"{title}\" en amevar.com y me interesa algo similar.",
+    "relatedServiceLabel": "Servicio relacionado",
+    "otherProjects": "Otros proyectos",
+    "metaTitle": "{title} | Proyecto de AMEVAR"
   },
   "Stack": {
     "eyebrow": "Tecnología",
@@ -216,7 +374,9 @@
     "navTitle": "Navegación",
     "socialTitle": "Contacto",
     "copyright": "© {year} Luis Antonio Amezcua Vargas - amevar.com",
-    "backToTop": "Volver arriba"
+    "backToTop": "Volver arriba",
+    "servicesTitle": "Servicios",
+    "projectsLink": "Todos los proyectos"
   },
   "NotFound": {
     "code": "404",

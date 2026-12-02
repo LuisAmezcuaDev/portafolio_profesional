@@ -12,7 +12,9 @@
   "Common": {
     "skipToContent": "Skip to content",
     "opensInNewTab": "opens in a new tab",
-    "brandHome": "AMEVAR, go to homepage"
+    "brandHome": "AMEVAR, go to homepage",
+    "breadcrumbLabel": "Breadcrumb",
+    "home": "Home"
   },
   "Nav": {
     "label": "Main navigation",
@@ -38,7 +40,11 @@
     "ctaPrimary": "Message me on WhatsApp",
     "ctaSecondary": "See projects and services",
     "whatsappMessage": "Hi Luis, I found your website amevar.com and I'd like to talk about a project.",
-    "highlights": ["Websites and online stores", "Technical SEO", "Custom applications"]
+    "highlights": [
+      "Websites and online stores",
+      "Technical SEO",
+      "Custom applications"
+    ]
   },
   "About": {
     "eyebrow": "Profile",
@@ -46,16 +52,29 @@
     "subtitle": "Software development with business sense and a focus on search visibility.",
     "profileTitle": "Professional profile",
     "profile": [
-      "I am an Information and Communication Technologies Engineering graduate (degree in progress) working where software development and search engine optimization meet. I build websites and web applications thinking from day one about how Google will find them and how they will turn visitors into customers.",
+      "I studied Information and Communication Technologies Engineering and work where software development and search engine optimization meet. I build websites and web applications thinking from day one about how Google will find them and how they will turn visitors into customers.",
       "For about a year I have worked hands-on in SEO consulting, technical website audits and digital content creation. I have helped manage SEO strategies for commercial projects at a company founded by fellow engineering classmates, where I learned to spot technical issues, prioritize what has the most impact and track performance over time.",
       "Since university I have been building SEO-focused web templates, independent projects and working prototypes. I enjoy solving real problems with clear, well-structured solutions that are easy to maintain, and I keep learning with every project."
     ],
-    "pillars": ["Software development", "Technical SEO", "Business perspective"],
+    "pillars": [
+      "Software development",
+      "Technical SEO",
+      "Business perspective"
+    ],
     "factsTitle": "Quick facts",
     "facts": {
-      "education": { "label": "Education", "value": "ICT Engineering graduate (degree in progress)" },
-      "experience": { "label": "Experience", "value": "1+ year in Technical SEO and Web Development" },
-      "mode": { "label": "Work mode", "value": "100% Remote" }
+      "education": {
+        "label": "Education",
+        "value": "ICT Engineering"
+      },
+      "experience": {
+        "label": "Experience",
+        "value": "1+ year in Technical SEO and Web Development"
+      },
+      "mode": {
+        "label": "Work mode",
+        "value": "100% Remote"
+      }
     }
   },
   "Services": {
@@ -85,7 +104,37 @@
         "priceNote": "Reference price. The final amount depends on the scope and requirements of your project.",
         "modes": [],
         "cta": "Request a quote",
-        "whatsappMessage": "Hi Luis, I'd like a quote for a WordPress and WooCommerce website or online store."
+        "whatsappMessage": "Hi Luis, I'd like a quote for a WordPress and WooCommerce website or online store.",
+        "metaTitle": "WordPress and WooCommerce Online Store Development | AMEVAR",
+        "metaDescription": "Design and development of websites and online stores with WordPress and WooCommerce for entrepreneurs and small businesses. Starter package from $7,500 MXN.",
+        "headline": "Website and online store development with WordPress and WooCommerce",
+        "intro": [
+          "If you sell products or services and still rely only on social media or direct messages to close every sale, an online store gives you a space of your own where customers can browse your catalog and buy at any time.",
+          "I build sites with WordPress and WooCommerce: custom responsive design, shopping cart, payment gateways and a technical foundation optimized to load fast and rank on Google. At the end I show you how to manage it so you can update your products without depending on anyone."
+        ],
+        "problems": [
+          "Selling online with your own catalog, not only through social media",
+          "Accepting online payments in an organized way",
+          "Having a fast website that Google can understand and rank"
+        ],
+        "process": [
+          {
+            "title": "Discovery",
+            "text": "We talk about your business, your products and what you need the site to do."
+          },
+          {
+            "title": "Proposal",
+            "text": "I define the scope, deliverables and investment based on your requirements."
+          },
+          {
+            "title": "Development",
+            "text": "I design and build the site, set up the store and upload the initial catalog."
+          },
+          {
+            "title": "Launch and training",
+            "text": "I check speed and functionality, publish the site and train you to manage it."
+          }
+        ]
       },
       "seo": {
         "title": "SEO Consulting and Audits",
@@ -104,9 +153,42 @@
         ],
         "price": "",
         "priceNote": "",
-        "modes": ["One-time audit", "Monthly follow-up plan based on your goals"],
+        "modes": [
+          "One-time audit",
+          "Monthly follow-up plan based on your goals"
+        ],
         "cta": "Request an SEO audit",
-        "whatsappMessage": "Hi Luis, I'm interested in an SEO audit for my website."
+        "whatsappMessage": "Hi Luis, I'm interested in an SEO audit for my website.",
+        "metaTitle": "SEO Audits and Consulting for Businesses | AMEVAR",
+        "metaDescription": "Technical and content SEO audits, keyword research and On-Page optimization with Rank Math, Search Console and GA4 to improve your visibility on Google.",
+        "headline": "SEO consulting and audits to improve your visibility on Google",
+        "intro": [
+          "Having a website does not guarantee that customers will find you. If your site does not show up on Google when people search for what you offer, those visits go to your competitors.",
+          "I review your site at a technical and content level, identify what is holding back its rankings and deliver a clear report with prioritized findings and recommendations. I also set up measurement tools so you know what is working."
+        ],
+        "problems": [
+          "Showing up on Google when customers search for what you sell",
+          "Finding the technical issues that hold back your rankings",
+          "Measuring traffic and results with Search Console and Google Analytics 4"
+        ],
+        "process": [
+          {
+            "title": "Initial audit",
+            "text": "I analyze the technical structure, the content and how your site currently performs on Google."
+          },
+          {
+            "title": "Research",
+            "text": "I identify the keywords your customers use to find businesses like yours."
+          },
+          {
+            "title": "Optimization",
+            "text": "I apply On-Page, semantic structure and Rank Math configuration improvements."
+          },
+          {
+            "title": "Measurement and follow-up",
+            "text": "I set up Search Console and GA4 and deliver a report with findings and next steps."
+          }
+        ]
       },
       "apps": {
         "title": "Custom Web Application Development",
@@ -122,11 +204,54 @@
         ],
         "price": "",
         "priceNote": "",
-        "modes": ["Custom quote based on scope and complexity"],
+        "modes": [
+          "Custom quote based on scope and complexity"
+        ],
         "cta": "Discuss your project",
-        "whatsappMessage": "Hi Luis, I'd like to talk about a custom web application."
+        "whatsappMessage": "Hi Luis, I'd like to talk about a custom web application.",
+        "metaTitle": "Custom Web Application Development with Next.js and Django | AMEVAR",
+        "metaDescription": "Custom web applications, admin dashboards, process automation and MVPs built with Next.js and Django and deployed to the cloud.",
+        "headline": "Custom web application development with Next.js and Django",
+        "intro": [
+          "When a template or a plugin is no longer enough, you need an application built around the way you work: with your own logic, your data and your processes.",
+          "I develop complete web applications, from frontend to backend, with Next.js and Django. I design the database, integrate the APIs you need and deploy the project to the cloud on Railway or Render, with version control in Git and GitHub from day one."
+        ],
+        "problems": [
+          "Automating processes that are done by hand or in spreadsheets today",
+          "Having an admin dashboard tailored to your operation",
+          "Validating an idea with a working MVP before overinvesting"
+        ],
+        "process": [
+          {
+            "title": "Definition",
+            "text": "We understand the problem, the users and the essential features."
+          },
+          {
+            "title": "Architecture",
+            "text": "I design the database, integrations and application structure."
+          },
+          {
+            "title": "Iterative development",
+            "text": "I build in stages and share progress so each part can be validated."
+          },
+          {
+            "title": "Deployment",
+            "text": "I publish the application to the cloud and document what is needed to keep it going."
+          }
+        ]
       }
-    }
+    },
+    "viewDetails": "View service details",
+    "problemsTitle": "What it solves",
+    "includesTitle": "What's included",
+    "investmentTitle": "Investment and engagement",
+    "processTitle": "How we work",
+    "relatedProjectsTitle": "Related projects",
+    "otherServicesTitle": "Other services",
+    "ctaTitle": "Ready to get started?",
+    "ctaText": "Tell me about your business and I will put together a proposal based on your goals.",
+    "remoteNote": "I work 100% remotely with clients in Mexico and abroad.",
+    "idealTitle": "Who it's for"
   },
   "Projects": {
     "eyebrow": "Portfolio",
@@ -137,12 +262,11 @@
     "toolsLabel": "Tools",
     "demoLabel": "View demo",
     "imagePending": "Screenshots coming soon",
-    "note": "Screenshots and demo links are published as each project becomes ready to show.",
+    "note": "Screenshots of each project are published as it becomes ready to show.",
     "status": {
-      "active": "In active development",
-      "case": "SEO case · 1 year",
-      "mvp": "Prototype / MVP",
-      "web": "Web Development"
+      "completed": "Completed",
+      "prototype": "Prototype",
+      "in-progress": "In progress"
     },
     "items": {
       "fitness": {
@@ -168,8 +292,42 @@
         "description": "Lightweight web structures built for fast loading, semantic organization and organic search visibility.",
         "challenge": "Gives every site a fast, semantic foundation that is ready to rank from launch.",
         "imageAlt": "Screenshot of an SEO-optimized web template"
+      },
+      "weather": {
+        "title": "Weather Logging and Lookup App",
+        "description": "App built in Kotlin to log weather conditions and look up meteorological data from the Open-Meteo and CONAGUA APIs.",
+        "challenge": "Brings weather logging and the lookup of open meteorological data together in a single app.",
+        "imageAlt": "Screenshot of the weather logging and lookup app"
       }
-    }
+    },
+    "category": {
+      "webApp": "Web application",
+      "seoCase": "SEO case · 1 year",
+      "web": "Web development",
+      "kotlinApp": "Kotlin app"
+    },
+    "viewProject": "View project",
+    "viewAll": "See more projects",
+    "indexMetaTitle": "Web Development, SEO and Application Projects | AMEVAR",
+    "indexMetaDescription": "Portfolio of Luis Antonio Amezcua Vargas: Django web applications, a Kotlin app, SEO-optimized web templates and SEO management for commercial projects.",
+    "indexTitle": "Projects",
+    "indexSubtitle": "Applications, websites and SEO work I have built. Each project shows its real status: completed, prototype or in progress.",
+    "statusLabel": "Status",
+    "descriptionLabel": "Description",
+    "githubLabel": "Source code",
+    "githubRepo": "View repository on GitHub",
+    "githubProfile": "View my GitHub profile",
+    "githubPrivate": "Project built for a client. The code and data are not public.",
+    "screenshotsLabel": "Screenshots",
+    "screenshotsPending": "Screenshots of this project will be published soon.",
+    "screenshotAlt": "{title}, screenshot {number}",
+    "ctaTitle": "Need something similar for your business?",
+    "ctaText": "Tell me about your idea and we will work out together how to make it happen.",
+    "ctaButton": "Talk about my project",
+    "ctaWhatsapp": "Hi Luis, I saw the \"{title}\" project on amevar.com and I am interested in something similar.",
+    "relatedServiceLabel": "Related service",
+    "otherProjects": "Other projects",
+    "metaTitle": "{title} | AMEVAR Project"
   },
   "Stack": {
     "eyebrow": "Technology",
@@ -216,7 +374,9 @@
     "navTitle": "Navigation",
     "socialTitle": "Contact",
     "copyright": "© {year} Luis Antonio Amezcua Vargas - amevar.com",
-    "backToTop": "Back to top"
+    "backToTop": "Back to top",
+    "servicesTitle": "Services",
+    "projectsLink": "All projects"
   },
   "NotFound": {
     "code": "404",

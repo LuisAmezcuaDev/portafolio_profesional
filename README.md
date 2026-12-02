@@ -12,7 +12,7 @@ Stack: Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · next-intl 4 ·
 ## Comandos
 
 ```bash
-npm install        # Instalar dependencias
+npm install        # Instalar dependencias (genera package-lock.json para tu sistema)
 npm run dev        # Desarrollo en http://localhost:3000 (redirige a /es)
 npm run build      # Compilación de producción
 npm run start      # Servir la compilación de producción
@@ -20,28 +20,47 @@ npm run lint       # ESLint
 npm run typecheck  # Verificación de TypeScript
 ```
 
-## Datos que debes completar
+## Páginas del sitio
 
-Todo está en **`src/config/site.ts`**. Los campos vacíos no se publican: el sitio oculta cada enlace sin valor para que nunca haya enlaces rotos.
-
-| Campo | Ejemplo | Dónde aparece |
+| Página | Español | Inglés |
 |---|---|---|
-| `contact.email` | `contacto@amevar.com` | Tarjeta de contacto, footer, JSON-LD |
-| `contact.whatsappNumber` | `52` + 10 dígitos, sin espacios | Todos los botones de WhatsApp |
-| `social.linkedin` | `https://www.linkedin.com/in/usuario` | Contacto, footer, `sameAs` |
-| `social.github` | `https://github.com/usuario` | Contacto, footer, `sameAs` |
+| Inicio | `/es` | `/en` |
+| Servicio: tiendas en línea | `/es/servicios/tiendas-en-linea` | `/en/services/online-stores` |
+| Servicio: auditoría SEO | `/es/servicios/auditoria-seo` | `/en/services/seo-audit` |
+| Servicio: aplicaciones web | `/es/servicios/aplicaciones-web` | `/en/services/web-applications` |
+| Todos los proyectos | `/es/proyectos` | `/en/projects` |
+| Proyecto (5 páginas) | `/es/proyectos/<slug>` | `/en/projects/<slug>` |
 
-Mientras `whatsappNumber` esté vacío, los botones "Contactar por WhatsApp", "Solicitar cotización", etc. llevan a la sección `#contact` en lugar de abrir WhatsApp.
+Las URLs y slugs traducidos se definen en `src/config/routes.ts`. El selector ES | EN traduce la URL completa (por ejemplo `/es/servicios/tiendas-en-linea` → `/en/services/online-stores`).
 
-Los mensajes predefinidos de WhatsApp se editan en `messages/es.json` y `messages/en.json` (claves `whatsappMessage`). Cada servicio tiene su propio mensaje.
+## Datos de contacto
 
-### Capturas de proyectos
+Están en **`src/config/site.ts`** (correo, WhatsApp, LinkedIn y GitHub). Si dejas un campo vacío, el sitio oculta ese enlace automáticamente. El número de WhatsApp actual es provisional.
 
-En `src/config/content.ts`, cada proyecto tiene `image: null` y `demoUrl: null`. Para publicar una captura real:
+Los mensajes predefinidos de WhatsApp se editan en `messages/es.json` y `messages/en.json` (claves `whatsappMessage` y `ctaWhatsapp`).
 
-1. Guarda la imagen en `public/images/projects/` (WebP o AVIF, idealmente 1600 × 700 px).
-2. Cambia `image` a `{ src: "/images/projects/archivo.webp", width: 1600, height: 700 }`.
-3. Si hay demo pública, agrega la URL en `demoUrl` y aparecerá el enlace "Ver demostración".
+## Proyectos: pendientes y cómo actualizarlos
+
+Todo está en **`src/config/content.ts`**:
+
+- **`featured`**: los proyectos con `true` aparecen en la página de inicio (máximo 4). Todos aparecen en `/es/proyectos`.
+- **`status`**: `"completed"` (Completo), `"prototype"` (Prototipo) o `"in-progress"` (En proceso).
+- **`repository`**: mientras sea `{ type: "profile" }`, el botón lleva al perfil de GitHub. Cuando tengas la URL del repositorio, cámbialo a `{ type: "repo", url: "https://github.com/LuisAmezcuaDev/<repo>" }` y el botón dirá "Ver repositorio en GitHub". `{ type: "private" }` muestra un aviso de proyecto para cliente sin código público.
+- **`screenshots`**: guarda las capturas en `public/images/projects/` (WebP o AVIF) y regístralas así:
+  ```ts
+  screenshots: [
+    { src: "/images/projects/clima-1.webp", width: 1600, height: 900 },
+    { src: "/images/projects/clima-2.webp", width: 1600, height: 900 },
+  ],
+  ```
+  La primera captura se usa también como portada de la tarjeta.
+- **`demoUrl`**: URL pública de demostración (opcional).
+
+Para agregar un proyecto nuevo: agrégalo en `content.ts`, su slug en `routes.ts` (`projectSlugs`), su id en `ProjectId` (`src/types/index.ts`) y sus textos en `messages/es.json` y `messages/en.json` (`Projects.items`).
+
+## Si `npm run dev` falla con "Cannot find native binding" (Windows)
+
+Borra `node_modules`, `.next` y `package-lock.json`, y vuelve a ejecutar `npm install`. Pasa cuando el lockfile se generó en otro sistema operativo.
 
 ## Estructura
 
@@ -50,6 +69,8 @@ messages/              Diccionarios es.json y en.json (todo el texto del sitio)
 src/
   app/
     [locale]/          layout (html lang), page, not-found, opengraph-image
+      services/[slug]/ Página de cada servicio
+      projects/        Índice de proyectos y projects/[slug] (plantilla de proyecto)
     sitemap.ts         sitemap.xml con hreflang
     robots.ts          robots.txt
     manifest.ts        Web manifest
@@ -58,12 +79,14 @@ src/
   components/
     layout/            Navbar, Footer, MobileMenu, LocaleSwitcher, Logo
     sections/          Hero, About, Services, Projects, TechStack, Contact
+    projects/          ProjectCard, ProjectCover, ProjectStatusBadge
     seo/JsonLd.tsx     Datos estructurados Schema.org
     ui/                Button, Badge, BentoCard, SectionHeading, iconos de marca
   config/
     site.ts            Datos personales, contacto y redes
     navigation.ts      Orden del menú
     content.ts         Estructura de servicios, proyectos y stack
+    routes.ts          URLs y slugs traducidos
   i18n/                routing.ts, request.ts (next-intl)
   lib/                 utils.ts (WhatsApp, enlaces), seo.ts (metadatos)
   types/               Tipos y tipado estricto de traducciones
@@ -78,7 +101,7 @@ src/
 - **Español predeterminado sin autodetección**: `/` siempre redirige a `/es`, así Google y los visitantes reciben la misma versión. El inglés se elige con el selector.
 - **El selector ES | EN conserva la sección** visible (por ejemplo `/es#projects` → `/en#projects`) y funciona como enlace normal sin JavaScript.
 - **Iconos de LinkedIn y GitHub**: Lucide 1.x eliminó los logotipos de marcas, así que se incluyen como SVG de Simple Icons (CC0).
-- **Schema.org**: `WebSite` + `ProfilePage` + `Person` con los servicios como `makesOffer`. No se usa `ProfessionalService` porque es un subtipo de `LocalBusiness` y exige dirección física; AMEVAR es una marca personal 100% remota. No hay reseñas ni calificaciones.
+- **Schema.org**: `WebSite` + `ProfilePage` + `Person` en inicio; `Service` en cada servicio; `CollectionPage` en proyectos; `CreativeWork` (o `SoftwareSourceCode` cuando hay URL de repositorio) en cada proyecto; `BreadcrumbList` en todas las páginas internas. No se usa `ProfessionalService` porque es un subtipo de `LocalBusiness` y exige dirección física; AMEVAR es una marca personal 100% remota. No hay reseñas ni calificaciones.
 - **Imagen Open Graph** generada por idioma con `next/og`, sin archivos pesados.
 
 ## SEO incluido

@@ -1,6 +1,8 @@
 import { ArrowUp } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { mainNavigation } from "@/config/navigation";
+import { services } from "@/config/content";
+import { projectsPath, servicePath } from "@/config/routes";
 import { siteConfig } from "@/config/site";
 import type { Locale } from "@/i18n/routing";
 import { externalLinkProps, getContactChannels, sectionHref } from "@/lib/utils";
@@ -12,12 +14,13 @@ export async function Footer({ locale }: { locale: Locale }) {
   const tNav = await getTranslations({ locale, namespace: "Nav" });
   const tContact = await getTranslations({ locale, namespace: "Contact" });
   const tCommon = await getTranslations({ locale, namespace: "Common" });
+  const tServices = await getTranslations({ locale, namespace: "Services" });
 
   const channels = getContactChannels(tContact("whatsappMessage"));
 
   return (
     <footer className="border-t border-white/10">
-      <div className="container-page grid gap-10 py-12 sm:py-14 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div className="container-page grid gap-10 py-12 sm:py-14 md:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_1.2fr_0.9fr]">
         <div className="max-w-sm">
           <Logo href={`/${locale}`} label={tCommon("brandHome")} />
           <p className="mt-4 text-sm leading-relaxed">{t("tagline")}</p>
@@ -33,6 +36,24 @@ export async function Footer({ locale }: { locale: Locale }) {
                 </a>
               </li>
             ))}
+          </ul>
+        </nav>
+
+        <nav aria-label={t("servicesTitle")}>
+          <p className="mb-4 text-xs font-semibold tracking-[0.2em] text-ice uppercase">{t("servicesTitle")}</p>
+          <ul className="grid gap-y-2">
+            {services.map(({ id }) => (
+              <li key={id}>
+                <a href={servicePath(locale, id)} className="text-sm transition-colors hover:text-accent">
+                  {tServices(`items.${id}.title`)}
+                </a>
+              </li>
+            ))}
+            <li>
+              <a href={projectsPath(locale)} className="text-sm transition-colors hover:text-accent">
+                {t("projectsLink")}
+              </a>
+            </li>
           </ul>
         </nav>
 

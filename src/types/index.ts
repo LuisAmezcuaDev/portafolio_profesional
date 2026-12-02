@@ -47,30 +47,49 @@ export interface ServiceDefinition {
   id: ServiceId;
   icon: LucideIcon;
   featured: boolean;
+  /** Proyectos que se muestran como ejemplo en la página del servicio. */
+  relatedProjects: readonly ProjectId[];
 }
 
-export type ProjectId = "fitness" | "seo" | "health" | "templates";
-export type ProjectStatus = "active" | "case" | "mvp" | "web";
+export type ProjectId = "fitness" | "seo" | "health" | "templates" | "weather";
+
+/** Estatus visible en cada proyecto: Completo, Prototipo o En proceso. */
+export type ProjectStatus = "completed" | "prototype" | "in-progress";
+
+/** Etiqueta de tipo de proyecto (se traduce en messages, Projects.category). */
+export type ProjectCategory = "webApp" | "seoCase" | "web" | "kotlinApp";
 
 export interface ProjectImage {
-  /** Ruta dentro de /public, por ejemplo "/images/projects/fitness.webp". */
+  /** Ruta dentro de /public, por ejemplo "/images/projects/fitness-1.webp". */
   src: string;
   width: number;
   height: number;
 }
 
+/**
+ * Repositorio del proyecto:
+ * - repo: URL exacta del repositorio en GitHub.
+ * - profile: aún no hay URL del repo; se enlaza el perfil de GitHub configurado en site.ts.
+ * - private: trabajo para cliente sin código público (no se muestra enlace).
+ */
+export type ProjectRepository = { type: "repo"; url: string } | { type: "profile" } | { type: "private" };
+
 export interface ProjectDefinition {
   id: ProjectId;
   icon: LucideIcon;
   status: ProjectStatus;
+  category: ProjectCategory;
+  /** Se muestra en la página de inicio (máximo 4). */
+  featured: boolean;
   /** Tecnologías o herramientas (nombres propios, no se traducen). */
   stack: readonly string[];
-  /** Captura real del proyecto. Mientras sea null se muestra un panel informativo. */
-  image: ProjectImage | null;
+  repository: ProjectRepository;
+  /** Capturas reales. La primera se usa como portada. Vacío = panel informativo. */
+  screenshots: readonly ProjectImage[];
   /** URL pública de demostración. Mientras sea null no se muestra ningún enlace. */
   demoUrl: string | null;
-  /** Clases de columna para el Bento Grid en escritorio. */
-  layout: string;
+  /** Servicio relacionado para el CTA de la página del proyecto. */
+  relatedService: ServiceId;
 }
 
 export type StackGroupId = "development" | "cms" | "workflow";

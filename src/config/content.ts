@@ -1,6 +1,8 @@
 import {
   Activity,
   AppWindow,
+  CloudSun,
+  CodeXml,
   Dumbbell,
   FileCode2,
   HeartPulse,
@@ -8,65 +10,112 @@ import {
   Search,
   ShoppingCart,
   Workflow,
-  CodeXml,
 } from "lucide-react";
 import type { ProjectDefinition, ServiceDefinition, StackGroup } from "@/types";
 
 /**
  * Estructura de servicios, proyectos y stack.
  * Los textos traducibles viven en /messages/{es,en}.json bajo la misma clave (id).
+ * Las URLs traducidas viven en src/config/routes.ts.
  */
 
 export const services: readonly ServiceDefinition[] = [
-  { id: "web", icon: ShoppingCart, featured: true },
-  { id: "seo", icon: Search, featured: false },
-  { id: "apps", icon: AppWindow, featured: false },
+  { id: "web", icon: ShoppingCart, featured: true, relatedProjects: ["templates", "seo"] },
+  { id: "seo", icon: Search, featured: false, relatedProjects: ["seo", "templates"] },
+  { id: "apps", icon: AppWindow, featured: false, relatedProjects: ["fitness", "health", "weather"] },
 ];
 
+/**
+ * Proyectos. El orden de este arreglo es el orden en que aparecen.
+ *
+ * PENDIENTE por proyecto:
+ * - repository: cambia { type: "profile" } por { type: "repo", url: "https://github.com/LuisAmezcuaDev/<repo>" }
+ *   cuando tengas la URL exacta del repositorio. Mientras tanto se enlaza tu perfil de GitHub.
+ * - screenshots: agrega las capturas en /public/images/projects/ y regístralas aquí.
+ * - status: confirma que el estatus de cada proyecto sea el correcto.
+ */
 export const projects: readonly ProjectDefinition[] = [
   {
     id: "fitness",
     icon: Dumbbell,
-    status: "active",
+    status: "in-progress",
+    category: "webApp",
+    featured: true,
     stack: ["Python", "Django", "HTMX", "CSS"],
-    image: null,
+    repository: { type: "profile" },
+    screenshots: [],
     demoUrl: null,
-    layout: "lg:col-span-7",
+    relatedService: "apps",
   },
   {
     id: "seo",
     icon: Activity,
-    status: "case",
+    status: "in-progress",
+    category: "seoCase",
+    featured: true,
     stack: ["WordPress", "Rank Math", "Google Search Console", "Google Analytics 4"],
-    image: null,
+    repository: { type: "private" },
+    screenshots: [],
     demoUrl: null,
-    layout: "lg:col-span-5",
+    relatedService: "seo",
   },
   {
     id: "health",
     icon: HeartPulse,
-    status: "mvp",
+    status: "prototype",
+    category: "webApp",
+    featured: true,
     stack: ["Python", "Django", "HTML", "CSS", "JavaScript"],
-    image: null,
+    repository: { type: "profile" },
+    screenshots: [],
     demoUrl: null,
-    layout: "lg:col-span-5",
+    relatedService: "apps",
   },
   {
     id: "templates",
     icon: LayoutTemplate,
-    status: "web",
+    status: "completed",
+    category: "web",
+    featured: true,
     stack: ["Next.js", "Tailwind CSS", "WordPress"],
-    image: null,
+    repository: { type: "profile" },
+    screenshots: [],
     demoUrl: null,
-    layout: "lg:col-span-7",
+    relatedService: "web",
+  },
+  {
+    id: "weather",
+    icon: CloudSun,
+    status: "prototype",
+    category: "kotlinApp",
+    featured: false,
+    stack: ["Kotlin", "Open-Meteo API", "CONAGUA"],
+    repository: { type: "profile" },
+    screenshots: [],
+    demoUrl: null,
+    relatedService: "apps",
   },
 ];
+
+export const featuredProjects = projects.filter((project) => project.featured).slice(0, 4);
+
+export function getProject(id: ProjectDefinition["id"]): ProjectDefinition {
+  const project = projects.find((item) => item.id === id);
+  if (!project) throw new Error(`Proyecto no encontrado: ${id}`);
+  return project;
+}
+
+export function getService(id: ServiceDefinition["id"]): ServiceDefinition {
+  const service = services.find((item) => item.id === id);
+  if (!service) throw new Error(`Servicio no encontrado: ${id}`);
+  return service;
+}
 
 export const stackGroups: readonly StackGroup[] = [
   {
     id: "development",
     icon: CodeXml,
-    items: ["Next.js", "JavaScript", "TypeScript", "HTML5", "CSS3", "HTMX", "Python", "Django"],
+    items: ["Next.js", "JavaScript", "TypeScript", "HTML5", "CSS3", "HTMX", "Python", "Django", "Kotlin"],
     layout: "lg:col-span-12",
   },
   {

@@ -3,6 +3,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
+import { homePath, pathsFor } from "@/config/routes";
 import { buildPageMetadata } from "@/lib/seo";
 import { About } from "@/components/sections/About";
 import { Contact } from "@/components/sections/Contact";
@@ -26,6 +27,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: t("title"),
     description: t("description"),
     ogTitle: t("ogTitle"),
+    paths: pathsFor(homePath),
+    ogImageAlt: t("ogImageAlt"),
   });
 }
 
