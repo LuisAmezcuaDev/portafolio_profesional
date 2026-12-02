@@ -1,0 +1,63 @@
+import { getTranslations } from "next-intl/server";
+import { mainNavigation } from "@/config/navigation";
+import type { Locale } from "@/i18n/routing";
+import { sectionHref } from "@/lib/utils";
+import { LocaleSwitcher } from "./LocaleSwitcher";
+import { Logo } from "./Logo";
+import { MobileMenu } from "./MobileMenu";
+
+export async function Navbar({ locale }: { locale: Locale }) {
+  const t = await getTranslations({ locale, namespace: "Nav" });
+  const tCommon = await getTranslations({ locale, namespace: "Common" });
+  const tLocale = await getTranslations({ locale, namespace: "LocaleSwitcher" });
+
+  const items = mainNavigation.map((item) => ({ href: sectionHref(locale, item.id), label: t(item.labelKey) }));
+  const cta = { href: sectionHref(locale, "contact"), label: t("cta") };
+  const switcherProps = {
+    currentLocale: locale,
+    groupLabel: tLocale("label"),
+    localeLabels: { es: tLocale("es"), en: tLocale("en") },
+  };
+
+  return (
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/70 backdrop-blur-md">
+      <div className="container-page flex h-16 items-center justify-between gap-6 sm:h-[4.5rem]">
+        <Logo href={`/${locale}`} label={tCommon("brandHome")} />
+
+        <nav aria-label={t("label")} className="hidden md:block">
+          <ul className="flex items-center gap-1 lg:gap-2">
+            {items.map((item) => (
+              <li key={item.href}>
+                <a
+                  href={item.href}
+                  className="inline-flex min-h-10 items-center rounded-full px-3 text-sm font-medium text-muted transition-colors hover:text-ice"
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <div className="hidden items-center gap-4 md:flex">
+          <LocaleSwitcher {...switcherProps} />
+          <a
+            href={cta.href}
+            className="inline-flex h-10 items-center rounded-full bg-accent px-5 text-sm font-semibold text-ink transition-colors hover:bg-sky-300 active:bg-sky-500"
+          >
+            {cta.label}
+          </a>
+        </div>
+
+        <MobileMenu
+          items={items}
+          cta={cta}
+          openLabel={t("openMenu")}
+          closeLabel={t("closeMenu")}
+          menuLabel={t("mobileLabel")}
+          localeSwitcher={<LocaleSwitcher {...switcherProps} />}
+        />
+      </div>
+    </header>
+  );
+}

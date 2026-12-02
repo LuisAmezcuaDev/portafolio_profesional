@@ -1,0 +1,227 @@
+{
+  "Metadata": {
+    "title": "Luis Antonio Amezcua Vargas | Desarrollador Web y Consultor SEO",
+    "description": "Desarrollo de páginas web, tiendas en línea con WordPress y WooCommerce, aplicaciones web a medida y auditoría SEO para emprendedores y pymes en México.",
+    "ogTitle": "AMEVAR | Desarrollo web y consultoría SEO",
+    "ogImageAlt": "AMEVAR, Luis Antonio Amezcua Vargas, Desarrollador Web y Consultor SEO",
+    "ogTagline": "Desarrollador Web & Consultor SEO",
+    "ogLine": "Sitios web, tiendas en línea y aplicaciones optimizadas para Google",
+    "jobTitle": "Desarrollador Web y Consultor SEO",
+    "notFoundTitle": "Página no encontrada"
+  },
+  "Common": {
+    "skipToContent": "Saltar al contenido",
+    "opensInNewTab": "se abre en una pestaña nueva",
+    "brandHome": "AMEVAR, ir al inicio"
+  },
+  "Nav": {
+    "label": "Navegación principal",
+    "about": "Sobre mí",
+    "services": "Servicios",
+    "projects": "Proyectos",
+    "stack": "Stack",
+    "contact": "Contacto",
+    "cta": "Cotizar proyecto",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "mobileLabel": "Menú de navegación"
+  },
+  "LocaleSwitcher": {
+    "label": "Idioma del sitio",
+    "es": "Ver el sitio en español",
+    "en": "View the site in English"
+  },
+  "Hero": {
+    "badge": "Disponible para proyectos remotos",
+    "role": "Desarrollador Web & Consultor SEO",
+    "valueProp": "Ayudo a emprendedores y pequeñas empresas a construir su presencia digital desde cero: desarrollo sitios web, tiendas en línea y aplicaciones a medida optimizadas técnicamente para posicionarse en Google y convertir visitas en clientes.",
+    "ctaPrimary": "Contactar por WhatsApp",
+    "ctaSecondary": "Ver proyectos y servicios",
+    "whatsappMessage": "Hola Luis, vi tu sitio amevar.com y me gustaría platicar sobre un proyecto.",
+    "highlights": ["Sitios web y tiendas en línea", "SEO técnico", "Aplicaciones a medida"]
+  },
+  "About": {
+    "eyebrow": "Perfil",
+    "title": "Sobre mí",
+    "subtitle": "Desarrollo de software con criterio comercial y enfoque en posicionamiento.",
+    "profileTitle": "Perfil profesional",
+    "profile": [
+      "Soy pasante de Ingeniería en Tecnologías de la Información y Comunicaciones y trabajo en el punto donde se cruzan el desarrollo de software y el posicionamiento en buscadores. Construyo sitios y aplicaciones web pensando desde el primer día en cómo los va a encontrar Google y en cómo van a convertir visitas en clientes.",
+      "Desde hace aproximadamente un año trabajo de forma práctica en consultoría SEO, auditoría técnica de sitios web y creación de contenido digital. He participado en la gestión de estrategias SEO para proyectos comerciales de una empresa fundada por colegas de carrera, donde aprendí a detectar problemas técnicos, priorizar lo que más impacto tiene y dar seguimiento al rendimiento.",
+      "Desde la universidad desarrollo plantillas web enfocadas en SEO, proyectos independientes y prototipos funcionales. Me gusta resolver problemas reales con soluciones claras, bien estructuradas y fáciles de mantener, y sigo aprendiendo con cada proyecto."
+    ],
+    "pillars": ["Desarrollo de software", "SEO técnico", "Perspectiva comercial"],
+    "factsTitle": "Datos rápidos",
+    "facts": {
+      "education": { "label": "Formación", "value": "Pasante de Ingeniería en TIC" },
+      "experience": { "label": "Experiencia", "value": "+1 año en SEO Técnico y Desarrollo Web" },
+      "mode": { "label": "Modalidad", "value": "100% Remoto" }
+    }
+  },
+  "Services": {
+    "eyebrow": "Servicios",
+    "title": "Servicios",
+    "subtitle": "Soluciones digitales para impulsar tu negocio.",
+    "idealLabel": "Ideal para",
+    "includesLabel": "Qué incluye",
+    "modeLabel": "Modalidad",
+    "featuredBadge": "Servicio principal",
+    "items": {
+      "web": {
+        "title": "Desarrollo Web y Tiendas en Línea",
+        "tech": "WordPress y WooCommerce",
+        "ideal": "Emprendedores y pequeñas empresas que buscan vender sus productos o servicios en Internet.",
+        "deliverables": [
+          "Diseño web responsivo a medida",
+          "Configuración de WordPress y WooCommerce",
+          "Carrito de compras",
+          "Integración de pasarelas de pago",
+          "Carga inicial de catálogo",
+          "Configuración SSL mediante el proveedor de hosting",
+          "Optimización de velocidad",
+          "Capacitación básica de uso"
+        ],
+        "price": "Paquete inicial desde $7,500 MXN",
+        "priceNote": "Precio de referencia. El monto final depende del alcance y los requerimientos de tu proyecto.",
+        "modes": [],
+        "cta": "Solicitar cotización",
+        "whatsappMessage": "Hola Luis, me interesa cotizar un sitio web o tienda en línea con WordPress y WooCommerce."
+      },
+      "seo": {
+        "title": "Consultoría y Auditoría SEO",
+        "tech": "SEO técnico y On-Page",
+        "ideal": "Negocios que ya cuentan con un sitio web, pero necesitan mejorar su visibilidad en Google.",
+        "deliverables": [
+          "Auditoría técnica y de contenidos",
+          "Investigación de palabras clave",
+          "Optimización On-Page",
+          "Estructura semántica",
+          "Optimización con Rank Math",
+          "Configuración de Google Search Console",
+          "Configuración de Google Analytics 4",
+          "Google Business Profile",
+          "Reporte de hallazgos y recomendaciones"
+        ],
+        "price": "",
+        "priceNote": "",
+        "modes": ["Auditoría única", "Plan mensual de seguimiento según objetivos"],
+        "cta": "Solicitar auditoría SEO",
+        "whatsappMessage": "Hola Luis, me interesa una auditoría SEO para mi sitio web."
+      },
+      "apps": {
+        "title": "Desarrollo de Aplicaciones Web a Medida",
+        "tech": "Next.js y Django",
+        "ideal": "Proyectos que requieren lógica personalizada, paneles administrativos, automatización de procesos o MVPs.",
+        "deliverables": [
+          "Desarrollo Frontend y Backend",
+          "Next.js y Django",
+          "Arquitectura de bases de datos",
+          "Integración de APIs",
+          "Despliegue en la nube con Railway y Render",
+          "Control de versiones con Git y GitHub"
+        ],
+        "price": "",
+        "priceNote": "",
+        "modes": ["Cotización personalizada según alcance y complejidad"],
+        "cta": "Consultar proyecto",
+        "whatsappMessage": "Hola Luis, quiero platicar sobre una aplicación web a medida."
+      }
+    }
+  },
+  "Projects": {
+    "eyebrow": "Portafolio",
+    "title": "Proyectos destacados",
+    "subtitle": "Experiencia práctica aplicada al desarrollo de soluciones digitales.",
+    "challengeLabel": "Qué resuelve",
+    "stackLabel": "Stack",
+    "toolsLabel": "Herramientas",
+    "demoLabel": "Ver demostración",
+    "imagePending": "Capturas disponibles próximamente",
+    "note": "Las capturas y enlaces de demostración se publican conforme cada proyecto está listo para mostrarse.",
+    "status": {
+      "active": "En desarrollo activo",
+      "case": "Caso SEO · 1 año",
+      "mvp": "Prototipo / MVP",
+      "web": "Desarrollo Web"
+    },
+    "items": {
+      "fitness": {
+        "title": "Plataforma de Gestión para Entrenadores Fitness",
+        "description": "Aplicación web enfocada en el seguimiento de rutinas, cargas, series y progreso de clientes para entrenadores personales.",
+        "challenge": "Concentra en un solo lugar la planificación de entrenamientos y el avance de cada cliente.",
+        "imageAlt": "Captura de la plataforma de gestión para entrenadores fitness"
+      },
+      "seo": {
+        "title": "Gestión y Auditoría SEO para Proyectos Comerciales",
+        "description": "Optimización técnica, arquitectura de contenidos, auditoría web y seguimiento de rendimiento mediante herramientas de análisis y posicionamiento orgánico.",
+        "challenge": "Convierte el diagnóstico técnico en prioridades claras para ganar visibilidad orgánica.",
+        "imageAlt": "Captura de un panel de seguimiento SEO"
+      },
+      "health": {
+        "title": "Sistema de Monitoreo de Salud y Medicación",
+        "description": "Aplicación web diseñada para el registro histórico de presión arterial, niveles de glucosa y control de horarios de medicamentos.",
+        "challenge": "Ordena el historial de mediciones y los horarios de medicación en una sola herramienta.",
+        "imageAlt": "Captura del prototipo de monitoreo de salud"
+      },
+      "templates": {
+        "title": "Plantillas Web Optimizadas para SEO y Proyectos Independientes",
+        "description": "Desarrollo de estructuras web ligeras enfocadas en velocidad de carga, organización semántica y posicionamiento orgánico.",
+        "challenge": "Da a cada sitio una base rápida y semántica, lista para posicionarse desde su publicación.",
+        "imageAlt": "Captura de una plantilla web optimizada para SEO"
+      }
+    }
+  },
+  "Stack": {
+    "eyebrow": "Tecnología",
+    "title": "Stack tecnológico",
+    "subtitle": "Herramientas y tecnologías que utilizo para construir soluciones digitales.",
+    "groups": {
+      "development": {
+        "title": "Desarrollo Frontend & Backend",
+        "description": "Interfaces rápidas y lógica de servidor para sitios y aplicaciones web."
+      },
+      "cms": {
+        "title": "CMS & SEO Técnico",
+        "description": "Plataformas de contenido, comercio electrónico y medición."
+      },
+      "workflow": {
+        "title": "Despliegue & Flujo de Trabajo",
+        "description": "Control de versiones, pruebas de APIs y publicación en la nube."
+      }
+    }
+  },
+  "Contact": {
+    "eyebrow": "Contacto",
+    "title": "¿Tienes un proyecto en mente?",
+    "description": "Cuéntame qué necesitas desarrollar o mejorar. Analicemos tu proyecto y encontremos una solución digital que se adapte a tus objetivos.",
+    "cta": "Comenzar una conversación",
+    "ctaFallback": "Escribir por correo",
+    "whatsappMessage": "Hola Luis, tengo un proyecto en mente y me gustaría platicarlo contigo.",
+    "channels": {
+      "email": "Correo electrónico",
+      "whatsapp": "WhatsApp",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "channelHints": {
+      "email": "Escríbeme con los detalles de tu proyecto",
+      "whatsapp": "Respuesta directa y rápida",
+      "linkedin": "Trayectoria profesional",
+      "github": "Código y proyectos"
+    },
+    "remote": "Trabajo de forma 100% remota con clientes en México y otros países."
+  },
+  "Footer": {
+    "tagline": "Desarrollo web y consultoría SEO para negocios que quieren crecer en Internet.",
+    "navTitle": "Navegación",
+    "socialTitle": "Contacto",
+    "copyright": "© {year} Luis Antonio Amezcua Vargas - amevar.com",
+    "backToTop": "Volver arriba"
+  },
+  "NotFound": {
+    "code": "404",
+    "title": "Esta página no existe",
+    "description": "Es posible que el enlace esté incompleto o que la página se haya movido.",
+    "cta": "Volver al inicio"
+  }
+}

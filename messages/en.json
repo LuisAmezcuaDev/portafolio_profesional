@@ -1,0 +1,227 @@
+{
+  "Metadata": {
+    "title": "Luis Antonio Amezcua Vargas | Web Developer & SEO Consultant",
+    "description": "Website development, WordPress and WooCommerce online stores, custom web applications and SEO audits for entrepreneurs and small businesses.",
+    "ogTitle": "AMEVAR | Web development and SEO consulting",
+    "ogImageAlt": "AMEVAR, Luis Antonio Amezcua Vargas, Web Developer and SEO Consultant",
+    "ogTagline": "Web Developer & SEO Consultant",
+    "ogLine": "Websites, online stores and applications built to rank on Google",
+    "jobTitle": "Web Developer and SEO Consultant",
+    "notFoundTitle": "Page not found"
+  },
+  "Common": {
+    "skipToContent": "Skip to content",
+    "opensInNewTab": "opens in a new tab",
+    "brandHome": "AMEVAR, go to homepage"
+  },
+  "Nav": {
+    "label": "Main navigation",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "stack": "Stack",
+    "contact": "Contact",
+    "cta": "Get a quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mobileLabel": "Navigation menu"
+  },
+  "LocaleSwitcher": {
+    "label": "Site language",
+    "es": "Ver el sitio en español",
+    "en": "View the site in English"
+  },
+  "Hero": {
+    "badge": "Available for remote projects",
+    "role": "Web Developer & SEO Consultant",
+    "valueProp": "I help entrepreneurs and small businesses build their online presence from the ground up: I develop websites, online stores and custom applications that are technically optimized to rank on Google and turn visitors into customers.",
+    "ctaPrimary": "Message me on WhatsApp",
+    "ctaSecondary": "See projects and services",
+    "whatsappMessage": "Hi Luis, I found your website amevar.com and I'd like to talk about a project.",
+    "highlights": ["Websites and online stores", "Technical SEO", "Custom applications"]
+  },
+  "About": {
+    "eyebrow": "Profile",
+    "title": "About me",
+    "subtitle": "Software development with business sense and a focus on search visibility.",
+    "profileTitle": "Professional profile",
+    "profile": [
+      "I am an Information and Communication Technologies Engineering graduate (degree in progress) working where software development and search engine optimization meet. I build websites and web applications thinking from day one about how Google will find them and how they will turn visitors into customers.",
+      "For about a year I have worked hands-on in SEO consulting, technical website audits and digital content creation. I have helped manage SEO strategies for commercial projects at a company founded by fellow engineering classmates, where I learned to spot technical issues, prioritize what has the most impact and track performance over time.",
+      "Since university I have been building SEO-focused web templates, independent projects and working prototypes. I enjoy solving real problems with clear, well-structured solutions that are easy to maintain, and I keep learning with every project."
+    ],
+    "pillars": ["Software development", "Technical SEO", "Business perspective"],
+    "factsTitle": "Quick facts",
+    "facts": {
+      "education": { "label": "Education", "value": "ICT Engineering graduate (degree in progress)" },
+      "experience": { "label": "Experience", "value": "1+ year in Technical SEO and Web Development" },
+      "mode": { "label": "Work mode", "value": "100% Remote" }
+    }
+  },
+  "Services": {
+    "eyebrow": "Services",
+    "title": "Services",
+    "subtitle": "Digital solutions to help your business grow.",
+    "idealLabel": "Ideal for",
+    "includesLabel": "What's included",
+    "modeLabel": "Engagement",
+    "featuredBadge": "Core service",
+    "items": {
+      "web": {
+        "title": "Websites and Online Stores",
+        "tech": "WordPress and WooCommerce",
+        "ideal": "Entrepreneurs and small businesses that want to sell their products or services online.",
+        "deliverables": [
+          "Custom responsive web design",
+          "WordPress and WooCommerce setup",
+          "Shopping cart",
+          "Payment gateway integration",
+          "Initial product catalog upload",
+          "SSL setup through your hosting provider",
+          "Speed optimization",
+          "Basic training to manage your site"
+        ],
+        "price": "Starter package from $7,500 MXN",
+        "priceNote": "Reference price. The final amount depends on the scope and requirements of your project.",
+        "modes": [],
+        "cta": "Request a quote",
+        "whatsappMessage": "Hi Luis, I'd like a quote for a WordPress and WooCommerce website or online store."
+      },
+      "seo": {
+        "title": "SEO Consulting and Audits",
+        "tech": "Technical and On-Page SEO",
+        "ideal": "Businesses that already have a website but need to improve their visibility on Google.",
+        "deliverables": [
+          "Technical and content audit",
+          "Keyword research",
+          "On-Page optimization",
+          "Semantic structure",
+          "Optimization with Rank Math",
+          "Google Search Console setup",
+          "Google Analytics 4 setup",
+          "Google Business Profile",
+          "Findings and recommendations report"
+        ],
+        "price": "",
+        "priceNote": "",
+        "modes": ["One-time audit", "Monthly follow-up plan based on your goals"],
+        "cta": "Request an SEO audit",
+        "whatsappMessage": "Hi Luis, I'm interested in an SEO audit for my website."
+      },
+      "apps": {
+        "title": "Custom Web Application Development",
+        "tech": "Next.js and Django",
+        "ideal": "Projects that need custom logic, admin dashboards, process automation or MVPs.",
+        "deliverables": [
+          "Frontend and Backend development",
+          "Next.js and Django",
+          "Database architecture",
+          "API integration",
+          "Cloud deployment on Railway and Render",
+          "Version control with Git and GitHub"
+        ],
+        "price": "",
+        "priceNote": "",
+        "modes": ["Custom quote based on scope and complexity"],
+        "cta": "Discuss your project",
+        "whatsappMessage": "Hi Luis, I'd like to talk about a custom web application."
+      }
+    }
+  },
+  "Projects": {
+    "eyebrow": "Portfolio",
+    "title": "Featured projects",
+    "subtitle": "Hands-on experience applied to building digital solutions.",
+    "challengeLabel": "What it solves",
+    "stackLabel": "Stack",
+    "toolsLabel": "Tools",
+    "demoLabel": "View demo",
+    "imagePending": "Screenshots coming soon",
+    "note": "Screenshots and demo links are published as each project becomes ready to show.",
+    "status": {
+      "active": "In active development",
+      "case": "SEO case · 1 year",
+      "mvp": "Prototype / MVP",
+      "web": "Web Development"
+    },
+    "items": {
+      "fitness": {
+        "title": "Management Platform for Fitness Trainers",
+        "description": "Web application for personal trainers to track routines, loads, sets and client progress.",
+        "challenge": "Brings workout planning and each client's progress together in one place.",
+        "imageAlt": "Screenshot of the fitness trainer management platform"
+      },
+      "seo": {
+        "title": "SEO Management and Audits for Commercial Projects",
+        "description": "Technical optimization, content architecture, website audits and performance tracking using analytics and organic search tools.",
+        "challenge": "Turns technical diagnostics into clear priorities to gain organic visibility.",
+        "imageAlt": "Screenshot of an SEO tracking dashboard"
+      },
+      "health": {
+        "title": "Health and Medication Monitoring System",
+        "description": "Web application designed to keep a history of blood pressure and glucose readings and to manage medication schedules.",
+        "challenge": "Organizes reading history and medication schedules in a single tool.",
+        "imageAlt": "Screenshot of the health monitoring prototype"
+      },
+      "templates": {
+        "title": "SEO-Optimized Web Templates and Independent Projects",
+        "description": "Lightweight web structures built for fast loading, semantic organization and organic search visibility.",
+        "challenge": "Gives every site a fast, semantic foundation that is ready to rank from launch.",
+        "imageAlt": "Screenshot of an SEO-optimized web template"
+      }
+    }
+  },
+  "Stack": {
+    "eyebrow": "Technology",
+    "title": "Tech stack",
+    "subtitle": "Tools and technologies I use to build digital solutions.",
+    "groups": {
+      "development": {
+        "title": "Frontend & Backend Development",
+        "description": "Fast interfaces and server logic for websites and web applications."
+      },
+      "cms": {
+        "title": "CMS & Technical SEO",
+        "description": "Content platforms, e-commerce and measurement."
+      },
+      "workflow": {
+        "title": "Deployment & Workflow",
+        "description": "Version control, API testing and cloud publishing."
+      }
+    }
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Have a project in mind?",
+    "description": "Tell me what you need to build or improve. Let's look at your project together and find a digital solution that fits your goals.",
+    "cta": "Start a conversation",
+    "ctaFallback": "Send me an email",
+    "whatsappMessage": "Hi Luis, I have a project in mind and I'd like to talk it over with you.",
+    "channels": {
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "channelHints": {
+      "email": "Send me the details of your project",
+      "whatsapp": "Direct and fast replies",
+      "linkedin": "Professional background",
+      "github": "Code and projects"
+    },
+    "remote": "I work 100% remotely with clients in Mexico and abroad."
+  },
+  "Footer": {
+    "tagline": "Web development and SEO consulting for businesses that want to grow online.",
+    "navTitle": "Navigation",
+    "socialTitle": "Contact",
+    "copyright": "© {year} Luis Antonio Amezcua Vargas - amevar.com",
+    "backToTop": "Back to top"
+  },
+  "NotFound": {
+    "code": "404",
+    "title": "This page doesn't exist",
+    "description": "The link may be incomplete or the page may have moved.",
+    "cta": "Back to homepage"
+  }
+}
