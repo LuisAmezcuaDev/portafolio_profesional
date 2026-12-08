@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { projects, services } from "@/config/content";
-import { homePath, pathsFor, projectPath, projectsPath, servicePath } from "@/config/routes";
+import { homePath, pathsFor, pricingPath, privacyPath, projectPath, projectsPath, servicePath } from "@/config/routes";
 import { routing, type Locale } from "@/i18n/routing";
 import { absoluteUrl, languageAlternates } from "@/lib/seo";
 
@@ -17,12 +17,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       changeFrequency: "monthly" as const,
     })),
+    { paths: pathsFor(pricingPath), priority: 0.9, changeFrequency: "monthly" },
     { paths: pathsFor(projectsPath), priority: 0.8, changeFrequency: "monthly" },
     ...projects.map(({ id }) => ({
       paths: pathsFor((locale) => projectPath(locale, id)),
       priority: 0.7,
       changeFrequency: "monthly" as const,
     })),
+    { paths: pathsFor(privacyPath), priority: 0.3, changeFrequency: "yearly" },
   ];
 
   return pages.flatMap(({ paths, priority, changeFrequency }) =>

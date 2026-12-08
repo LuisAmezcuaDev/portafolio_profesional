@@ -19,6 +19,8 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 import { ProjectCover } from "@/components/projects/ProjectCover";
 import { ProjectStatusBadge } from "@/components/projects/ProjectStatusBadge";
+import { FaqSection, type FaqItem } from "@/components/sections/FaqSection";
+import { ContactInline } from "@/components/contact/ContactStrip";
 
 interface ProjectPageProps {
   params: Promise<{ locale: string; slug: string }>;
@@ -74,6 +76,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   const t = await getTranslations({ locale, namespace: "Projects" });
   const tServices = await getTranslations({ locale, namespace: "Services" });
   const tCommon = await getTranslations({ locale, namespace: "Common" });
+  const tFaq = await getTranslations({ locale, namespace: "Faq" });
 
   const { id, icon: Icon, status, category, stack, screenshots, demoUrl, relatedService } = project;
   const title = t(`items.${id}.title`);
@@ -256,6 +259,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               >
                 {t("ctaButton")}
               </ButtonLink>
+              <ContactInline locale={locale} className="mt-6" />
             </div>
             <div>
               <p className="text-xs font-semibold tracking-wider text-ice/80 uppercase">{t("relatedServiceLabel")}</p>
@@ -278,6 +282,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           </BentoCard>
         </div>
       </section>
+
+      <FaqSection locale={locale} items={tFaq.raw("projects") as FaqItem[]} />
 
       {/* Otros proyectos */}
       <section aria-labelledby="other-projects-title" className="pt-6 pb-20 sm:pb-28">

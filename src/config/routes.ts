@@ -12,12 +12,16 @@ const locales: readonly Locale[] = ["es", "en"];
 const segments = {
   services: { es: "servicios", en: "services" },
   projects: { es: "proyectos", en: "projects" },
+  pricing: { es: "precios", en: "pricing" },
+  privacy: { es: "aviso-de-privacidad", en: "privacy-notice" },
 } as const satisfies Record<string, Record<Locale, string>>;
 
 export const serviceSlugs: Record<ServiceId, Record<Locale, string>> = {
+  websites: { es: "paginas-web", en: "websites" },
   web: { es: "tiendas-en-linea", en: "online-stores" },
   seo: { es: "auditoria-seo", en: "seo-audit" },
   apps: { es: "aplicaciones-web", en: "web-applications" },
+  maintenance: { es: "mantenimiento-web", en: "website-maintenance" },
 };
 
 export const projectSlugs: Record<ProjectId, Record<Locale, string>> = {
@@ -42,6 +46,14 @@ export function projectsPath(locale: Locale): string {
 
 export function projectPath(locale: Locale, id: ProjectId): string {
   return `${projectsPath(locale)}/${projectSlugs[id][locale]}`;
+}
+
+export function pricingPath(locale: Locale): string {
+  return `/${locale}/${segments.pricing[locale]}`;
+}
+
+export function privacyPath(locale: Locale): string {
+  return `/${locale}/${segments.privacy[locale]}`;
 }
 
 /** La misma ruta expresada en cada idioma (para hreflang y sitemap). */
@@ -80,6 +92,9 @@ export function alternatePath(pathname: string, target: Locale): string {
     const id = findProjectBySlug(current, slug);
     if (id) return projectPath(target, id);
   }
+
+  if (segment === segments.pricing[current]) return pricingPath(target);
+  if (segment === segments.privacy[current]) return privacyPath(target);
 
   return homePath(target);
 }

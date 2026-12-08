@@ -1,17 +1,18 @@
 import { getTranslations } from "next-intl/server";
 import { mainNavigation } from "@/config/navigation";
 import type { Locale } from "@/i18n/routing";
-import { sectionHref } from "@/lib/utils";
+import { navHref, sectionHref } from "@/lib/utils";
 import { LocaleSwitcher } from "./LocaleSwitcher";
 import { Logo } from "./Logo";
 import { MobileMenu } from "./MobileMenu";
+import { ContactInline } from "@/components/contact/ContactStrip";
 
 export async function Navbar({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "Nav" });
   const tCommon = await getTranslations({ locale, namespace: "Common" });
   const tLocale = await getTranslations({ locale, namespace: "LocaleSwitcher" });
 
-  const items = mainNavigation.map((item) => ({ href: sectionHref(locale, item.id), label: t(item.labelKey) }));
+  const items = mainNavigation.map((item) => ({ href: navHref(locale, item), label: t(item.labelKey) }));
   const cta = { href: sectionHref(locale, "contact"), label: t("cta") };
   const switcherProps = {
     currentLocale: locale,
@@ -25,12 +26,12 @@ export async function Navbar({ locale }: { locale: Locale }) {
         <Logo href={`/${locale}`} label={tCommon("brandHome")} />
 
         <nav aria-label={t("label")} className="hidden md:block">
-          <ul className="flex items-center gap-1 lg:gap-2">
+          <ul className="flex items-center gap-0.5 lg:gap-1.5">
             {items.map((item) => (
               <li key={item.href}>
                 <a
                   href={item.href}
-                  className="inline-flex min-h-10 items-center rounded-full px-3 text-sm font-medium text-muted transition-colors hover:text-ice"
+                  className="inline-flex min-h-10 items-center rounded-full px-2.5 text-sm font-medium text-muted transition-colors hover:text-ice lg:px-3"
                 >
                   {item.label}
                 </a>
@@ -56,6 +57,7 @@ export async function Navbar({ locale }: { locale: Locale }) {
           closeLabel={t("closeMenu")}
           menuLabel={t("mobileLabel")}
           localeSwitcher={<LocaleSwitcher {...switcherProps} />}
+          contact={<ContactInline locale={locale} showIntro={false} className="sm:flex-col sm:items-start sm:gap-1" />}
         />
       </div>
     </header>

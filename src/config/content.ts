@@ -8,8 +8,10 @@ import {
   HeartPulse,
   LayoutTemplate,
   Search,
+  MonitorSmartphone,
   ShoppingCart,
   Workflow,
+  Wrench,
 } from "lucide-react";
 import type { ProjectDefinition, ServiceDefinition, StackGroup } from "@/types";
 
@@ -20,9 +22,11 @@ import type { ProjectDefinition, ServiceDefinition, StackGroup } from "@/types";
  */
 
 export const services: readonly ServiceDefinition[] = [
-  { id: "web", icon: ShoppingCart, featured: true, relatedProjects: ["templates", "seo"] },
-  { id: "seo", icon: Search, featured: false, relatedProjects: ["seo", "templates"] },
-  { id: "apps", icon: AppWindow, featured: false, relatedProjects: ["fitness", "health", "weather"] },
+  { id: "websites", icon: MonitorSmartphone, featured: true, offer: "packages", relatedProjects: ["templates", "seo"] },
+  { id: "web", icon: ShoppingCart, featured: true, offer: "packages", relatedProjects: ["templates", "seo"] },
+  { id: "seo", icon: Search, featured: false, offer: "deliverables", relatedProjects: ["seo", "templates"] },
+  { id: "apps", icon: AppWindow, featured: false, offer: "deliverables", relatedProjects: ["fitness", "health", "weather"] },
+  { id: "maintenance", icon: Wrench, featured: false, offer: "plans", relatedProjects: [] },
 ];
 
 /**

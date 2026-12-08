@@ -10,10 +10,12 @@ interface MobileMenuProps {
   closeLabel: string;
   menuLabel: string;
   localeSwitcher: ReactNode;
+  /** Datos de contacto visibles al final del menú. */
+  contact?: ReactNode;
 }
 
 /** Menú desplegable para móviles: accesible con teclado, se cierra con Escape, al elegir un enlace o al pasar a escritorio. */
-export function MobileMenu({ items, cta, openLabel, closeLabel, menuLabel, localeSwitcher }: MobileMenuProps) {
+export function MobileMenu({ items, cta, openLabel, closeLabel, menuLabel, localeSwitcher, contact }: MobileMenuProps) {
   const [open, setOpen] = useState(false);
   const panelId = useId();
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -95,6 +97,7 @@ export function MobileMenu({ items, cta, openLabel, closeLabel, menuLabel, local
               {cta.label}
             </a>
           </div>
+          {contact ? <div className="mt-6 border-t border-white/10 pt-5">{contact}</div> : null}
         </nav>
       </div>
     </div>

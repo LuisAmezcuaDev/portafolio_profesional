@@ -5,6 +5,7 @@ import type { Locale } from "@/i18n/routing";
 import { sectionHref, whatsappOrContact } from "@/lib/utils";
 import { ButtonLink } from "@/components/ui/Button";
 import { StatusDot } from "@/components/ui/Badge";
+import { ContactInline } from "@/components/contact/ContactStrip";
 
 export async function Hero({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "Hero" });
@@ -60,7 +61,9 @@ export async function Hero({ locale }: { locale: Locale }) {
           </ButtonLink>
         </div>
 
-        <ul className="mt-12 flex flex-wrap gap-x-6 gap-y-3 text-sm">
+        <ContactInline locale={locale} className="mt-6" />
+
+        <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm">
           {highlights.map((item) => (
             <li key={item} className="inline-flex items-center gap-2">
               <Check size={16} aria-hidden="true" className="text-accent" />

@@ -13,6 +13,8 @@ import { BentoCard } from "@/components/ui/BentoCard";
 import { ButtonLink } from "@/components/ui/Button";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { ProjectCard } from "@/components/projects/ProjectCard";
+import { FaqSection, type FaqItem } from "@/components/sections/FaqSection";
+import { ContactInline } from "@/components/contact/ContactStrip";
 
 interface ProjectsPageProps {
   params: Promise<{ locale: string }>;
@@ -44,6 +46,7 @@ export default async function ProjectsPage({ params }: ProjectsPageProps) {
   const t = await getTranslations({ locale, namespace: "Projects" });
   const tCommon = await getTranslations({ locale, namespace: "Common" });
   const tContact = await getTranslations({ locale, namespace: "Contact" });
+  const tFaq = await getTranslations({ locale, namespace: "Faq" });
   const cta = whatsappOrContact(locale, tContact("whatsappMessage"));
 
   const jsonLd = {
@@ -100,6 +103,7 @@ export default async function ProjectsPage({ params }: ProjectsPageProps) {
             <div>
               <h2 className="text-2xl font-bold tracking-tight text-ice sm:text-3xl">{t("ctaTitle")}</h2>
               <p className="mt-3 max-w-xl leading-relaxed">{t("ctaText")}</p>
+              <ContactInline locale={locale} className="mt-5" />
             </div>
             <ButtonLink
               href={cta.href}
@@ -114,6 +118,8 @@ export default async function ProjectsPage({ params }: ProjectsPageProps) {
           </BentoCard>
         </div>
       </section>
+
+      <FaqSection locale={locale} items={tFaq.raw("projects") as FaqItem[]} className="pt-0 sm:pt-0" />
     </>
   );
 }

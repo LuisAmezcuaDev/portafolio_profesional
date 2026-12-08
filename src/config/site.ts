@@ -24,9 +24,9 @@ export const siteConfig: SiteConfig = {
   country: "MX",
 
   contact: {
-    email: "la_amevar@outlook.com",
-    // Número provisional. Código de país + 10 dígitos, sin espacios ni signos.
-    whatsappNumber: "524341555378",
+    email: "contacto@amevar.com",
+    // Código de país (52) + 10 dígitos, sin espacios ni signos.
+    whatsappNumber: "524341568312",
   },
 
   social: {

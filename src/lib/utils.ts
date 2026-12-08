@@ -1,6 +1,7 @@
 import { siteConfig } from "@/config/site";
 import type { Locale } from "@/i18n/routing";
-import type { SectionId, SocialNetwork } from "@/types";
+import { pricingPath, projectsPath } from "@/config/routes";
+import type { NavItem, SectionId, SocialNetwork } from "@/types";
 
 /** Une clases condicionales sin dependencias externas. */
 export function cn(...classes: Array<string | false | null | undefined>): string {
@@ -10,6 +11,21 @@ export function cn(...classes: Array<string | false | null | undefined>): string
 /** Ancla a una sección de la página de inicio en el idioma indicado. */
 export function sectionHref(locale: Locale, id: SectionId): string {
   return `/${locale}#${id}`;
+}
+
+/** Destino de un elemento de navegación (sección de inicio o página propia). */
+export function navHref(locale: Locale, item: NavItem): string {
+  if (item.kind === "section") return sectionHref(locale, item.id);
+  return item.page === "pricing" ? pricingPath(locale) : projectsPath(locale);
+}
+
+/** "524341568312" → "+52 434 156 8312" (formato de número mexicano a 10 dígitos). */
+export function formatPhone(digits: string): string {
+  const clean = digits.replace(/\D/g, "");
+  if (clean.length === 12 && clean.startsWith("52")) {
+    return `+52 ${clean.slice(2, 5)} ${clean.slice(5, 8)} ${clean.slice(8)}`;
+  }
+  return `+${clean}`;
 }
 
 /** Devuelve la URL de WhatsApp con mensaje predefinido, o null si el número no está configurado. */
@@ -51,18 +67,18 @@ export function getContactChannels(whatsappMessage: string): ContactChannel[] {
   const { email } = siteConfig.contact;
   const { linkedin, github } = siteConfig.social;
 
-  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    channels.push({ network: "email", href: `mailto:${email}`, display: email, external: false });
-  }
-
   const wa = whatsappUrl(whatsappMessage);
   if (wa) {
     channels.push({
       network: "whatsapp",
       href: wa,
-      display: `+${siteConfig.contact.whatsappNumber.replace(/\D/g, "")}`,
+      display: formatPhone(siteConfig.contact.whatsappNumber),
       external: true,
     });
+  }
+
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    channels.push({ network: "email", href: `mailto:${email}`, display: email, external: false });
   }
 
   if (isValidUrl(linkedin)) {

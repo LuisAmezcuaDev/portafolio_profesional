@@ -4,7 +4,8 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight, Check, Globe, MessageCircle } from "lucide-react";
 import { getProject, services } from "@/config/content";
-import { findServiceBySlug, homePath, pathsFor, projectsPath, servicePath, serviceSlugs } from "@/config/routes";
+import { currentMonthlyPrice, fillVariables, monthlyPlans, packagesFor, priceVariables } from "@/config/pricing";
+import { findServiceBySlug, homePath, pathsFor, pricingPath, projectsPath, servicePath, serviceSlugs } from "@/config/routes";
 import { siteConfig } from "@/config/site";
 import { routing, type Locale } from "@/i18n/routing";
 import { absoluteUrl, buildPageMetadata } from "@/lib/seo";
@@ -16,18 +17,24 @@ import { ButtonLink } from "@/components/ui/Button";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ProjectCard } from "@/components/projects/ProjectCard";
+import { Conditions, PackageCard } from "@/components/pricing/PriceCards";
+import { MonthlyPlansBlock } from "@/components/pricing/MonthlyPlans";
+import { ContactInline } from "@/components/contact/ContactStrip";
+import { Diagnostic } from "@/components/sections/Diagnostic";
+import { FaqSection, type FaqItem } from "@/components/sections/FaqSection";
 
 interface ServicePageProps {
   params: Promise<{ locale: string; slug: string }>;
 }
 
+// Los precios de lanzamiento vencen por fecha: la página se regenera cada 24 horas.
+export const revalidate = 86400;
+
 // Solo existen los slugs definidos en src/config/routes.ts, cada uno en su idioma.
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return routing.locales.flatMap((locale) =>
-    services.map(({ id }) => ({ locale, slug: serviceSlugs[id][locale] })),
-  );
+  return routing.locales.flatMap((locale) => services.map(({ id }) => ({ locale, slug: serviceSlugs[id][locale] })));
 }
 
 async function resolve(params: ServicePageProps["params"]): Promise<{ locale: Locale; id: ServiceId } | null> {
@@ -60,23 +67,51 @@ export default async function ServicePage({ params }: ServicePageProps) {
   setRequestLocale(locale);
 
   const t = await getTranslations({ locale, namespace: "Services" });
+  const tPricing = await getTranslations({ locale, namespace: "Pricing" });
+  const tProjects = await getTranslations({ locale, namespace: "Projects" });
   const tCommon = await getTranslations({ locale, namespace: "Common" });
   const tMeta = await getTranslations({ locale, namespace: "Metadata" });
-  const tProjects = await getTranslations({ locale, namespace: "Projects" });
 
   const service = services.find((item) => item.id === id);
   if (!service) notFound();
-  const { icon: Icon, relatedProjects } = service;
+  const { icon: Icon, relatedProjects, offer } = service;
 
   const intro = t.raw(`items.${id}.intro`) as string[];
   const problems = t.raw(`items.${id}.problems`) as string[];
   const deliverables = t.raw(`items.${id}.deliverables`) as string[];
-  const modes = t.raw(`items.${id}.modes`) as string[];
+  const vars = priceVariables(locale);
+  const modes = (t.raw(`items.${id}.modes`) as string[]).map((text) => fillVariables(text, vars));
   const process = t.raw(`items.${id}.process`) as Array<{ title: string; text: string }>;
-  const price = t(`items.${id}.price`);
+  const faq = t.raw(`items.${id}.faq`) as FaqItem[];
   const cta = whatsappOrContact(locale, t(`items.${id}.whatsappMessage`));
   const otherServices = services.filter((item) => item.id !== id);
+  const servicePackages = packagesFor(id);
   const pageUrl = absoluteUrl(servicePath(locale, id));
+
+  // Precios para los datos estructurados (los mismos que se muestran en la página).
+  const offers =
+    offer === "packages"
+      ? servicePackages.map((item) => ({
+          "@type": "Offer",
+          name: tPricing(`packages.${item.id}.name`),
+          price: item.price,
+          priceCurrency: "MXN",
+          valueAddedTaxIncluded: false,
+        }))
+      : offer === "plans"
+        ? monthlyPlans.map((plan) => ({
+            "@type": "Offer",
+            name: tPricing(`plansList.${plan.id}.name`),
+            priceCurrency: "MXN",
+            priceSpecification: {
+              "@type": "UnitPriceSpecification",
+              price: currentMonthlyPrice(plan),
+              priceCurrency: "MXN",
+              unitCode: "MON",
+              valueAddedTaxIncluded: false,
+            },
+          }))
+        : undefined;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -94,15 +129,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
       url: siteConfig.url,
     },
     areaServed: { "@type": "Country", name: "Mexico" },
-    availableChannel: { "@type": "ServiceChannel", serviceUrl: pageUrl },
-    ...(id === "web"
-      ? {
-          offers: {
-            "@type": "Offer",
-            priceSpecification: { "@type": "PriceSpecification", minPrice: 7500, priceCurrency: "MXN" },
-          },
-        }
-      : {}),
+    ...(offers ? { offers } : {}),
   };
 
   const ctaIcon = <MessageCircle size={18} aria-hidden="true" />;
@@ -139,13 +166,13 @@ export default async function ServicePage({ params }: ServicePageProps) {
             {t(`items.${id}.cta`)}
           </ButtonLink>
           <ButtonLink
-            href="#includes"
+            href="#offer"
             variant="secondary"
             size="lg"
             icon={<ArrowRight size={18} aria-hidden="true" className="transition-transform group-hover:translate-x-0.5" />}
             iconPosition="end"
           >
-            {t("includesTitle")}
+            {offer === "packages" ? t("packagesTitle") : offer === "plans" ? t("plansTitle") : t("includesTitle")}
           </ButtonLink>
         </div>
       </PageHeader>
@@ -182,47 +209,71 @@ export default async function ServicePage({ params }: ServicePageProps) {
         </div>
       </section>
 
-      {/* Qué incluye + inversión */}
-      <section id="includes" aria-labelledby="includes-title" className="py-14 sm:py-20">
+      {/* Oferta: paquetes, planes o entregables */}
+      <section id="offer" aria-labelledby="offer-title" className="py-14 sm:py-20">
         <div className="container-page">
-          <SectionHeading id="includes-title" eyebrow={t(`items.${id}.tech`)} title={t("includesTitle")} />
-          <div className="grid gap-4 lg:grid-cols-[1.5fr_1fr] lg:gap-5">
-            <BentoCard>
-              <ul className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
-                {deliverables.map((item) => (
-                  <li key={item} className="flex items-start gap-3 leading-snug">
-                    <Check size={18} aria-hidden="true" className="mt-0.5 shrink-0 text-accent" />
-                    <span className="text-ice/90">{item}</span>
-                  </li>
+          {offer === "packages" ? (
+            <>
+              <SectionHeading id="offer-title" eyebrow={tPricing("eyebrow")} title={t("packagesTitle")} subtitle={tPricing("subtitle")} />
+              <ul className={cn("grid gap-4 lg:gap-5", servicePackages.length > 1 ? "md:grid-cols-2" : "mx-auto max-w-2xl")}>
+                {servicePackages.map((item) => (
+                  <PackageCard key={item.id} locale={locale} item={item} />
                 ))}
               </ul>
-            </BentoCard>
-            <BentoCard featured className="flex flex-col">
-              <h3 className="text-xl font-bold text-ice">{t("investmentTitle")}</h3>
-              {price ? (
-                <>
-                  <p className="mt-5 text-2xl font-extrabold text-ice">{price}</p>
-                  <p className="mt-2 text-sm leading-relaxed">{t(`items.${id}.priceNote`)}</p>
-                </>
-              ) : null}
-              {modes.length > 0 ? (
-                <ul className="mt-5 grid gap-2">
-                  {modes.map((mode) => (
-                    <li key={mode} className="rounded-xl border border-white/10 bg-ink/60 px-4 py-3 text-sm font-medium text-ice/90">
-                      {mode}
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
-              <div className="mt-auto pt-8">
-                <ButtonLink href={cta.href} external={cta.external} newTabLabel={tCommon("opensInNewTab")} className="w-full" icon={ctaIcon}>
-                  {t(`items.${id}.cta`)}
-                </ButtonLink>
+              <Conditions locale={locale} className="mt-4 lg:mt-5" />
+              <p className="mt-6 text-sm">
+                <a href={pricingPath(locale)} className="inline-flex items-center gap-1.5 font-semibold text-accent hover:text-sky-300">
+                  {tPricing("viewAll")}
+                  <ArrowRight size={16} aria-hidden="true" />
+                </a>
+              </p>
+            </>
+          ) : null}
+
+          {offer === "plans" ? (
+            <>
+              <SectionHeading id="offer-title" eyebrow={tPricing("eyebrow")} title={t("plansTitle")} subtitle={tPricing("maintenanceSubtitle")} />
+              <MonthlyPlansBlock locale={locale} />
+            </>
+          ) : null}
+
+          {offer === "deliverables" ? (
+            <>
+              <SectionHeading id="offer-title" eyebrow={t(`items.${id}.tech`)} title={t("includesTitle")} />
+              <div className="grid gap-4 lg:grid-cols-[1.5fr_1fr] lg:gap-5">
+                <BentoCard>
+                  <ul className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
+                    {deliverables.map((item) => (
+                      <li key={item} className="flex items-start gap-3 leading-snug">
+                        <Check size={18} aria-hidden="true" className="mt-0.5 shrink-0 text-accent" />
+                        <span className="text-ice/90">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </BentoCard>
+                <BentoCard featured className="flex flex-col">
+                  <h3 className="text-xl font-bold text-ice">{t("modeLabel")}</h3>
+                  <ul className="mt-5 grid gap-2">
+                    {modes.map((mode) => (
+                      <li key={mode} className="rounded-xl border border-white/10 bg-ink/60 px-4 py-3 text-sm font-medium text-ice/90">
+                        {mode}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mt-auto pt-8">
+                    <ButtonLink href={cta.href} external={cta.external} newTabLabel={tCommon("opensInNewTab")} className="w-full" icon={ctaIcon}>
+                      {t(`items.${id}.cta`)}
+                    </ButtonLink>
+                  </div>
+                </BentoCard>
               </div>
-            </BentoCard>
-          </div>
+            </>
+          ) : null}
         </div>
       </section>
+
+      {/* Gancho: diagnóstico SEO gratis en la página de SEO */}
+      {id === "seo" ? <Diagnostic locale={locale} /> : null}
 
       {/* Proceso */}
       <section aria-labelledby="process-title" className="py-14 sm:py-20">
@@ -241,24 +292,29 @@ export default async function ServicePage({ params }: ServicePageProps) {
       </section>
 
       {/* Proyectos relacionados */}
-      <section aria-labelledby="related-title" className="py-14 sm:py-20">
-        <div className="container-page">
-          <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-            <h2 id="related-title" className="text-3xl font-bold tracking-tight text-ice sm:text-4xl">
-              {t("relatedProjectsTitle")}
-            </h2>
-            <a href={projectsPath(locale)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-sky-300">
-              {tProjects("viewAll")}
-              <ArrowRight size={16} aria-hidden="true" />
-            </a>
+      {relatedProjects.length > 0 ? (
+        <section aria-labelledby="related-title" className="py-14 sm:py-20">
+          <div className="container-page">
+            <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+              <h2 id="related-title" className="text-3xl font-bold tracking-tight text-ice sm:text-4xl">
+                {t("relatedProjectsTitle")}
+              </h2>
+              <a href={projectsPath(locale)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-sky-300">
+                {tProjects("viewAll")}
+                <ArrowRight size={16} aria-hidden="true" />
+              </a>
+            </div>
+            <ul className={cn("grid gap-4 lg:gap-5", relatedProjects.length >= 3 ? "md:grid-cols-3" : "md:grid-cols-2")}>
+              {relatedProjects.map((projectId) => (
+                <ProjectCard key={projectId} project={getProject(projectId)} locale={locale} variant="compact" />
+              ))}
+            </ul>
           </div>
-          <ul className={cn("grid gap-4 lg:gap-5", relatedProjects.length >= 3 ? "md:grid-cols-3" : "md:grid-cols-2")}>
-            {relatedProjects.map((projectId) => (
-              <ProjectCard key={projectId} project={getProject(projectId)} locale={locale} variant="compact" />
-            ))}
-          </ul>
-        </div>
-      </section>
+        </section>
+      ) : null}
+
+      {/* Preguntas frecuentes del servicio */}
+      <FaqSection locale={locale} items={faq} title={t("faqTitle")} />
 
       {/* CTA final + otros servicios */}
       <section aria-labelledby="service-cta-title" className="py-14 sm:py-20">
@@ -271,6 +327,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
             <ButtonLink href={cta.href} external={cta.external} newTabLabel={tCommon("opensInNewTab")} size="lg" className="mt-8" icon={ctaIcon}>
               {t(`items.${id}.cta`)}
             </ButtonLink>
+            <ContactInline locale={locale} className="mt-6" />
           </BentoCard>
           <BentoCard>
             <h2 className="text-xl font-bold text-ice">{t("otherServicesTitle")}</h2>

@@ -28,10 +28,46 @@ npm run typecheck  # Verificación de TypeScript
 | Servicio: tiendas en línea | `/es/servicios/tiendas-en-linea` | `/en/services/online-stores` |
 | Servicio: auditoría SEO | `/es/servicios/auditoria-seo` | `/en/services/seo-audit` |
 | Servicio: aplicaciones web | `/es/servicios/aplicaciones-web` | `/en/services/web-applications` |
+| Servicio: páginas web | `/es/servicios/paginas-web` | `/en/services/websites` |
+| Servicio: mantenimiento | `/es/servicios/mantenimiento-web` | `/en/services/website-maintenance` |
+| Precios | `/es/precios` | `/en/pricing` |
+| Aviso de privacidad | `/es/aviso-de-privacidad` | `/en/privacy-notice` |
 | Todos los proyectos | `/es/proyectos` | `/en/projects` |
 | Proyecto (5 páginas) | `/es/proyectos/<slug>` | `/en/projects/<slug>` |
 
 Las URLs y slugs traducidos se definen en `src/config/routes.ts`. El selector ES | EN traduce la URL completa (por ejemplo `/es/servicios/tiendas-en-linea` → `/en/services/online-stores`).
+
+## Precios y planes mensuales
+
+Todos los precios viven en **`src/config/pricing.ts`**:
+
+- **Paquetes** (`packages`): landing, sitio y tienda, con días de entrega.
+- **Planes mensuales** (`monthlyPlans`): Esencial, Crecimiento, Profesional y Avanzado. Cada plan define su precio y lo que incluye (`features`: cambios, artículos, páginas mejoradas, publicaciones en Google, reporte, etc.). Las tarjetas y la tabla comparativa se generan solas a partir de estos datos.
+- **Plan protagonista**: `featured: true` (hoy Crecimiento).
+- **Precio de lanzamiento**: `launch: { price, until }`. Al pasar la fecha, el sitio vuelve al precio normal solo, porque las páginas con precios se regeneran cada 24 horas. Para quitarlo antes, pon `launch: null`.
+- **Descuentos por pagar por adelantado** (`prepayOptions`): 5% por 3 meses y 10% por 6 meses. No se acumulan con el precio de lanzamiento.
+- **Bonos**: los planes de contenido (`content: true`) incluyen la auditoría SEO al pagar 3 o 6 meses; `bonusArticlesOn6Months` da artículos extra el primer mes.
+- **Renovación básica** (`renewalPrice`): solo hosting, dominio y candado de seguridad desde el segundo año.
+
+Los textos pueden usar variables: `{landing}`, `{site}`, `{store}`, `{landingDays}`, `{siteDays}`, `{storeDays}`, `{renewal}`, `{revisions}`, `{essential}`, `{growth}`, `{professional}`, `{advanced}` y `{plansFrom}`.
+
+## Preguntas frecuentes
+
+- Generales (inicio y precios): `messages/*.json` → `Faq.general`
+- Proyectos: `Faq.projects`
+- De cada servicio: `Services.items.<servicio>.faq`
+
+Cada bloque de preguntas genera también los datos estructurados `FAQPage`.
+
+## Contacto (sin formulario)
+
+El sitio no tiene formulario. En la sección de Contacto hay botones por tema ("Quiero una página web", "Quiero mi diagnóstico SEO gratis", etc.) que abren WhatsApp con un mensaje distinto ya escrito, y un enlace de correo con asunto y texto listos. Los temas y mensajes se editan en `messages/*.json` → `Contact.topics`.
+
+El WhatsApp y el correo se muestran como texto visible en el inicio (bajo los botones principales), en la franja entre "Sobre mí" y "Servicios", en los cierres de cada página, en las preguntas frecuentes, en el menú móvil y en el pie de página. Todo sale de `src/config/site.ts`.
+
+## Aviso de privacidad
+
+Es una base redactada conforme a la LFPDPPP (DOF 20-03-2025). **Debe revisarlo un abogado** antes de publicar. La ley pide el domicilio del responsable: agrégalo en `messages/*.json` → `Privacy.sections[0]`. Si cambias el texto, actualiza `PRIVACY_UPDATED` en `src/app/[locale]/privacy/page.tsx`.
 
 ## Datos de contacto
 

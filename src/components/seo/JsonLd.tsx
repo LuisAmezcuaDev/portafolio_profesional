@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { services, stackGroups } from "@/config/content";
+import { packagesFor } from "@/config/pricing";
 import { siteConfig } from "@/config/site";
 import type { Locale } from "@/i18n/routing";
 import { getSameAs } from "@/lib/utils";
@@ -33,11 +34,13 @@ export async function JsonLd({ locale }: { locale: Locale }) {
         provider: { "@id": personId },
       },
     };
-    if (id === "web") {
+    const list = packagesFor(id);
+    if (list.length > 0) {
       offer.priceSpecification = {
         "@type": "PriceSpecification",
-        minPrice: 7500,
+        minPrice: Math.min(...list.map((item) => item.price)),
         priceCurrency: "MXN",
+        valueAddedTaxIncluded: false,
       };
     }
     return offer;

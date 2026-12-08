@@ -26,7 +26,9 @@
     "cta": "Get a quote",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "mobileLabel": "Navigation menu"
+    "mobileLabel": "Navigation menu",
+    "pricing": "Pricing",
+    "faq": "FAQ"
   },
   "LocaleSwitcher": {
     "label": "Site language",
@@ -38,7 +40,7 @@
     "role": "Web Developer & SEO Consultant",
     "valueProp": "I help entrepreneurs and small businesses build their online presence from the ground up: I develop websites, online stores and custom applications that are technically optimized to rank on Google and turn visitors into customers.",
     "ctaPrimary": "Message me on WhatsApp",
-    "ctaSecondary": "See projects and services",
+    "ctaSecondary": "See services and pricing",
     "whatsappMessage": "Hi Luis, I found your website amevar.com and I'd like to talk about a project.",
     "highlights": [
       "Websites and online stores",
@@ -80,178 +82,375 @@
   "Services": {
     "eyebrow": "Services",
     "title": "Services",
-    "subtitle": "Digital solutions to help your business grow.",
+    "subtitle": "Everything you need to be online and help your customers find you.",
     "idealLabel": "Ideal for",
     "includesLabel": "What's included",
-    "modeLabel": "Engagement",
-    "featuredBadge": "Core service",
-    "items": {
-      "web": {
-        "title": "Websites and Online Stores",
-        "tech": "WordPress and WooCommerce",
-        "ideal": "Entrepreneurs and small businesses that want to sell their products or services online.",
-        "deliverables": [
-          "Custom responsive web design",
-          "WordPress and WooCommerce setup",
-          "Shopping cart",
-          "Payment gateway integration",
-          "Initial product catalog upload",
-          "SSL setup through your hosting provider",
-          "Speed optimization",
-          "Basic training to manage your site"
-        ],
-        "price": "Starter package from $7,500 MXN",
-        "priceNote": "Reference price. The final amount depends on the scope and requirements of your project.",
-        "modes": [],
-        "cta": "Request a quote",
-        "whatsappMessage": "Hi Luis, I'd like a quote for a WordPress and WooCommerce website or online store.",
-        "metaTitle": "WordPress and WooCommerce Online Store Development | AMEVAR",
-        "metaDescription": "Design and development of websites and online stores with WordPress and WooCommerce for entrepreneurs and small businesses. Starter package from $7,500 MXN.",
-        "headline": "Website and online store development with WordPress and WooCommerce",
-        "intro": [
-          "If you sell products or services and still rely only on social media or direct messages to close every sale, an online store gives you a space of your own where customers can browse your catalog and buy at any time.",
-          "I build sites with WordPress and WooCommerce: custom responsive design, shopping cart, payment gateways and a technical foundation optimized to load fast and rank on Google. At the end I show you how to manage it so you can update your products without depending on anyone."
-        ],
-        "problems": [
-          "Selling online with your own catalog, not only through social media",
-          "Accepting online payments in an organized way",
-          "Having a fast website that Google can understand and rank"
-        ],
-        "process": [
-          {
-            "title": "Discovery",
-            "text": "We talk about your business, your products and what you need the site to do."
-          },
-          {
-            "title": "Proposal",
-            "text": "I define the scope, deliverables and investment based on your requirements."
-          },
-          {
-            "title": "Development",
-            "text": "I design and build the site, set up the store and upload the initial catalog."
-          },
-          {
-            "title": "Launch and training",
-            "text": "I check speed and functionality, publish the site and train you to manage it."
-          }
-        ]
-      },
-      "seo": {
-        "title": "SEO Consulting and Audits",
-        "tech": "Technical and On-Page SEO",
-        "ideal": "Businesses that already have a website but need to improve their visibility on Google.",
-        "deliverables": [
-          "Technical and content audit",
-          "Keyword research",
-          "On-Page optimization",
-          "Semantic structure",
-          "Optimization with Rank Math",
-          "Google Search Console setup",
-          "Google Analytics 4 setup",
-          "Google Business Profile",
-          "Findings and recommendations report"
-        ],
-        "price": "",
-        "priceNote": "",
-        "modes": [
-          "One-time audit",
-          "Monthly follow-up plan based on your goals"
-        ],
-        "cta": "Request an SEO audit",
-        "whatsappMessage": "Hi Luis, I'm interested in an SEO audit for my website.",
-        "metaTitle": "SEO Audits and Consulting for Businesses | AMEVAR",
-        "metaDescription": "Technical and content SEO audits, keyword research and On-Page optimization with Rank Math, Search Console and GA4 to improve your visibility on Google.",
-        "headline": "SEO consulting and audits to improve your visibility on Google",
-        "intro": [
-          "Having a website does not guarantee that customers will find you. If your site does not show up on Google when people search for what you offer, those visits go to your competitors.",
-          "I review your site at a technical and content level, identify what is holding back its rankings and deliver a clear report with prioritized findings and recommendations. I also set up measurement tools so you know what is working."
-        ],
-        "problems": [
-          "Showing up on Google when customers search for what you sell",
-          "Finding the technical issues that hold back your rankings",
-          "Measuring traffic and results with Search Console and Google Analytics 4"
-        ],
-        "process": [
-          {
-            "title": "Initial audit",
-            "text": "I analyze the technical structure, the content and how your site currently performs on Google."
-          },
-          {
-            "title": "Research",
-            "text": "I identify the keywords your customers use to find businesses like yours."
-          },
-          {
-            "title": "Optimization",
-            "text": "I apply On-Page, semantic structure and Rank Math configuration improvements."
-          },
-          {
-            "title": "Measurement and follow-up",
-            "text": "I set up Search Console and GA4 and deliver a report with findings and next steps."
-          }
-        ]
-      },
-      "apps": {
-        "title": "Custom Web Application Development",
-        "tech": "Next.js and Django",
-        "ideal": "Projects that need custom logic, admin dashboards, process automation or MVPs.",
-        "deliverables": [
-          "Frontend and Backend development",
-          "Next.js and Django",
-          "Database architecture",
-          "API integration",
-          "Cloud deployment on Railway and Render",
-          "Version control with Git and GitHub"
-        ],
-        "price": "",
-        "priceNote": "",
-        "modes": [
-          "Custom quote based on scope and complexity"
-        ],
-        "cta": "Discuss your project",
-        "whatsappMessage": "Hi Luis, I'd like to talk about a custom web application.",
-        "metaTitle": "Custom Web Application Development with Next.js and Django | AMEVAR",
-        "metaDescription": "Custom web applications, admin dashboards, process automation and MVPs built with Next.js and Django and deployed to the cloud.",
-        "headline": "Custom web application development with Next.js and Django",
-        "intro": [
-          "When a template or a plugin is no longer enough, you need an application built around the way you work: with your own logic, your data and your processes.",
-          "I develop complete web applications, from frontend to backend, with Next.js and Django. I design the database, integrate the APIs you need and deploy the project to the cloud on Railway or Render, with version control in Git and GitHub from day one."
-        ],
-        "problems": [
-          "Automating processes that are done by hand or in spreadsheets today",
-          "Having an admin dashboard tailored to your operation",
-          "Validating an idea with a working MVP before overinvesting"
-        ],
-        "process": [
-          {
-            "title": "Definition",
-            "text": "We understand the problem, the users and the essential features."
-          },
-          {
-            "title": "Architecture",
-            "text": "I design the database, integrations and application structure."
-          },
-          {
-            "title": "Iterative development",
-            "text": "I build in stages and share progress so each part can be validated."
-          },
-          {
-            "title": "Deployment",
-            "text": "I publish the application to the cloud and document what is needed to keep it going."
-          }
-        ]
-      }
-    },
-    "viewDetails": "View service details",
+    "modeLabel": "How it is priced",
+    "featuredBadge": "Most requested",
+    "viewDetails": "View details",
+    "fromLabel": "From",
+    "plusTax": "+ VAT",
+    "quoteLabel": "Custom quote",
+    "perYear": "per year",
+    "perMonth": "per month",
     "problemsTitle": "What it solves",
     "includesTitle": "What's included",
-    "investmentTitle": "Investment and engagement",
+    "packagesTitle": "Packages and pricing",
+    "plansTitle": "Monthly plans",
     "processTitle": "How we work",
     "relatedProjectsTitle": "Related projects",
     "otherServicesTitle": "Other services",
     "ctaTitle": "Ready to get started?",
-    "ctaText": "Tell me about your business and I will put together a proposal based on your goals.",
-    "remoteNote": "I work 100% remotely with clients in Mexico and abroad.",
-    "idealTitle": "Who it's for"
+    "ctaText": "Message me on WhatsApp, tell me about your business and I will reply with a proposal.",
+    "remoteNote": "I work 100% online with clients across Mexico and abroad.",
+    "idealTitle": "Who it's for",
+    "faqTitle": "Frequently asked questions about this service",
+    "items": {
+      "websites": {
+        "title": "WordPress Websites",
+        "tech": "Landing page or full website",
+        "ideal": "Businesses and professionals who need a website so customers can find them and get in touch.",
+        "metaTitle": "WordPress Websites for Businesses and Professionals | AMEVAR",
+        "metaDescription": "Landing page from $6,900 MXN and website from $11,900 MXN + VAT, with hosting and domain for the first year. Mobile-friendly design, WhatsApp button and ready for Google.",
+        "headline": "WordPress websites that help customers find you and get in touch",
+        "intro": [
+          "If customers only find you through referrals or social media today, a website gives you your own place online where they can learn what you do and message you in one click.",
+          "There are two options: a landing page, which is a single page to present your business or a service, or a full website with several pages that you can update yourself."
+        ],
+        "problems": [
+          "Being found on Google, not only on social media",
+          "Getting WhatsApp messages straight from your website",
+          "Looking professional and building trust at first glance"
+        ],
+        "process": [
+          {
+            "title": "We talk",
+            "text": "You tell me about your business and what you want your website to achieve."
+          },
+          {
+            "title": "Proposal",
+            "text": "I send you the package, the final price and the delivery date."
+          },
+          {
+            "title": "Design",
+            "text": "I build your site with your text, photos and colors, and show it to you."
+          },
+          {
+            "title": "Launch",
+            "text": "We make adjustments, I publish it and show you how to use it."
+          }
+        ],
+        "deliverables": [],
+        "modes": [],
+        "cta": "Get a quote for my website",
+        "whatsappMessage": "Hi Luis, I'm interested in a website for my business.",
+        "faq": [
+          {
+            "q": "What's the difference between a landing page and a website?",
+            "a": "A landing page is one long page, ideal to present a business or a service and receive messages. A website has several pages (for example Home, About, Services and Contact) and a panel so you can change text and images yourself."
+          },
+          {
+            "q": "Can I change the text and photos myself?",
+            "a": "With the website, yes: it includes a simple panel and a session to show you how to use it. On the landing page I make the changes; you can request them with the maintenance plan."
+          },
+          {
+            "q": "Do I need my text and photos ready?",
+            "a": "Yes. You send me your text, photos and logo, and I arrange and polish them so they look good. If you do not have them yet, I will tell you what you need and how to prepare it."
+          },
+          {
+            "q": "Will my website look good on phones?",
+            "a": "Yes. Every site is designed to look good on phones, tablets and computers."
+          },
+          {
+            "q": "Can I start with a landing page and grow later?",
+            "a": "Yes. Later on your landing page can become a full website and I only quote what is missing."
+          }
+        ]
+      },
+      "web": {
+        "title": "Online Stores with WooCommerce",
+        "tech": "WordPress + WooCommerce",
+        "ideal": "Entrepreneurs and small businesses that want to sell their products online.",
+        "metaTitle": "WordPress and WooCommerce Online Stores | AMEVAR",
+        "metaDescription": "WooCommerce online store from $17,900 MXN + VAT: up to 20 products, card payments, shipping, hosting and domain for the first year. No sales commission from me.",
+        "headline": "WordPress and WooCommerce online stores to sell on the internet",
+        "intro": [
+          "If you sell products and still close every sale through messages or social media, an online store gives you your own space where customers browse your catalog and buy at any time.",
+          "The store is yours: you pay no monthly fee to a platform and I take no commission on your sales. It includes a cart, card payments, shipping and a session to show you how to manage products and orders."
+        ],
+        "problems": [
+          "Selling online with your own catalog, not only on social media",
+          "Getting paid by card or bank transfer in an organized way",
+          "Having a fast store that Google can find"
+        ],
+        "process": [
+          {
+            "title": "We talk",
+            "text": "You tell me what you sell, how you get paid and how you ship."
+          },
+          {
+            "title": "Proposal",
+            "text": "I send you the package, the final price and the delivery date."
+          },
+          {
+            "title": "Build",
+            "text": "I design the store, connect payments and upload your products."
+          },
+          {
+            "title": "Launch",
+            "text": "We run test purchases, I publish it and show you how to manage it."
+          }
+        ],
+        "deliverables": [],
+        "modes": [],
+        "cta": "Get a quote for my store",
+        "whatsappMessage": "Hi Luis, I'm interested in a WooCommerce online store.",
+        "faq": [
+          {
+            "q": "Which payment methods can my customers use?",
+            "a": "Credit or debit card through a payment platform (Mercado Pago or Stripe, you choose one) and bank transfer. A second payment platform is quoted separately."
+          },
+          {
+            "q": "Do I pay a commission on each sale?",
+            "a": "I take no commission on your sales. The payment platform (Mercado Pago or Stripe) does charge a fee for each card payment, according to its own rates."
+          },
+          {
+            "q": "What if I have more than 20 products?",
+            "a": "I show you how to upload them yourself, it is simple. If you prefer that I upload them, I quote the extra products."
+          },
+          {
+            "q": "How is shipping calculated?",
+            "a": "It is set up with a flat rate or by zone. An automatic carrier rate calculator can be added at an extra cost."
+          },
+          {
+            "q": "Can I manage my orders and products?",
+            "a": "Yes. From the panel you see your orders, change prices and add products. When I hand over the store I give you a training session."
+          },
+          {
+            "q": "Do I have to pay a monthly fee?",
+            "a": "You pay no monthly fee to any platform. The first year includes hosting and domain; from the second year renewal costs {renewal} + VAT per year, or you can choose the monthly maintenance plan."
+          }
+        ]
+      },
+      "seo": {
+        "title": "SEO Audits and Consulting",
+        "tech": "Ranking on Google",
+        "ideal": "Businesses that already have a website but do not show up on Google when customers search for them.",
+        "metaTitle": "SEO Audits and Consulting for Businesses | AMEVAR",
+        "metaDescription": "Free SEO check-up and full website audit: I tell you what keeps you off Google and what to fix first, in plain language.",
+        "headline": "SEO consulting and audits so your business shows up on Google",
+        "intro": [
+          "Having a website does not guarantee that customers will find you. If you do not show up on Google when they search for what you sell, those visits go to your competitors.",
+          "I review your site the way Google does, find what is holding you back and give you a clear, jargon-free report with what to fix first. I also set up the tools so you know how many people visit you."
+        ],
+        "problems": [
+          "Showing up on Google when customers search for what you sell",
+          "Finding the errors that stop Google from showing your site",
+          "Knowing how many people visit you and where they come from"
+        ],
+        "process": [
+          {
+            "title": "Free check-up",
+            "text": "I review your site and send you the most important issues."
+          },
+          {
+            "title": "Full review",
+            "text": "I analyze your site in depth and the words people use to find you."
+          },
+          {
+            "title": "Improvements",
+            "text": "I fix titles, text and the way your pages are organized."
+          },
+          {
+            "title": "Measurement",
+            "text": "I connect the Google tools and give you a report with next steps."
+          }
+        ],
+        "deliverables": [
+          "Full review of your site, technical and content",
+          "Research of the words your customers use to find you",
+          "Improvements to titles, text and page structure",
+          "Google Search Console setup",
+          "Google Analytics 4 setup to measure your visits",
+          "Setup or improvement of your Google business profile (Google Business Profile)",
+          "Clear report with what I found and what to do first"
+        ],
+        "modes": [
+          "One-time audit: quoted according to the size of your site",
+          "Monthly content and SEO plans from {growth} + VAT per month, with the audit included when you pay 3 or 6 months"
+        ],
+        "cta": "Get my free check-up",
+        "whatsappMessage": "Hi Luis, I would like my free SEO check-up. My website is: ",
+        "faq": [
+          {
+            "q": "How soon will I see results?",
+            "a": "SEO is not instant. Fixes show up within weeks, but moving up usually takes a few months, depending on your competition and your site."
+          },
+          {
+            "q": "Do you guarantee first place on Google?",
+            "a": "No. Nobody can honestly guarantee a position on Google, because Google decides. What I do is fix what holds you back and measure progress so you can see what works."
+          },
+          {
+            "q": "What's the difference between the free check-up and the audit?",
+            "a": "The free check-up is a quick review with the most important issues. The audit is a complete review of your whole site, with a detailed report and a work plan."
+          },
+          {
+            "q": "Does it work if my site is not built with WordPress?",
+            "a": "Yes. The review works for any site. To apply some improvements I need access to your site or to work with whoever manages it."
+          },
+          {
+            "q": "Do I need to give you access to my site?",
+            "a": "For the free check-up, no: I only need your website address. For the audit and improvements I do need access to your site and your Google tools."
+          },
+          {
+            "q": "How much does the audit cost?",
+            "a": "If you get a content plan and pay 3 or 6 months, the audit is included. If you want it on its own, it depends on the size of your site: first I do the free check-up and then I give you a fixed price."
+          }
+        ]
+      },
+      "apps": {
+        "title": "Custom Web Applications",
+        "tech": "Next.js and Django",
+        "ideal": "Businesses that need their own system: dashboards, task automation or a first version to test an idea.",
+        "metaTitle": "Custom Web Application Development | AMEVAR",
+        "metaDescription": "Custom web applications with Next.js and Django: business dashboards, task automation and first versions of your idea. Quoted per project.",
+        "headline": "Custom web applications for your business",
+        "intro": [
+          "When a website or a template is no longer enough, you need a system built around the way you work, with your information and your processes.",
+          "I build complete web applications: what users see and what runs behind the scenes. I design where your information is stored, connect the services you already use and publish the application online."
+        ],
+        "problems": [
+          "Automating tasks you do by hand or in spreadsheets today",
+          "Having a dashboard tailored to your operation",
+          "Testing your idea with a first version before overinvesting"
+        ],
+        "process": [
+          {
+            "title": "Understand",
+            "text": "We talk about the problem, who will use the system and what is essential."
+          },
+          {
+            "title": "Plan",
+            "text": "I define how it will work, what data it will store and what it will connect to."
+          },
+          {
+            "title": "Build in stages",
+            "text": "I develop in stages and show you progress so each one can be validated."
+          },
+          {
+            "title": "Launch",
+            "text": "I put the application online and document everything."
+          }
+        ],
+        "deliverables": [
+          "Complete design and development: what you see and what runs behind it",
+          "Database to store your information in an organized way",
+          "Connection with other systems or services you already use",
+          "Cloud publishing (Railway or Render)",
+          "Code stored and backed up on GitHub"
+        ],
+        "modes": [
+          "Custom quote based on what you need"
+        ],
+        "cta": "Talk about my project",
+        "whatsappMessage": "Hi Luis, I would like to talk about a custom web application.",
+        "faq": [
+          {
+            "q": "How much does a custom application cost?",
+            "a": "It depends on what it needs to do. After we talk I send you a proposal with a fixed price and timeline. It often makes sense to start with a simple first version and grow later."
+          },
+          {
+            "q": "What is a first version or MVP?",
+            "a": "It is a version with only the essentials to test your idea with real users before investing in every feature."
+          },
+          {
+            "q": "Will I own the code?",
+            "a": "Yes. When the project is finished and paid in full, I hand over the code and all access."
+          },
+          {
+            "q": "How long does it take?",
+            "a": "It depends on the size of the project. The proposal includes the stages and a date for each one."
+          },
+          {
+            "q": "Can you maintain it afterwards?",
+            "a": "Yes. Support and new features are quoted separately, based on what you need."
+          }
+        ]
+      },
+      "maintenance": {
+        "title": "Maintenance and SEO Content",
+        "tech": "Monthly plans",
+        "ideal": "Businesses that already have a website and want someone to keep it up to date, publish content and help it grow on Google.",
+        "metaTitle": "Monthly Website Maintenance and SEO Content Plans | AMEVAR",
+        "metaDescription": "Monthly plans for maintenance, changes, blog articles, SEO improvements and reports for your website. Discount when you pay 3 or 6 months.",
+        "headline": "Monthly plans to keep your website up to date and growing on Google",
+        "intro": [
+          "A website needs constant care: updates, backups, photo and price changes, and new content so Google keeps showing it.",
+          "Choose based on what you need: the Essential plan if you only want your site up to date with small changes, or a content plan if you want me to publish articles, improve your pages and measure your results every month. You just message me on WhatsApp."
+        ],
+        "problems": [
+          "Keeping your site up to date without worrying about updates or backups",
+          "Publishing new content every month to show up in more Google searches",
+          "Knowing each month how many people visit you and what is working"
+        ],
+        "process": [
+          {
+            "title": "Initial review",
+            "text": "I review your site and, if you pay 3 or 6 months of a content plan, I run the full SEO audit."
+          },
+          {
+            "title": "Monthly plan",
+            "text": "We agree on the article topics and changes for the month."
+          },
+          {
+            "title": "Ongoing work",
+            "text": "I publish, improve and update your site."
+          },
+          {
+            "title": "Report",
+            "text": "I send you the month's results and next steps."
+          }
+        ],
+        "deliverables": [],
+        "modes": [],
+        "cta": "Choose my plan",
+        "whatsappMessage": "Hi Luis, I'm interested in a monthly plan for my website.",
+        "faq": [
+          {
+            "q": "Is there a lock-in period?",
+            "a": "No. You pay month to month and can cancel by letting me know before your next payment. For content plans I recommend 3 to 6 months, because that is when SEO starts to show results."
+          },
+          {
+            "q": "What discount do I get for paying several months?",
+            "a": "5% for 3 months and 10% for 6 months. On content plans, paying 3 or 6 months also includes the full SEO audit. The launch price cannot be combined with these discounts."
+          },
+          {
+            "q": "What counts as a small change?",
+            "a": "For example: changing a text or a photo, updating prices or opening hours, or adding a product. Redesigns, new pages or new features are quoted separately."
+          },
+          {
+            "q": "Do unused changes or articles roll over?",
+            "a": "No. Each month has its own number of changes and articles; anything unused does not carry over."
+          },
+          {
+            "q": "Who chooses the article topics?",
+            "a": "At the start of each month I propose topics based on what your customers search for on Google, and you approve them. Each article includes one round of edits."
+          },
+          {
+            "q": "What does the SEO audit include?",
+            "a": "A complete review of your site, technical and content, the words people use to find you and a report with what to improve first. It is included when you pay 3 or 6 months of a content plan."
+          },
+          {
+            "q": "Can I switch plans?",
+            "a": "Yes. You can upgrade at any time. Downgrades happen at the end of the period you already paid for."
+          },
+          {
+            "q": "Can I get a plan if someone else built my site?",
+            "a": "Yes, as long as it is built with WordPress. I review it first and tell you whether it is in good shape or needs fixes before we start."
+          }
+        ]
+      }
+    }
   },
   "Projects": {
     "eyebrow": "Portfolio",
@@ -351,7 +550,7 @@
   "Contact": {
     "eyebrow": "Contact",
     "title": "Have a project in mind?",
-    "description": "Tell me what you need to build or improve. Let's look at your project together and find a digital solution that fits your goals.",
+    "description": "Message me on WhatsApp or by email and I will reply with a proposal for your project.",
     "cta": "Start a conversation",
     "ctaFallback": "Send me an email",
     "whatsappMessage": "Hi Luis, I have a project in mind and I'd like to talk it over with you.",
@@ -367,7 +566,39 @@
       "linkedin": "Professional background",
       "github": "Code and projects"
     },
-    "remote": "I work 100% remotely with clients in Mexico and abroad."
+    "remote": "I work 100% remotely with clients in Mexico and abroad.",
+    "orChannels": "Or reach me directly",
+    "quickTitle": "What would you like to talk about?",
+    "quickText": "Pick a topic and WhatsApp will open with your message ready to send.",
+    "quickEmail": "Prefer email? Write to",
+    "emailSubject": "Project for my business",
+    "emailBody": "Hi Luis, I am interested in working with you. Here is my project:",
+    "topics": {
+      "website": {
+        "label": "I want a website",
+        "message": "Hi Luis, I would like a quote for a website for my business."
+      },
+      "store": {
+        "label": "I want an online store",
+        "message": "Hi Luis, I would like a quote for an online store."
+      },
+      "diagnostic": {
+        "label": "I want my free SEO check-up",
+        "message": "Hi Luis, I would like my free SEO check-up. My website is: "
+      },
+      "plan": {
+        "label": "I am interested in a monthly plan",
+        "message": "Hi Luis, I am interested in a monthly maintenance or content plan."
+      },
+      "apps": {
+        "label": "I need a custom application",
+        "message": "Hi Luis, I would like to talk about a custom web application."
+      },
+      "other": {
+        "label": "Something else, or not sure what I need",
+        "message": "Hi Luis, I have a project in mind and would like your guidance."
+      }
+    }
   },
   "Footer": {
     "tagline": "Web development and SEO consulting for businesses that want to grow online.",
@@ -376,12 +607,393 @@
     "copyright": "© {year} Luis Antonio Amezcua Vargas - amevar.com",
     "backToTop": "Back to top",
     "servicesTitle": "Services",
-    "projectsLink": "All projects"
+    "projectsLink": "All projects",
+    "privacy": "Privacy notice",
+    "pricingLink": "Pricing",
+    "socialProfiles": "Profiles"
   },
   "NotFound": {
     "code": "404",
     "title": "This page doesn't exist",
     "description": "The link may be incomplete or the page may have moved.",
     "cta": "Back to homepage"
+  },
+  "Pricing": {
+    "eyebrow": "Pricing",
+    "title": "Clear pricing",
+    "subtitle": "Pick the package you need. The price includes hosting and domain for the first year.",
+    "metaTitle": "WordPress Website and Online Store Pricing | AMEVAR",
+    "metaDescription": "Landing page from $6,900, website from $11,900 and online store from $17,900 MXN + VAT, with hosting and domain for the first year. Monthly maintenance and SEO content plans.",
+    "pageTitle": "Pricing",
+    "pageSubtitle": "Published prices, no fine print. Every package includes hosting and domain for the first year.",
+    "from": "From",
+    "plusTax": "+ VAT",
+    "oneTime": "one-time payment",
+    "perYear": "per year",
+    "perMonth": "per month",
+    "recommended": "Recommended",
+    "includesLabel": "Includes",
+    "excludesLabel": "Not included",
+    "deliveryLabel": "Delivery",
+    "deliveryValue": "{days} business days",
+    "minMonths": "{months}-month minimum",
+    "choose": "I want this package",
+    "choosePlan": "I want this plan",
+    "whatsappPackage": "Hi Luis, I'm interested in the {name} package ({price} + VAT).",
+    "whatsappPlan": "Hi Luis, I'm interested in the {name} plan ({price} + VAT per month).",
+    "viewAll": "See all prices and terms",
+    "viewService": "View service details",
+    "conditionsTitle": "Clear terms",
+    "conditions": [
+      "Prices are before VAT and I issue invoices (facturas).",
+      "You pay by bank transfer: 50% to start and 50% on delivery.",
+      "Hosting and domain included for the first year. The domain is registered in your name.",
+      "From the second year: basic renewal at {renewal} + VAT per year, or a monthly plan from {plansFrom} + VAT.",
+      "Includes {revisions} rounds of changes before launch.",
+      "Delivery days start once I receive your text and photos."
+    ],
+    "otherTitle": "Other services",
+    "otherText": "SEO audits and custom applications are quoted per project. The SEO check-up is free.",
+    "maintenanceTitle": "Monthly plans",
+    "maintenanceSubtitle": "Maintenance, content and SEO to keep your website growing. Pay month to month, no lock-in.",
+    "packages": {
+      "landing": {
+        "name": "Landing page",
+        "tagline": "A single page to present your business or a service and receive messages.",
+        "includes": [
+          "1 page with up to 6 sections",
+          "Design that looks good on phones and computers",
+          "WhatsApp button and contact form",
+          "Ready to be found on Google",
+          "Hosting and domain for 1 year",
+          "{revisions} rounds of changes"
+        ],
+        "excludes": [
+          "Logo and professional photography",
+          "Online store or payments",
+          "Blog",
+          "Second language"
+        ]
+      },
+      "site": {
+        "name": "Website",
+        "tagline": "Several pages to show everything you offer, with a panel so you can update it yourself.",
+        "includes": [
+          "Up to 6 pages (Home, About, Services, Contact...)",
+          "Panel to change text and images yourself",
+          "Design that looks good on phones and computers",
+          "WhatsApp button and contact form",
+          "Ready for Google and connected to Google Search Console",
+          "Hosting and domain for 1 year",
+          "{revisions} rounds of changes",
+          "1 session to show you how to use it"
+        ],
+        "excludes": [
+          "Online store or payments",
+          "Logo and professional photography",
+          "Writing text from scratch",
+          "Second language"
+        ]
+      },
+      "store": {
+        "name": "Online store",
+        "tagline": "Your own store to sell online, take card payments and manage your orders.",
+        "includes": [
+          "Up to 20 products uploaded (I show you how to add the rest)",
+          "Cart and card payments (Mercado Pago or Stripe) plus bank transfer",
+          "Shipping with flat rate or by zone",
+          "Home, Shop, About, Contact and Policies pages",
+          "Design that looks good on phones and computers",
+          "Hosting and domain for 1 year",
+          "{revisions} rounds of changes",
+          "1 session to show you how to manage products and orders"
+        ],
+        "excludes": [
+          "Photos and descriptions of your products",
+          "Legal text (returns and privacy)",
+          "Automatic carrier rate calculator",
+          "Automatic invoicing",
+          "More than one payment platform"
+        ]
+      }
+    },
+    "perMonthShort": "/mo",
+    "featuredBadge": "Recommended to start",
+    "launchBadge": "Launch price",
+    "launchUntil": "Launch price until {date}",
+    "regularPrice": "Regular price: {price}",
+    "recommendedTerm": "Recommended: 3 to 6 months to see results",
+    "monthToMonth": "Month-to-month, no lock-in",
+    "prepayTitle": "Pay ahead and save",
+    "prepayLine": "{months} months: {total} + VAT",
+    "prepaySave": "you save {savings}",
+    "bonusAudit": "Pay 3 or 6 months: full SEO audit included",
+    "bonusArticle": "Pay 6 months: {n, plural, one {# extra article} other {# extra articles}} in the first month",
+    "compareTitle": "Compare the plans",
+    "compareCaption": "Monthly plan comparison",
+    "featureColumn": "What's included",
+    "no": "No",
+    "yes": "Yes",
+    "smallChange": "A small change is, for example, changing a text or a photo, updating prices or opening hours, or adding a product. Redesigns, new pages or new features are quoted separately.",
+    "rulesTitle": "How the plans work",
+    "rules": [
+      "You pay by bank transfer at the start of each month and can cancel by letting me know before your next payment.",
+      "Paying 3 months gets you 5% off and paying 6 months gets you 10% off.",
+      "If you pay ahead, your price is locked for that period.",
+      "If you cancel a prepaid period there is no refund, but the service continues until it ends.",
+      "Changes and articles you do not use in a month do not roll over.",
+      "The launch price cannot be combined with multi-month discounts."
+    ],
+    "renewalTitle": "Basic renewal",
+    "renewalText": "For clients of my packages, from the second year: {renewal} + VAT per year. It keeps your site online (hosting, domain and security padlock) but does not include changes, backups or support. That is what the monthly plans are for.",
+    "plansFromLabel": "Monthly plans from",
+    "growthHighlight": "Growth: {price} per month at launch price",
+    "plansList": {
+      "essential": {
+        "name": "Essential",
+        "tagline": "Your site up to date, secure and with small changes every month."
+      },
+      "growth": {
+        "name": "Growth",
+        "tagline": "Start publishing content so Google finds you more often."
+      },
+      "professional": {
+        "name": "Professional",
+        "tagline": "For businesses that already publish and want to grow faster."
+      },
+      "advanced": {
+        "name": "Advanced",
+        "tagline": "Steady content and competitor analysis to compete hard on Google."
+      }
+    },
+    "features": {
+      "care": {
+        "label": "Hosting, domain, security, updates and backups",
+        "card": "Hosting, domain, security, updates and backups"
+      },
+      "changes": {
+        "label": "Small changes per month",
+        "card": "{n} small changes per month"
+      },
+      "articles": {
+        "label": "Blog articles per month",
+        "card": "{n, plural, one {# blog article} other {# blog articles}} per month, written for Google"
+      },
+      "pages": {
+        "label": "Existing pages improved per month",
+        "card": "{n, plural, one {# existing page} other {# existing pages}} improved per month"
+      },
+      "gbpPosts": {
+        "label": "Posts on your Google profile",
+        "card": "{n} posts per month on your Google profile"
+      },
+      "report": {
+        "label": "Monthly report",
+        "values": {
+          "none": "No",
+          "simple": "Simple",
+          "full": "Full",
+          "competition": "Full + competitors"
+        },
+        "cards": {
+          "simple": "Simple monthly visits report",
+          "full": "Full monthly report on visits and searches",
+          "competition": "Full monthly report with competitor comparison"
+        }
+      },
+      "keywords": {
+        "label": "Tracking of your keywords on Google",
+        "card": "Tracking of your keywords on Google"
+      },
+      "technical": {
+        "label": "Technical review and error fixes",
+        "values": {
+          "none": "No",
+          "basic": "Basic",
+          "monthly": "Monthly",
+          "speed": "Monthly + speed"
+        },
+        "cards": {
+          "basic": "Basic technical review",
+          "monthly": "Technical review and error fixes every month",
+          "speed": "Monthly technical review and speed improvements"
+        }
+      },
+      "contentPlan": {
+        "label": "Content plan (what to publish and why)",
+        "values": {
+          "none": "No",
+          "quarterly": "Every 3 months",
+          "monthly": "Every month"
+        },
+        "cards": {
+          "quarterly": "Content plan every 3 months",
+          "monthly": "Content plan every month"
+        }
+      },
+      "calls": {
+        "label": "Follow-up call (30 min)",
+        "value": "{n} per month",
+        "card": "{n, plural, one {# follow-up call} other {# follow-up calls}} per month"
+      },
+      "support": {
+        "label": "WhatsApp support",
+        "normal": "Standard",
+        "priority": "Priority",
+        "cardNormal": "WhatsApp support",
+        "cardPriority": "Priority WhatsApp support"
+      }
+    }
+  },
+  "Diagnostic": {
+    "eyebrow": "Free",
+    "title": "Not showing up on Google? I will check your site for free.",
+    "text": "Send me your website address and I will tell you what is stopping customers from finding you, in plain language.",
+    "points": [
+      "I review your site the way Google sees it",
+      "I tell you the most important issues",
+      "I explain what to fix first"
+    ],
+    "delivery": "I send it to you on WhatsApp within 3 business days.",
+    "cta": "Get my free check-up",
+    "note": "Free and no commitment.",
+    "whatsapp": "Hi Luis, I would like my free SEO check-up. My website is: "
+  },
+  "Faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "subtitle": "What people ask me most before starting. If you have another question, message me on WhatsApp.",
+    "moreQuestions": "Have another question?",
+    "askWhatsapp": "Ask me on WhatsApp",
+    "whatsapp": "Hi Luis, I have a question about your services.",
+    "general": [
+      {
+        "q": "How much does a website cost?",
+        "a": "A landing page starts at {landing}, a website at {site} and an online store at {store}, plus VAT. Full prices and what each package includes are on the pricing page."
+      },
+      {
+        "q": "Does the price include hosting and domain?",
+        "a": "Yes. Every package includes hosting (the space where your site lives) and a domain (your address, for example yourbusiness.com) for the first year."
+      },
+      {
+        "q": "What do I pay from the second year?",
+        "a": "You can choose the basic renewal at {renewal} + VAT per year, which keeps your site online (hosting, domain and security padlock), or a monthly plan from {plansFrom} + VAT, which also includes backups, updates and changes."
+      },
+      {
+        "q": "Do monthly plans have discounts?",
+        "a": "Yes: 5% when you pay 3 months and 10% when you pay 6 months. On content plans, paying 3 or 6 months also includes the full SEO audit."
+      },
+      {
+        "q": "Do prices include VAT? Do you issue invoices?",
+        "a": "Prices are before VAT and I do issue invoices (facturas)."
+      },
+      {
+        "q": "How do I pay?",
+        "a": "By bank transfer. For packages you pay 50% to start and 50% when your site is ready, before it goes live. Monthly plans are paid at the start of each month. I send you the payment details along with your proposal."
+      },
+      {
+        "q": "How long does my website take?",
+        "a": "A landing page takes {landingDays} business days, a website {siteDays} and an online store {storeDays}. Days start once I receive your text and photos."
+      },
+      {
+        "q": "What do I need to get started?",
+        "a": "Your logo, text, photos and the deposit. If you are missing something, I will tell you what you need and how to prepare it."
+      },
+      {
+        "q": "Will the domain be mine?",
+        "a": "Yes. The domain is registered in your name, even if I set it up."
+      },
+      {
+        "q": "What if I do not like something?",
+        "a": "Each package includes {revisions} rounds of changes before launch. Extra changes are quoted separately."
+      },
+      {
+        "q": "Do you work with clients in other cities?",
+        "a": "Yes. I work 100% online, by WhatsApp and video call, with clients across Mexico and abroad."
+      },
+      {
+        "q": "Will my website show up on Google?",
+        "a": "Your site is ready for Google to find it. Reaching the top spots takes time and depends on your competition; that is what the SEO service is for, and the check-up is free."
+      }
+    ],
+    "projects": [
+      {
+        "q": "Can you build something similar for my business?",
+        "a": "Yes. Message me on WhatsApp, tell me your idea and I will tell you how we can build it and what it would cost."
+      },
+      {
+        "q": "What does each status mean?",
+        "a": "Completed: the project is finished. Prototype: a first working version to test the idea. In progress: I am still working on it."
+      },
+      {
+        "q": "Why do some projects have no screenshots?",
+        "a": "Screenshots are published when each project is ready to show. For client projects, I only publish what the client approves."
+      },
+      {
+        "q": "Where can I see the code?",
+        "a": "On my GitHub profile. Projects built for clients have no public code."
+      }
+    ]
+  },
+  "Privacy": {
+    "metaTitle": "Privacy Notice | AMEVAR",
+    "metaDescription": "How I handle the personal data you share with me through WhatsApp, email or this website.",
+    "title": "Privacy notice",
+    "updated": "Last updated: {date}",
+    "sections": [
+      {
+        "title": "Who is responsible for your data",
+        "paragraphs": [
+          "{name}, under the AMEVAR brand ({domain}), is responsible for the use and protection of the personal data you share with me. For any matter related to this notice you can write to {email}."
+        ]
+      },
+      {
+        "title": "What data I use",
+        "paragraphs": [
+          "Only what you choose to share through WhatsApp, email or video call: your name, phone, email, business name and information about your project.",
+          "This website has no forms and does not store personal data: messages go straight to my WhatsApp or email. I do not use sensitive personal data."
+        ]
+      },
+      {
+        "title": "What I use it for",
+        "paragraphs": [
+          "To reply to your messages, prepare quotes and proposals, follow up on your project and issue invoices when applicable.",
+          "I do not use your data for advertising and I do not sell it."
+        ]
+      },
+      {
+        "title": "Who I share it with",
+        "paragraphs": [
+          "I do not share your data with third parties, except when needed to provide the service you hired (for example, registering your domain or hosting in your name) or when an authority requires it under the law.",
+          "WhatsApp messages are processed on the WhatsApp platform (Meta), under its own terms and policies."
+        ]
+      },
+      {
+        "title": "Your rights",
+        "paragraphs": [
+          "At any time you can ask to access, correct or delete your data, or object to its use (ARCO rights), and withdraw your consent. Write to {email} with your name, your request and a way to reply to you."
+        ]
+      },
+      {
+        "title": "Cookies",
+        "paragraphs": [
+          "This website does not use tracking or advertising cookies. If I add visit measurement tools in the future, I will update this notice."
+        ]
+      },
+      {
+        "title": "Changes to this notice",
+        "paragraphs": [
+          "Any change to this notice will be published on this page with its update date.",
+          "This notice is issued under Mexico's Federal Law on the Protection of Personal Data Held by Private Parties, published in the Official Gazette (DOF) on March 20, 2025."
+        ]
+      }
+    ]
+  },
+  "ContactStrip": {
+    "title": "Prefer to reach me directly?",
+    "text": "I reply personally on WhatsApp or by email.",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "inline": "Or reach me directly:"
   }
 }

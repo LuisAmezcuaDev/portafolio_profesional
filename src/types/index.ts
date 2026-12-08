@@ -1,13 +1,14 @@
 import type { LucideIcon } from "lucide-react";
 
 /** Identificadores estables de las secciones (se comparten entre idiomas para conservar el #hash al cambiar de idioma). */
-export type SectionId = "about" | "services" | "projects" | "stack" | "contact";
+export type SectionId = "about" | "services" | "pricing" | "projects" | "stack" | "faq" | "contact";
 
-export interface NavItem {
-  id: SectionId;
-  /** Clave de traducción dentro de "Nav". */
-  labelKey: "about" | "services" | "projects" | "stack" | "contact";
-}
+export type NavLabelKey = "about" | "services" | "pricing" | "projects" | "stack" | "faq" | "contact";
+
+/** Elemento de navegación: una sección de la página de inicio o una página propia. */
+export type NavItem =
+  | { kind: "section"; id: SectionId; labelKey: NavLabelKey }
+  | { kind: "page"; page: "pricing" | "projects"; labelKey: NavLabelKey };
 
 export type SocialNetwork = "email" | "whatsapp" | "linkedin" | "github";
 
@@ -41,12 +42,20 @@ export interface SiteConfig {
   };
 }
 
-export type ServiceId = "web" | "seo" | "apps";
+/**
+ * websites: páginas web con WordPress (landing y sitio)
+ * web: tiendas en línea con WooCommerce (id histórico, se conserva por compatibilidad)
+ */
+export type ServiceId = "websites" | "web" | "seo" | "apps" | "maintenance";
+
+/** Cómo se presenta la oferta en la página del servicio. */
+export type ServiceOffer = "packages" | "plans" | "deliverables";
 
 export interface ServiceDefinition {
   id: ServiceId;
   icon: LucideIcon;
   featured: boolean;
+  offer: ServiceOffer;
   /** Proyectos que se muestran como ejemplo en la página del servicio. */
   relatedProjects: readonly ProjectId[];
 }

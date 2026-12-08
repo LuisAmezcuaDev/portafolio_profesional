@@ -26,7 +26,9 @@
     "cta": "Cotizar proyecto",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
-    "mobileLabel": "Menú de navegación"
+    "mobileLabel": "Menú de navegación",
+    "pricing": "Precios",
+    "faq": "Preguntas"
   },
   "LocaleSwitcher": {
     "label": "Idioma del sitio",
@@ -38,7 +40,7 @@
     "role": "Desarrollador Web & Consultor SEO",
     "valueProp": "Ayudo a emprendedores y pequeñas empresas a construir su presencia digital desde cero: desarrollo sitios web, tiendas en línea y aplicaciones a medida optimizadas técnicamente para posicionarse en Google y convertir visitas en clientes.",
     "ctaPrimary": "Contactar por WhatsApp",
-    "ctaSecondary": "Ver proyectos y servicios",
+    "ctaSecondary": "Ver servicios y precios",
     "whatsappMessage": "Hola Luis, vi tu sitio amevar.com y me gustaría platicar sobre un proyecto.",
     "highlights": [
       "Sitios web y tiendas en línea",
@@ -80,178 +82,375 @@
   "Services": {
     "eyebrow": "Servicios",
     "title": "Servicios",
-    "subtitle": "Soluciones digitales para impulsar tu negocio.",
+    "subtitle": "Todo lo que necesitas para tener presencia en Internet y que tus clientes te encuentren.",
     "idealLabel": "Ideal para",
     "includesLabel": "Qué incluye",
-    "modeLabel": "Modalidad",
-    "featuredBadge": "Servicio principal",
-    "items": {
-      "web": {
-        "title": "Desarrollo Web y Tiendas en Línea",
-        "tech": "WordPress y WooCommerce",
-        "ideal": "Emprendedores y pequeñas empresas que buscan vender sus productos o servicios en Internet.",
-        "deliverables": [
-          "Diseño web responsivo a medida",
-          "Configuración de WordPress y WooCommerce",
-          "Carrito de compras",
-          "Integración de pasarelas de pago",
-          "Carga inicial de catálogo",
-          "Configuración SSL mediante el proveedor de hosting",
-          "Optimización de velocidad",
-          "Capacitación básica de uso"
-        ],
-        "price": "Paquete inicial desde $7,500 MXN",
-        "priceNote": "Precio de referencia. El monto final depende del alcance y los requerimientos de tu proyecto.",
-        "modes": [],
-        "cta": "Solicitar cotización",
-        "whatsappMessage": "Hola Luis, me interesa cotizar un sitio web o tienda en línea con WordPress y WooCommerce.",
-        "metaTitle": "Desarrollo de Tiendas en Línea con WordPress y WooCommerce | AMEVAR",
-        "metaDescription": "Diseño y desarrollo de páginas web y tiendas en línea con WordPress y WooCommerce para emprendedores y pymes en México. Paquete inicial desde $7,500 MXN.",
-        "headline": "Desarrollo de páginas web y tiendas en línea con WordPress y WooCommerce",
-        "intro": [
-          "Si vendes productos o servicios y todavía dependes solo de redes sociales o de mensajes para cerrar cada venta, una tienda en línea te da un espacio propio donde tus clientes conocen tu catálogo y compran a cualquier hora.",
-          "Construyo sitios con WordPress y WooCommerce: diseño a medida y responsivo, carrito de compras, pasarelas de pago y una base técnica optimizada para cargar rápido y posicionarse en Google. Al final te enseño a administrarlo para que puedas actualizar tus productos sin depender de nadie."
-        ],
-        "problems": [
-          "Vender en Internet con un catálogo propio y no solo por redes sociales",
-          "Recibir pagos en línea de forma ordenada",
-          "Tener un sitio rápido que Google pueda entender y posicionar"
-        ],
-        "process": [
-          {
-            "title": "Diagnóstico",
-            "text": "Platicamos sobre tu negocio, tus productos y lo que necesitas que haga el sitio."
-          },
-          {
-            "title": "Propuesta",
-            "text": "Defino el alcance, los entregables y la inversión de acuerdo con tus requerimientos."
-          },
-          {
-            "title": "Desarrollo",
-            "text": "Diseño y construyo el sitio, configuro la tienda y cargo el catálogo inicial."
-          },
-          {
-            "title": "Entrega y capacitación",
-            "text": "Reviso velocidad y funcionamiento, publico el sitio y te capacito para administrarlo."
-          }
-        ]
-      },
-      "seo": {
-        "title": "Consultoría y Auditoría SEO",
-        "tech": "SEO técnico y On-Page",
-        "ideal": "Negocios que ya cuentan con un sitio web, pero necesitan mejorar su visibilidad en Google.",
-        "deliverables": [
-          "Auditoría técnica y de contenidos",
-          "Investigación de palabras clave",
-          "Optimización On-Page",
-          "Estructura semántica",
-          "Optimización con Rank Math",
-          "Configuración de Google Search Console",
-          "Configuración de Google Analytics 4",
-          "Google Business Profile",
-          "Reporte de hallazgos y recomendaciones"
-        ],
-        "price": "",
-        "priceNote": "",
-        "modes": [
-          "Auditoría única",
-          "Plan mensual de seguimiento según objetivos"
-        ],
-        "cta": "Solicitar auditoría SEO",
-        "whatsappMessage": "Hola Luis, me interesa una auditoría SEO para mi sitio web.",
-        "metaTitle": "Auditoría y Consultoría SEO para Negocios | AMEVAR",
-        "metaDescription": "Auditoría SEO técnica y de contenidos, investigación de palabras clave y optimización On-Page con Rank Math, Search Console y GA4 para mejorar tu visibilidad en Google.",
-        "headline": "Consultoría y auditoría SEO para mejorar tu visibilidad en Google",
-        "intro": [
-          "Tener un sitio web no garantiza que tus clientes te encuentren. Si tu página no aparece en Google cuando buscan lo que ofreces, esas visitas terminan con la competencia.",
-          "Reviso tu sitio a nivel técnico y de contenidos, identifico qué frena su posicionamiento y te entrego un reporte claro con hallazgos y recomendaciones priorizadas. También configuro las herramientas de medición para que sepas qué está funcionando."
-        ],
-        "problems": [
-          "Aparecer en Google cuando tus clientes buscan lo que vendes",
-          "Detectar los errores técnicos que frenan el posicionamiento",
-          "Medir visitas y resultados con Search Console y Google Analytics 4"
-        ],
-        "process": [
-          {
-            "title": "Auditoría inicial",
-            "text": "Analizo la estructura técnica, el contenido y la situación actual de tu sitio en Google."
-          },
-          {
-            "title": "Investigación",
-            "text": "Identifico las palabras clave con las que te buscan tus clientes."
-          },
-          {
-            "title": "Optimización",
-            "text": "Aplico mejoras On-Page, de estructura semántica y de configuración con Rank Math."
-          },
-          {
-            "title": "Medición y seguimiento",
-            "text": "Configuro Search Console y GA4, y te entrego un reporte con hallazgos y siguientes pasos."
-          }
-        ]
-      },
-      "apps": {
-        "title": "Desarrollo de Aplicaciones Web a Medida",
-        "tech": "Next.js y Django",
-        "ideal": "Proyectos que requieren lógica personalizada, paneles administrativos, automatización de procesos o MVPs.",
-        "deliverables": [
-          "Desarrollo Frontend y Backend",
-          "Next.js y Django",
-          "Arquitectura de bases de datos",
-          "Integración de APIs",
-          "Despliegue en la nube con Railway y Render",
-          "Control de versiones con Git y GitHub"
-        ],
-        "price": "",
-        "priceNote": "",
-        "modes": [
-          "Cotización personalizada según alcance y complejidad"
-        ],
-        "cta": "Consultar proyecto",
-        "whatsappMessage": "Hola Luis, quiero platicar sobre una aplicación web a medida.",
-        "metaTitle": "Desarrollo de Aplicaciones Web a Medida con Next.js y Django | AMEVAR",
-        "metaDescription": "Desarrollo de aplicaciones web a medida, paneles administrativos, automatización de procesos y MVPs con Next.js y Django, desplegados en la nube.",
-        "headline": "Desarrollo de aplicaciones web a medida con Next.js y Django",
-        "intro": [
-          "Cuando una plantilla o un plugin ya no alcanzan, necesitas una aplicación construida para tu forma de trabajar: con tu propia lógica, tus datos y tus procesos.",
-          "Desarrollo aplicaciones web completas, del frontend al backend, con Next.js y Django. Diseño la base de datos, integro las APIs que necesites y despliego el proyecto en la nube con Railway o Render, con control de versiones en Git y GitHub desde el primer día."
-        ],
-        "problems": [
-          "Automatizar procesos que hoy se hacen a mano o en hojas de cálculo",
-          "Contar con un panel administrativo a la medida de tu operación",
-          "Validar una idea con un MVP funcional antes de invertir de más"
-        ],
-        "process": [
-          {
-            "title": "Definición",
-            "text": "Entendemos el problema, a los usuarios y las funciones indispensables."
-          },
-          {
-            "title": "Arquitectura",
-            "text": "Diseño la base de datos, las integraciones y la estructura de la aplicación."
-          },
-          {
-            "title": "Desarrollo por etapas",
-            "text": "Construyo por partes y comparto avances para validar cada una."
-          },
-          {
-            "title": "Despliegue",
-            "text": "Publico la aplicación en la nube y documento lo necesario para darle continuidad."
-          }
-        ]
-      }
-    },
-    "viewDetails": "Ver detalles del servicio",
+    "modeLabel": "Cómo se cobra",
+    "featuredBadge": "Más solicitado",
+    "viewDetails": "Ver detalles",
+    "fromLabel": "Desde",
+    "plusTax": "+ IVA",
+    "quoteLabel": "Cotización a tu medida",
+    "perYear": "al año",
+    "perMonth": "al mes",
     "problemsTitle": "Qué resuelve",
     "includesTitle": "Qué incluye",
-    "investmentTitle": "Inversión y modalidad",
+    "packagesTitle": "Paquetes y precios",
+    "plansTitle": "Planes mensuales",
     "processTitle": "Cómo trabajamos",
     "relatedProjectsTitle": "Proyectos relacionados",
     "otherServicesTitle": "Otros servicios",
     "ctaTitle": "¿Listo para empezar?",
-    "ctaText": "Cuéntame sobre tu negocio y te preparo una propuesta de acuerdo con tus objetivos.",
-    "remoteNote": "Trabajo 100% remoto con clientes en México y otros países.",
-    "idealTitle": "Para quién es"
+    "ctaText": "Escríbeme por WhatsApp, cuéntame sobre tu negocio y te respondo con una propuesta.",
+    "remoteNote": "Trabajo 100% en línea con clientes de todo México y de otros países.",
+    "idealTitle": "Para quién es",
+    "faqTitle": "Preguntas frecuentes sobre este servicio",
+    "items": {
+      "websites": {
+        "title": "Páginas Web con WordPress",
+        "tech": "Landing page o sitio completo",
+        "ideal": "Negocios y profesionales que necesitan una página para que sus clientes los encuentren y les escriban.",
+        "metaTitle": "Páginas Web con WordPress para Negocios y Profesionales | AMEVAR",
+        "metaDescription": "Landing page desde $6,900 MXN y sitio web desde $11,900 MXN + IVA, con hosting y dominio el primer año. Diseño para celular, botón de WhatsApp y listo para Google.",
+        "headline": "Páginas web con WordPress para que tus clientes te encuentren y te escriban",
+        "intro": [
+          "Si hoy tus clientes solo te encuentran por recomendación o por redes sociales, una página web te da un lugar propio en Internet donde pueden conocer lo que haces y escribirte en un clic.",
+          "Hay dos opciones: una landing page, que es una sola página para presentar tu negocio o un servicio, o un sitio web con varias páginas que tú mismo puedes actualizar."
+        ],
+        "problems": [
+          "Que te encuentren en Google y no solo en redes sociales",
+          "Recibir mensajes por WhatsApp directo desde tu página",
+          "Verte profesional y dar confianza desde el primer vistazo"
+        ],
+        "process": [
+          {
+            "title": "Platicamos",
+            "text": "Me cuentas de tu negocio y qué quieres lograr con tu página."
+          },
+          {
+            "title": "Propuesta",
+            "text": "Te envío el paquete, el precio final y la fecha de entrega."
+          },
+          {
+            "title": "Diseño",
+            "text": "Armo tu página con tus textos, fotos y colores, y te la muestro."
+          },
+          {
+            "title": "Entrega",
+            "text": "Hacemos los ajustes, la publico y te enseño a usarla."
+          }
+        ],
+        "deliverables": [],
+        "modes": [],
+        "cta": "Cotizar mi página",
+        "whatsappMessage": "Hola Luis, me interesa una página web para mi negocio.",
+        "faq": [
+          {
+            "q": "¿Qué diferencia hay entre una landing page y un sitio web?",
+            "a": "La landing page es una sola página larga, ideal para presentar un negocio o un servicio y recibir mensajes. El sitio web tiene varias páginas (por ejemplo Inicio, Nosotros, Servicios y Contacto) y un panel para que tú mismo cambies textos e imágenes."
+          },
+          {
+            "q": "¿Puedo cambiar los textos y las fotos yo mismo?",
+            "a": "Con el sitio web, sí: incluye un panel sencillo y una sesión para enseñarte a usarlo. En la landing page los cambios los hago yo; puedes pedirlos con el plan de mantenimiento."
+          },
+          {
+            "q": "¿Necesito tener listos mis textos y fotos?",
+            "a": "Sí. Tú me envías tus textos, fotos y logo, y yo los acomodo y corrijo para que se vean bien. Si aún no los tienes, te digo qué necesitas y cómo prepararlo."
+          },
+          {
+            "q": "¿Mi página se verá bien en el celular?",
+            "a": "Sí. Todas las páginas se diseñan para verse bien en celular, tableta y computadora."
+          },
+          {
+            "q": "¿Puedo empezar con una landing page y después crecer?",
+            "a": "Sí. Más adelante tu landing page se puede convertir en un sitio completo y solo te cotizo lo que falte."
+          }
+        ]
+      },
+      "web": {
+        "title": "Tiendas en Línea con WooCommerce",
+        "tech": "WordPress + WooCommerce",
+        "ideal": "Emprendedores y pequeñas empresas que quieren vender sus productos por Internet.",
+        "metaTitle": "Tiendas en Línea con WordPress y WooCommerce | AMEVAR",
+        "metaDescription": "Tienda en línea con WooCommerce desde $17,900 MXN + IVA: hasta 20 productos, pagos con tarjeta, envíos, hosting y dominio el primer año. Sin comisión por venta de mi parte.",
+        "headline": "Tiendas en línea con WordPress y WooCommerce para vender por Internet",
+        "intro": [
+          "Si vendes productos y todavía cierras cada venta por mensajes o redes sociales, una tienda en línea te da tu propio espacio donde tus clientes ven tu catálogo y compran a cualquier hora.",
+          "La tienda es tuya: no pagas mensualidad a una plataforma y yo no cobro comisión por tus ventas. Incluye carrito, pagos con tarjeta, envíos y una sesión para enseñarte a administrar tus productos y pedidos."
+        ],
+        "problems": [
+          "Vender por Internet con tu propio catálogo, no solo por redes sociales",
+          "Cobrar con tarjeta o transferencia de forma ordenada",
+          "Tener una tienda rápida que Google pueda encontrar"
+        ],
+        "process": [
+          {
+            "title": "Platicamos",
+            "text": "Me cuentas qué vendes, cómo cobras y cómo envías."
+          },
+          {
+            "title": "Propuesta",
+            "text": "Te envío el paquete, el precio final y la fecha de entrega."
+          },
+          {
+            "title": "Armado",
+            "text": "Diseño la tienda, conecto los pagos y cargo tus productos."
+          },
+          {
+            "title": "Entrega",
+            "text": "Hacemos compras de prueba, la publico y te enseño a administrarla."
+          }
+        ],
+        "deliverables": [],
+        "modes": [],
+        "cta": "Cotizar mi tienda",
+        "whatsappMessage": "Hola Luis, me interesa una tienda en línea con WooCommerce.",
+        "faq": [
+          {
+            "q": "¿Qué formas de pago pueden usar mis clientes?",
+            "a": "Tarjeta de crédito o débito a través de una plataforma de pagos (Mercado Pago o Stripe, tú eliges una) y transferencia bancaria. Si quieres una segunda plataforma de pagos, se cotiza aparte."
+          },
+          {
+            "q": "¿Me cobran comisión por cada venta?",
+            "a": "Yo no cobro comisión por tus ventas. La plataforma de pagos (Mercado Pago o Stripe) sí cobra una comisión por cada cobro con tarjeta, según sus propias tarifas."
+          },
+          {
+            "q": "¿Qué pasa si tengo más de 20 productos?",
+            "a": "Te enseño a subirlos tú mismo, es sencillo. Si prefieres que yo los cargue, te cotizo los productos extra."
+          },
+          {
+            "q": "¿Cómo se calculan los envíos?",
+            "a": "Se configuran con costo fijo o por zona. Un cotizador automático con paqueterías se puede agregar con costo extra."
+          },
+          {
+            "q": "¿Puedo administrar mis pedidos y productos?",
+            "a": "Sí. Desde el panel ves tus pedidos, cambias precios y agregas productos. Al entregar la tienda te doy una sesión para enseñarte."
+          },
+          {
+            "q": "¿Tengo que pagar una mensualidad?",
+            "a": "No pagas mensualidad a ninguna plataforma. El primer año incluye hosting y dominio; desde el segundo año la renovación cuesta {renewal} + IVA al año, o puedes elegir el plan mensual de mantenimiento."
+          }
+        ]
+      },
+      "seo": {
+        "title": "Auditoría y Consultoría SEO",
+        "tech": "Posicionamiento en Google",
+        "ideal": "Negocios que ya tienen página web, pero no aparecen en Google cuando sus clientes los buscan.",
+        "metaTitle": "Auditoría y Consultoría SEO para Negocios | AMEVAR",
+        "metaDescription": "Diagnóstico SEO gratuito y auditoría completa de tu sitio: te digo qué impide que aparezcas en Google y qué hacer primero, sin tecnicismos.",
+        "headline": "Consultoría y auditoría SEO para que tu negocio aparezca en Google",
+        "intro": [
+          "Tener página web no garantiza que tus clientes te encuentren. Si no apareces en Google cuando buscan lo que vendes, esas visitas se van con la competencia.",
+          "Reviso tu sitio como lo revisa Google, encuentro lo que te está frenando y te entrego un reporte claro, sin tecnicismos, con lo que hay que arreglar primero. También dejo listas las herramientas para que sepas cuántas personas te visitan."
+        ],
+        "problems": [
+          "Aparecer en Google cuando tus clientes buscan lo que vendes",
+          "Encontrar los errores que impiden que Google muestre tu página",
+          "Saber cuántas personas te visitan y de dónde llegan"
+        ],
+        "process": [
+          {
+            "title": "Diagnóstico gratis",
+            "text": "Reviso tu sitio y te envío los problemas más importantes."
+          },
+          {
+            "title": "Revisión completa",
+            "text": "Analizo tu sitio a fondo y las palabras con las que te buscan."
+          },
+          {
+            "title": "Mejoras",
+            "text": "Corrijo títulos, textos y la forma en que están organizadas tus páginas."
+          },
+          {
+            "title": "Medición",
+            "text": "Conecto las herramientas de Google y te entrego un reporte con los siguientes pasos."
+          }
+        ],
+        "deliverables": [
+          "Revisión completa de tu sitio, de lo técnico y del contenido",
+          "Búsqueda de las palabras con las que te buscan tus clientes",
+          "Mejoras en títulos, textos y orden de tus páginas",
+          "Configuración de Google Search Console",
+          "Configuración de Google Analytics 4 para medir tus visitas",
+          "Alta o mejora de tu perfil de negocio en Google (Google Business Profile)",
+          "Reporte claro con lo que encontré y qué hacer primero"
+        ],
+        "modes": [
+          "Auditoría única: se cotiza según el tamaño de tu sitio",
+          "Planes mensuales de contenido y SEO desde {growth} + IVA al mes, con la auditoría incluida al pagar 3 o 6 meses"
+        ],
+        "cta": "Pedir mi diagnóstico gratis",
+        "whatsappMessage": "Hola Luis, quiero mi diagnóstico SEO gratuito. Mi sitio web es: ",
+        "faq": [
+          {
+            "q": "¿En cuánto tiempo veré resultados?",
+            "a": "El SEO no es inmediato. Las correcciones se notan en semanas, pero subir posiciones normalmente toma algunos meses, según tu competencia y tu sitio."
+          },
+          {
+            "q": "¿Me garantizas el primer lugar en Google?",
+            "a": "No. Nadie puede garantizar honestamente un lugar en Google, porque Google decide. Lo que sí hago es corregir lo que te frena y medir el avance para que veas qué está funcionando."
+          },
+          {
+            "q": "¿Qué diferencia hay entre el diagnóstico gratis y la auditoría?",
+            "a": "El diagnóstico gratis es una revisión rápida con los problemas más importantes. La auditoría es una revisión completa de todo tu sitio, con un reporte detallado y un plan de trabajo."
+          },
+          {
+            "q": "¿Funciona si mi página no está hecha con WordPress?",
+            "a": "Sí. La revisión sirve para cualquier sitio. Para aplicar algunas mejoras necesito acceso a tu página o trabajar con quien la administra."
+          },
+          {
+            "q": "¿Necesito darte acceso a mi página?",
+            "a": "Para el diagnóstico gratis, no: solo necesito la dirección de tu sitio. Para la auditoría y las mejoras sí necesito acceso a tu página y a tus herramientas de Google."
+          },
+          {
+            "q": "¿Cuánto cuesta la auditoría?",
+            "a": "Si contratas un plan de contenido pagando 3 o 6 meses, la auditoría está incluida. Si la quieres por separado, depende del tamaño de tu sitio: primero te hago el diagnóstico gratis y con eso te doy un precio cerrado."
+          }
+        ]
+      },
+      "apps": {
+        "title": "Aplicaciones Web a Medida",
+        "tech": "Next.js y Django",
+        "ideal": "Negocios que necesitan un sistema propio: paneles, automatizar tareas o probar una idea con una primera versión.",
+        "metaTitle": "Desarrollo de Aplicaciones Web a Medida | AMEVAR",
+        "metaDescription": "Aplicaciones web a medida con Next.js y Django: paneles para tu negocio, automatización de tareas y primeras versiones de tu idea. Cotización según tu proyecto.",
+        "headline": "Aplicaciones web a medida para tu negocio",
+        "intro": [
+          "Cuando una página o una plantilla ya no alcanzan, necesitas un sistema hecho para tu forma de trabajar, con tu información y tus procesos.",
+          "Desarrollo aplicaciones web completas: lo que ve el usuario y lo que funciona por detrás. Diseño dónde se guarda tu información, conecto otros servicios que uses y publico la aplicación en Internet."
+        ],
+        "problems": [
+          "Automatizar tareas que hoy haces a mano o en hojas de cálculo",
+          "Tener un panel hecho a la medida de tu operación",
+          "Probar tu idea con una primera versión antes de invertir de más"
+        ],
+        "process": [
+          {
+            "title": "Entender",
+            "text": "Platicamos del problema, de quién usará el sistema y qué es indispensable."
+          },
+          {
+            "title": "Planear",
+            "text": "Defino cómo funcionará, qué datos guardará y con qué se conectará."
+          },
+          {
+            "title": "Construir por partes",
+            "text": "Desarrollo por etapas y te muestro avances para validar cada una."
+          },
+          {
+            "title": "Publicar",
+            "text": "Pongo la aplicación en línea y dejo todo documentado."
+          }
+        ],
+        "deliverables": [
+          "Diseño y programación completa: lo que ves y lo que funciona por detrás",
+          "Base de datos para guardar tu información de forma ordenada",
+          "Conexión con otros sistemas o servicios que ya uses",
+          "Publicación en la nube (Railway o Render)",
+          "Código guardado y respaldado en GitHub"
+        ],
+        "modes": [
+          "Cotización a tu medida según lo que necesites"
+        ],
+        "cta": "Platicar mi proyecto",
+        "whatsappMessage": "Hola Luis, quiero platicar sobre una aplicación web a medida.",
+        "faq": [
+          {
+            "q": "¿Cuánto cuesta una aplicación a medida?",
+            "a": "Depende de lo que necesite hacer. Después de platicar te envío una propuesta con precio cerrado y tiempos. Muchas veces conviene empezar con una primera versión sencilla y crecer después."
+          },
+          {
+            "q": "¿Qué es una primera versión o MVP?",
+            "a": "Es una versión con solo lo indispensable para probar tu idea con usuarios reales, antes de invertir en todas las funciones."
+          },
+          {
+            "q": "¿El código será mío?",
+            "a": "Sí. Al terminar y liquidar el proyecto te entrego el código y todos los accesos."
+          },
+          {
+            "q": "¿Cuánto tarda?",
+            "a": "Depende del tamaño del proyecto. En la propuesta te doy las etapas y la fecha de cada una."
+          },
+          {
+            "q": "¿Puedes darle mantenimiento después?",
+            "a": "Sí. El soporte y las nuevas funciones se cotizan aparte, según lo que necesites."
+          }
+        ]
+      },
+      "maintenance": {
+        "title": "Mantenimiento y Contenido SEO",
+        "tech": "Planes mensuales",
+        "ideal": "Negocios que ya tienen su página y quieren que alguien la mantenga al día, publique contenido y la haga crecer en Google.",
+        "metaTitle": "Planes Mensuales de Mantenimiento Web y Contenido SEO | AMEVAR",
+        "metaDescription": "Planes mensuales de mantenimiento, cambios, artículos de blog, mejoras SEO y reportes para tu página. Descuento al pagar 3 o 6 meses.",
+        "headline": "Planes mensuales para mantener tu página al día y hacerla crecer en Google",
+        "intro": [
+          "Una página web necesita cuidados constantes: actualizaciones, respaldos, cambios de fotos y precios, y contenido nuevo para que Google la siga mostrando.",
+          "Elige según lo que necesitas: el plan Esencial si solo quieres tu página al día con cambios pequeños, o un plan de contenido si quieres que publique artículos, mejore tus páginas y mida tus resultados cada mes. Tú solo me escribes por WhatsApp."
+        ],
+        "problems": [
+          "Tener tu página al día sin preocuparte por actualizaciones ni respaldos",
+          "Publicar contenido nuevo cada mes para aparecer en más búsquedas de Google",
+          "Saber cada mes cuántas personas te visitan y qué está funcionando"
+        ],
+        "process": [
+          {
+            "title": "Revisión inicial",
+            "text": "Reviso tu página y, si pagas 3 o 6 meses de un plan de contenido, hago la auditoría SEO completa."
+          },
+          {
+            "title": "Plan del mes",
+            "text": "Acordamos los temas de los artículos y los cambios del mes."
+          },
+          {
+            "title": "Trabajo continuo",
+            "text": "Publico, mejoro y actualizo tu página."
+          },
+          {
+            "title": "Reporte",
+            "text": "Te envío los resultados del mes y los siguientes pasos."
+          }
+        ],
+        "deliverables": [],
+        "modes": [],
+        "cta": "Elegir mi plan",
+        "whatsappMessage": "Hola Luis, me interesa un plan mensual para mi página web.",
+        "faq": [
+          {
+            "q": "¿Hay plazo forzoso?",
+            "a": "No. Pagas mes a mes y puedes cancelar avisándome antes de tu siguiente pago. En los planes de contenido recomiendo de 3 a 6 meses, porque es el tiempo en que el SEO empieza a dar resultados."
+          },
+          {
+            "q": "¿Qué descuento tengo si pago varios meses?",
+            "a": "5% al pagar 3 meses y 10% al pagar 6 meses. En los planes de contenido, pagar 3 o 6 meses incluye además la auditoría SEO completa. El precio de lanzamiento no se acumula con estos descuentos."
+          },
+          {
+            "q": "¿Qué es un cambio pequeño?",
+            "a": "Por ejemplo: cambiar un texto o una foto, actualizar precios u horarios, o agregar un producto. Rediseños, páginas nuevas o funciones nuevas se cotizan aparte."
+          },
+          {
+            "q": "¿Los cambios o artículos que no use se acumulan?",
+            "a": "No. Cada mes tiene su propia cantidad de cambios y artículos; lo que no se usa no pasa al mes siguiente."
+          },
+          {
+            "q": "¿Quién elige los temas de los artículos?",
+            "a": "Al inicio de cada mes te propongo temas según lo que buscan tus clientes en Google y tú los apruebas. Cada artículo incluye una ronda de correcciones."
+          },
+          {
+            "q": "¿Qué incluye la auditoría SEO?",
+            "a": "Una revisión completa de tu página, de lo técnico y del contenido, las palabras con las que te buscan y un reporte con lo que hay que mejorar primero. Viene incluida al pagar 3 o 6 meses de un plan de contenido."
+          },
+          {
+            "q": "¿Puedo cambiar de plan?",
+            "a": "Sí. Puedes subir de plan en cualquier momento. Para bajar de plan, se hace al terminar el periodo que ya pagaste."
+          },
+          {
+            "q": "¿Puedo contratar un plan si mi página la hizo alguien más?",
+            "a": "Sí, siempre que esté hecha con WordPress. Primero la reviso y te digo si está en buen estado o si necesita arreglos antes de empezar."
+          }
+        ]
+      }
+    }
   },
   "Projects": {
     "eyebrow": "Portafolio",
@@ -351,7 +550,7 @@
   "Contact": {
     "eyebrow": "Contacto",
     "title": "¿Tienes un proyecto en mente?",
-    "description": "Cuéntame qué necesitas desarrollar o mejorar. Analicemos tu proyecto y encontremos una solución digital que se adapte a tus objetivos.",
+    "description": "Escríbeme por WhatsApp o por correo y te respondo con una propuesta para tu proyecto.",
     "cta": "Comenzar una conversación",
     "ctaFallback": "Escribir por correo",
     "whatsappMessage": "Hola Luis, tengo un proyecto en mente y me gustaría platicarlo contigo.",
@@ -367,7 +566,39 @@
       "linkedin": "Trayectoria profesional",
       "github": "Código y proyectos"
     },
-    "remote": "Trabajo de forma 100% remota con clientes en México y otros países."
+    "remote": "Trabajo de forma 100% remota con clientes en México y otros países.",
+    "orChannels": "O escríbeme directo",
+    "quickTitle": "¿Sobre qué quieres platicar?",
+    "quickText": "Elige un tema y se abrirá WhatsApp con tu mensaje listo para enviar.",
+    "quickEmail": "¿Prefieres correo? Escríbeme a",
+    "emailSubject": "Proyecto para mi negocio",
+    "emailBody": "Hola Luis, me interesa trabajar contigo. Te cuento sobre mi proyecto:",
+    "topics": {
+      "website": {
+        "label": "Quiero una página web",
+        "message": "Hola Luis, quiero cotizar una página web para mi negocio."
+      },
+      "store": {
+        "label": "Quiero una tienda en línea",
+        "message": "Hola Luis, quiero cotizar una tienda en línea."
+      },
+      "diagnostic": {
+        "label": "Quiero mi diagnóstico SEO gratis",
+        "message": "Hola Luis, quiero mi diagnóstico SEO gratuito. Mi sitio web es: "
+      },
+      "plan": {
+        "label": "Me interesa un plan mensual",
+        "message": "Hola Luis, me interesa un plan mensual de mantenimiento o contenido."
+      },
+      "apps": {
+        "label": "Necesito una aplicación a medida",
+        "message": "Hola Luis, quiero platicar sobre una aplicación web a medida."
+      },
+      "other": {
+        "label": "Otra cosa o no sé qué necesito",
+        "message": "Hola Luis, tengo un proyecto en mente y me gustaría que me orientes."
+      }
+    }
   },
   "Footer": {
     "tagline": "Desarrollo web y consultoría SEO para negocios que quieren crecer en Internet.",
@@ -376,12 +607,393 @@
     "copyright": "© {year} Luis Antonio Amezcua Vargas - amevar.com",
     "backToTop": "Volver arriba",
     "servicesTitle": "Servicios",
-    "projectsLink": "Todos los proyectos"
+    "projectsLink": "Todos los proyectos",
+    "privacy": "Aviso de privacidad",
+    "pricingLink": "Precios",
+    "socialProfiles": "Perfiles"
   },
   "NotFound": {
     "code": "404",
     "title": "Esta página no existe",
     "description": "Es posible que el enlace esté incompleto o que la página se haya movido.",
     "cta": "Volver al inicio"
+  },
+  "Pricing": {
+    "eyebrow": "Precios",
+    "title": "Precios claros",
+    "subtitle": "Elige el paquete que necesitas. El precio incluye hosting y dominio el primer año.",
+    "metaTitle": "Precios de Páginas Web y Tiendas en Línea con WordPress | AMEVAR",
+    "metaDescription": "Landing page desde $6,900, sitio web desde $11,900 y tienda en línea desde $17,900 MXN + IVA, con hosting y dominio el primer año. Planes mensuales de mantenimiento y contenido SEO.",
+    "pageTitle": "Precios",
+    "pageSubtitle": "Precios publicados, sin letras chiquitas. Todos los paquetes incluyen hosting y dominio el primer año.",
+    "from": "Desde",
+    "plusTax": "+ IVA",
+    "oneTime": "pago único",
+    "perYear": "al año",
+    "perMonth": "al mes",
+    "recommended": "Recomendado",
+    "includesLabel": "Incluye",
+    "excludesLabel": "No incluye",
+    "deliveryLabel": "Entrega",
+    "deliveryValue": "{days} días hábiles",
+    "minMonths": "Mínimo {months} meses",
+    "choose": "Quiero este paquete",
+    "choosePlan": "Quiero este plan",
+    "whatsappPackage": "Hola Luis, me interesa el paquete {name} ({price} + IVA).",
+    "whatsappPlan": "Hola Luis, me interesa el plan {name} ({price} + IVA al mes).",
+    "viewAll": "Ver todos los precios y condiciones",
+    "viewService": "Ver detalles del servicio",
+    "conditionsTitle": "Condiciones claras",
+    "conditions": [
+      "Los precios son más IVA y emito factura.",
+      "Pagas por transferencia bancaria: 50% para empezar y 50% al entregar.",
+      "Hosting y dominio incluidos el primer año. El dominio queda a tu nombre.",
+      "Desde el segundo año: renovación básica de {renewal} + IVA al año, o un plan mensual desde {plansFrom} + IVA.",
+      "Incluye {revisions} rondas de cambios antes de publicar.",
+      "Los días de entrega cuentan desde que recibo tus textos y fotos."
+    ],
+    "otherTitle": "Otros servicios",
+    "otherText": "La auditoría SEO y las aplicaciones a medida se cotizan según tu proyecto. El diagnóstico SEO es gratis.",
+    "maintenanceTitle": "Planes mensuales",
+    "maintenanceSubtitle": "Mantenimiento, contenido y SEO para que tu página siga creciendo. Pagas mes a mes, sin plazo forzoso.",
+    "packages": {
+      "landing": {
+        "name": "Landing page",
+        "tagline": "Una sola página para presentar tu negocio o un servicio y recibir mensajes.",
+        "includes": [
+          "1 página con hasta 6 secciones",
+          "Diseño que se ve bien en celular y computadora",
+          "Botón de WhatsApp y formulario de contacto",
+          "Lista para que Google la encuentre",
+          "Hosting y dominio por 1 año",
+          "{revisions} rondas de cambios"
+        ],
+        "excludes": [
+          "Logo y fotografías profesionales",
+          "Tienda o pagos en línea",
+          "Blog",
+          "Segundo idioma"
+        ]
+      },
+      "site": {
+        "name": "Sitio web",
+        "tagline": "Varias páginas para mostrar todo lo que ofreces, con un panel para que tú mismo lo actualices.",
+        "includes": [
+          "Hasta 6 páginas (Inicio, Nosotros, Servicios, Contacto...)",
+          "Panel para cambiar textos e imágenes tú mismo",
+          "Diseño que se ve bien en celular y computadora",
+          "Botón de WhatsApp y formulario de contacto",
+          "Listo para Google y conectado a Google Search Console",
+          "Hosting y dominio por 1 año",
+          "{revisions} rondas de cambios",
+          "1 sesión para enseñarte a usarlo"
+        ],
+        "excludes": [
+          "Tienda o pagos en línea",
+          "Logo y fotografías profesionales",
+          "Redacción de textos desde cero",
+          "Segundo idioma"
+        ]
+      },
+      "store": {
+        "name": "Tienda en línea",
+        "tagline": "Tu propia tienda para vender por Internet, cobrar con tarjeta y administrar tus pedidos.",
+        "includes": [
+          "Hasta 20 productos cargados (te enseño a subir los demás)",
+          "Carrito y pagos con tarjeta (Mercado Pago o Stripe) y transferencia",
+          "Envíos con costo fijo o por zona",
+          "Páginas de Inicio, Tienda, Nosotros, Contacto y Políticas",
+          "Diseño que se ve bien en celular y computadora",
+          "Hosting y dominio por 1 año",
+          "{revisions} rondas de cambios",
+          "1 sesión para enseñarte a administrar productos y pedidos"
+        ],
+        "excludes": [
+          "Fotos y descripciones de tus productos",
+          "Textos legales (devoluciones y privacidad)",
+          "Cotizador automático de paqueterías",
+          "Facturación automática",
+          "Más de una plataforma de pagos"
+        ]
+      }
+    },
+    "perMonthShort": "/mes",
+    "featuredBadge": "Recomendado para empezar",
+    "launchBadge": "Precio de lanzamiento",
+    "launchUntil": "Precio de lanzamiento hasta el {date}",
+    "regularPrice": "Precio normal: {price}",
+    "recommendedTerm": "Recomendado: de 3 a 6 meses para ver resultados",
+    "monthToMonth": "Pago mes a mes, sin plazo forzoso",
+    "prepayTitle": "Paga por adelantado y ahorra",
+    "prepayLine": "{months} meses: {total} + IVA",
+    "prepaySave": "ahorras {savings}",
+    "bonusAudit": "Al pagar 3 o 6 meses: auditoría SEO completa incluida",
+    "bonusArticle": "Al pagar 6 meses: {n, plural, one {# artículo extra} other {# artículos extra}} el primer mes",
+    "compareTitle": "Compara los planes",
+    "compareCaption": "Comparación de los planes mensuales",
+    "featureColumn": "Qué incluye",
+    "no": "No",
+    "yes": "Sí",
+    "smallChange": "Un cambio pequeño es, por ejemplo, cambiar un texto o una foto, actualizar precios u horarios, o agregar un producto. Rediseños, páginas nuevas o funciones nuevas se cotizan aparte.",
+    "rulesTitle": "Cómo funcionan los planes",
+    "rules": [
+      "Pagas por transferencia bancaria al inicio de cada mes y puedes cancelar avisando antes de tu siguiente pago.",
+      "Al pagar 3 meses tienes 5% de descuento y al pagar 6 meses, 10%.",
+      "Si pagas por adelantado, el precio queda congelado durante ese periodo.",
+      "Si cancelas un periodo pagado por adelantado, no hay reembolso, pero el servicio sigue hasta que termine.",
+      "Los cambios y artículos que no uses en el mes no se acumulan.",
+      "El precio de lanzamiento no se acumula con los descuentos por pagar varios meses."
+    ],
+    "renewalTitle": "Renovación básica",
+    "renewalText": "Para clientes de mis paquetes, desde el segundo año: {renewal} + IVA al año. Mantiene tu página en línea (hosting, dominio y candado de seguridad), pero no incluye cambios, respaldos ni soporte. Para eso están los planes mensuales.",
+    "plansFromLabel": "Planes mensuales desde",
+    "growthHighlight": "Crecimiento: {price} al mes con precio de lanzamiento",
+    "plansList": {
+      "essential": {
+        "name": "Esencial",
+        "tagline": "Tu página al día, segura y con cambios pequeños cada mes."
+      },
+      "growth": {
+        "name": "Crecimiento",
+        "tagline": "Empieza a publicar contenido para que Google te encuentre más."
+      },
+      "professional": {
+        "name": "Profesional",
+        "tagline": "Para negocios que ya publican y quieren crecer más rápido."
+      },
+      "advanced": {
+        "name": "Avanzado",
+        "tagline": "Contenido constante y análisis de tu competencia para competir fuerte en Google."
+      }
+    },
+    "features": {
+      "care": {
+        "label": "Hosting, dominio, seguridad, actualizaciones y respaldos",
+        "card": "Hosting, dominio, seguridad, actualizaciones y respaldos"
+      },
+      "changes": {
+        "label": "Cambios pequeños al mes",
+        "card": "{n} cambios pequeños al mes"
+      },
+      "articles": {
+        "label": "Artículos de blog al mes",
+        "card": "{n, plural, one {# artículo} other {# artículos}} de blog al mes, escritos para Google"
+      },
+      "pages": {
+        "label": "Páginas existentes mejoradas al mes",
+        "card": "Mejora de {n, plural, one {# página existente} other {# páginas existentes}} al mes"
+      },
+      "gbpPosts": {
+        "label": "Publicaciones en tu perfil de Google",
+        "card": "{n} publicaciones al mes en tu perfil de Google"
+      },
+      "report": {
+        "label": "Reporte mensual",
+        "values": {
+          "none": "No",
+          "simple": "Sencillo",
+          "full": "Completo",
+          "competition": "Completo + competencia"
+        },
+        "cards": {
+          "simple": "Reporte mensual sencillo de visitas",
+          "full": "Reporte mensual completo de visitas y búsquedas",
+          "competition": "Reporte mensual completo con comparación de tu competencia"
+        }
+      },
+      "keywords": {
+        "label": "Seguimiento de tus palabras clave en Google",
+        "card": "Seguimiento de tus palabras clave en Google"
+      },
+      "technical": {
+        "label": "Revisión técnica y corrección de errores",
+        "values": {
+          "none": "No",
+          "basic": "Básica",
+          "monthly": "Cada mes",
+          "speed": "Cada mes + velocidad"
+        },
+        "cards": {
+          "basic": "Revisión técnica básica",
+          "monthly": "Revisión técnica y corrección de errores cada mes",
+          "speed": "Revisión técnica mensual y mejoras de velocidad"
+        }
+      },
+      "contentPlan": {
+        "label": "Plan de contenidos (qué publicar y por qué)",
+        "values": {
+          "none": "No",
+          "quarterly": "Cada 3 meses",
+          "monthly": "Cada mes"
+        },
+        "cards": {
+          "quarterly": "Plan de contenidos cada 3 meses",
+          "monthly": "Plan de contenidos cada mes"
+        }
+      },
+      "calls": {
+        "label": "Llamada de seguimiento (30 min)",
+        "value": "{n} al mes",
+        "card": "{n, plural, one {# llamada} other {# llamadas}} de seguimiento al mes"
+      },
+      "support": {
+        "label": "Atención por WhatsApp",
+        "normal": "Normal",
+        "priority": "Prioritaria",
+        "cardNormal": "Atención por WhatsApp",
+        "cardPriority": "Atención prioritaria por WhatsApp"
+      }
+    }
+  },
+  "Diagnostic": {
+    "eyebrow": "Gratis",
+    "title": "¿Tu página no aparece en Google? Te la reviso gratis.",
+    "text": "Mándame la dirección de tu sitio y te digo qué está impidiendo que tus clientes te encuentren, explicado en palabras sencillas.",
+    "points": [
+      "Reviso tu página como la ve Google",
+      "Te digo los problemas más importantes",
+      "Te explico qué arreglar primero"
+    ],
+    "delivery": "Te lo envío por WhatsApp en un máximo de 3 días hábiles.",
+    "cta": "Quiero mi diagnóstico gratis",
+    "note": "Sin costo y sin compromiso.",
+    "whatsapp": "Hola Luis, quiero mi diagnóstico SEO gratuito. Mi sitio web es: "
+  },
+  "Faq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Preguntas frecuentes",
+    "subtitle": "Lo que más me preguntan antes de empezar. Si tienes otra duda, escríbeme por WhatsApp.",
+    "moreQuestions": "¿Tienes otra pregunta?",
+    "askWhatsapp": "Pregúntame por WhatsApp",
+    "whatsapp": "Hola Luis, tengo una pregunta sobre tus servicios.",
+    "general": [
+      {
+        "q": "¿Cuánto cuesta una página web?",
+        "a": "Una landing page cuesta desde {landing}, un sitio web desde {site} y una tienda en línea desde {store}, más IVA. Los precios completos y lo que incluye cada paquete están en la página de precios."
+      },
+      {
+        "q": "¿El precio incluye hosting y dominio?",
+        "a": "Sí. Todos los paquetes incluyen hosting (el espacio donde vive tu página) y dominio (tu dirección, por ejemplo tunegocio.com) durante el primer año."
+      },
+      {
+        "q": "¿Qué pago a partir del segundo año?",
+        "a": "Puedes elegir la renovación básica de {renewal} + IVA al año, que mantiene tu página en línea (hosting, dominio y candado de seguridad), o un plan mensual desde {plansFrom} + IVA, que además incluye respaldos, actualizaciones y cambios."
+      },
+      {
+        "q": "¿Tienen descuento los planes mensuales?",
+        "a": "Sí: 5% al pagar 3 meses y 10% al pagar 6 meses. En los planes de contenido, pagar 3 o 6 meses incluye además la auditoría SEO completa."
+      },
+      {
+        "q": "¿Los precios incluyen IVA? ¿Das factura?",
+        "a": "Los precios son más IVA y sí emito factura."
+      },
+      {
+        "q": "¿Cómo se paga?",
+        "a": "Por transferencia bancaria. En los paquetes pagas 50% para empezar y 50% cuando tu página está lista, antes de publicarla. Los planes mensuales se pagan al inicio de cada mes. Te envío los datos de pago junto con tu propuesta."
+      },
+      {
+        "q": "¿Cuánto tarda mi página?",
+        "a": "Una landing page tarda {landingDays} días hábiles, un sitio web {siteDays} y una tienda en línea {storeDays}. Los días cuentan desde que recibo tus textos y fotos."
+      },
+      {
+        "q": "¿Qué necesito para empezar?",
+        "a": "Tu logo, tus textos, tus fotos y el anticipo. Si no tienes algo, te digo qué necesitas y cómo prepararlo."
+      },
+      {
+        "q": "¿El dominio será mío?",
+        "a": "Sí. El dominio se registra a tu nombre, aunque yo me encargue de configurarlo."
+      },
+      {
+        "q": "¿Qué pasa si no me gusta algo?",
+        "a": "Cada paquete incluye {revisions} rondas de cambios antes de publicar. Los cambios extra se cotizan aparte."
+      },
+      {
+        "q": "¿Trabajas con clientes de otras ciudades?",
+        "a": "Sí. Trabajo 100% en línea, por WhatsApp y videollamada, con clientes de todo México y de otros países."
+      },
+      {
+        "q": "¿Mi página aparecerá en Google?",
+        "a": "Tu página queda lista para que Google la encuentre. Aparecer en los primeros lugares toma tiempo y depende de tu competencia; para eso está el servicio de SEO, y el diagnóstico es gratis."
+      }
+    ],
+    "projects": [
+      {
+        "q": "¿Puedes hacer algo parecido para mi negocio?",
+        "a": "Sí. Escríbeme por WhatsApp, cuéntame tu idea y te digo cómo podemos hacerla y cuánto costaría."
+      },
+      {
+        "q": "¿Qué significa cada estatus?",
+        "a": "Completo: el proyecto está terminado. Prototipo: es una primera versión funcional para probar la idea. En proceso: sigo trabajando en él."
+      },
+      {
+        "q": "¿Por qué algunos proyectos no tienen capturas?",
+        "a": "Las capturas se publican cuando cada proyecto está listo para mostrarse. En los proyectos para clientes, solo publico lo que el cliente autoriza."
+      },
+      {
+        "q": "¿Dónde puedo ver el código?",
+        "a": "En mi perfil de GitHub. Los proyectos hechos para clientes no tienen código público."
+      }
+    ]
+  },
+  "Privacy": {
+    "metaTitle": "Aviso de Privacidad | AMEVAR",
+    "metaDescription": "Cómo trato los datos personales que me compartes por WhatsApp, correo o este sitio web.",
+    "title": "Aviso de privacidad",
+    "updated": "Última actualización: {date}",
+    "sections": [
+      {
+        "title": "Quién es responsable de tus datos",
+        "paragraphs": [
+          "{name}, con la marca AMEVAR ({domain}), es responsable del uso y protección de los datos personales que me compartes. Para cualquier asunto relacionado con este aviso puedes escribirme a {email}."
+        ]
+      },
+      {
+        "title": "Qué datos uso",
+        "paragraphs": [
+          "Solo los que tú decides compartirme por WhatsApp, correo electrónico o videollamada: tu nombre, teléfono, correo, el nombre de tu negocio y la información de tu proyecto.",
+          "Este sitio web no tiene formularios y no guarda datos personales: los mensajes llegan directamente a mi WhatsApp o a mi correo. No uso datos personales sensibles."
+        ]
+      },
+      {
+        "title": "Para qué los uso",
+        "paragraphs": [
+          "Para responder tus mensajes, preparar cotizaciones y propuestas, dar seguimiento a tu proyecto y emitir facturas cuando corresponda.",
+          "No uso tus datos para publicidad ni los vendo."
+        ]
+      },
+      {
+        "title": "Con quién los comparto",
+        "paragraphs": [
+          "No comparto tus datos con terceros, salvo cuando sea necesario para prestarte el servicio que contrataste (por ejemplo, al registrar tu dominio o contratar tu hosting a tu nombre) o cuando una autoridad lo requiera conforme a la ley.",
+          "Los mensajes de WhatsApp se procesan en la plataforma de WhatsApp (Meta), de acuerdo con sus propios términos y políticas."
+        ]
+      },
+      {
+        "title": "Tus derechos",
+        "paragraphs": [
+          "Puedes pedir en cualquier momento acceder a tus datos, corregirlos, cancelarlos u oponerte a su uso (derechos ARCO), así como retirar tu consentimiento. Escríbeme a {email} indicando tu nombre, qué solicitas y un medio para responderte."
+        ]
+      },
+      {
+        "title": "Cookies",
+        "paragraphs": [
+          "Este sitio no usa cookies de seguimiento ni de publicidad. Si en el futuro agrego herramientas de medición de visitas, actualizaré este aviso."
+        ]
+      },
+      {
+        "title": "Cambios a este aviso",
+        "paragraphs": [
+          "Cualquier cambio a este aviso se publicará en esta misma página, con su fecha de actualización.",
+          "Este aviso se emite conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada en el Diario Oficial de la Federación el 20 de marzo de 2025."
+        ]
+      }
+    ]
+  },
+  "ContactStrip": {
+    "title": "¿Prefieres escribirme directo?",
+    "text": "Te respondo personalmente por WhatsApp o por correo.",
+    "whatsapp": "WhatsApp",
+    "email": "Correo",
+    "inline": "O escríbeme directo:"
   }
 }
