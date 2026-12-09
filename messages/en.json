@@ -50,20 +50,19 @@
   },
   "About": {
     "eyebrow": "Profile",
-    "title": "About me",
+    "title": "About Me",
     "subtitle": "Software development with business sense and a focus on search visibility.",
-    "profileTitle": "Professional profile",
+    "profileTitle": "Professional Profile",
     "profile": [
-      "I studied Information and Communication Technologies Engineering and work where software development and search engine optimization meet. I build websites and web applications thinking from day one about how Google will find them and how they will turn visitors into customers.",
-      "For about a year I have worked hands-on in SEO consulting, technical website audits and digital content creation. I have helped manage SEO strategies for commercial projects at a company founded by fellow engineering classmates, where I learned to spot technical issues, prioritize what has the most impact and track performance over time.",
-      "Since university I have been building SEO-focused web templates, independent projects and working prototypes. I enjoy solving real problems with clear, well-structured solutions that are easy to maintain, and I keep learning with every project."
+      "I am an Information and Communications Technology Engineer specializing in the intersection of web development and SEO. I build websites and applications with a focus from day one on Google visibility and turning visitors into customers.",
+      "With hands-on experience in technical audits, SEO strategy, and commercial web projects, I focus on identifying what holds a site back and creating fast, well-structured, and easy-to-maintain solutions."
     ],
     "pillars": [
       "Software development",
       "Technical SEO",
       "Business perspective"
     ],
-    "factsTitle": "Quick facts",
+    "factsTitle": "Quick Facts",
     "facts": {
       "education": {
         "label": "Education",
@@ -96,10 +95,10 @@
     "problemsTitle": "What it solves",
     "includesTitle": "What's included",
     "packagesTitle": "Packages and pricing",
-    "plansTitle": "Monthly plans",
+    "plansTitle": "Monthly Plans",
     "processTitle": "How we work",
     "relatedProjectsTitle": "Related projects",
-    "otherServicesTitle": "Other services",
+    "otherServicesTitle": "Other Services",
     "ctaTitle": "Ready to get started?",
     "ctaText": "Message me on WhatsApp, tell me about your business and I will reply with a proposal.",
     "remoteNote": "I work 100% online with clients across Mexico and abroad.",
@@ -107,8 +106,8 @@
     "faqTitle": "Frequently asked questions about this service",
     "items": {
       "websites": {
-        "title": "WordPress Websites",
-        "tech": "Landing page or full website",
+        "title": "Professional Websites",
+        "tech": "Landing pages and full websites",
         "ideal": "Businesses and professionals who need a website so customers can find them and get in touch.",
         "metaTitle": "WordPress Websites for Businesses and Professionals | AMEVAR",
         "metaDescription": "Landing page from $6,900 MXN and website from $11,900 MXN + VAT, with hosting and domain for the first year. Mobile-friendly design, WhatsApp button and ready for Google.",
@@ -168,8 +167,8 @@
         ]
       },
       "web": {
-        "title": "Online Stores with WooCommerce",
-        "tech": "WordPress + WooCommerce",
+        "title": "Online Stores",
+        "tech": "Catalog, cart, and online payments",
         "ideal": "Entrepreneurs and small businesses that want to sell their products online.",
         "metaTitle": "WordPress and WooCommerce Online Stores | AMEVAR",
         "metaDescription": "WooCommerce online store from $17,900 MXN + VAT: up to 20 products, card payments, shipping, hosting and domain for the first year. No sales commission from me.",
@@ -233,8 +232,8 @@
         ]
       },
       "seo": {
-        "title": "SEO Audits and Consulting",
-        "tech": "Ranking on Google",
+        "title": "Google Search Ranking (SEO)",
+        "tech": "Audits and strategy to attract customers",
         "ideal": "Businesses that already have a website but do not show up on Google when customers search for them.",
         "metaTitle": "SEO Audits and Consulting for Businesses | AMEVAR",
         "metaDescription": "Free SEO check-up and full website audit: I tell you what keeps you off Google and what to fix first, in plain language.",
@@ -310,7 +309,7 @@
       },
       "apps": {
         "title": "Custom Web Applications",
-        "tech": "Next.js and Django",
+        "tech": "Systems and tools for your business",
         "ideal": "Businesses that need their own system: dashboards, task automation or a first version to test an idea.",
         "metaTitle": "Custom Web Application Development | AMEVAR",
         "metaDescription": "Custom web applications with Next.js and Django: business dashboards, task automation and first versions of your idea. Quoted per project.",
@@ -378,8 +377,8 @@
         ]
       },
       "maintenance": {
-        "title": "Maintenance and SEO Content",
-        "tech": "Monthly plans",
+        "title": "Website Maintenance & Growth",
+        "tech": "Technical support and ongoing updates",
         "ideal": "Businesses that already have a website and want someone to keep it up to date, publish content and help it grow on Google.",
         "metaTitle": "Monthly Website Maintenance and SEO Content Plans | AMEVAR",
         "metaDescription": "Monthly plans for maintenance, changes, blog articles, SEO improvements and reports for your website. Discount when you pay 3 or 6 months.",
@@ -454,7 +453,7 @@
   },
   "Projects": {
     "eyebrow": "Portfolio",
-    "title": "Featured projects",
+    "title": "Featured Projects",
     "subtitle": "Hands-on experience applied to building digital solutions.",
     "challengeLabel": "What it solves",
     "stackLabel": "Stack",
@@ -530,7 +529,7 @@
   },
   "Stack": {
     "eyebrow": "Technology",
-    "title": "Tech stack",
+    "title": "Tech Stack",
     "subtitle": "Tools and technologies I use to build digital solutions.",
     "groups": {
       "development": {
@@ -549,7 +548,7 @@
   },
   "Contact": {
     "eyebrow": "Contact",
-    "title": "Have a project in mind?",
+    "title": "Have a Project in Mind?",
     "description": "Message me on WhatsApp or by email and I will reply with a proposal for your project.",
     "cta": "Start a conversation",
     "ctaFallback": "Send me an email",
@@ -620,7 +619,7 @@
   },
   "Pricing": {
     "eyebrow": "Pricing",
-    "title": "Clear pricing",
+    "title": "Clear Pricing",
     "subtitle": "Pick the package you need. The price includes hosting and domain for the first year.",
     "metaTitle": "WordPress Website and Online Store Pricing | AMEVAR",
     "metaDescription": "Landing page from $6,900, website from $11,900 and online store from $17,900 MXN + VAT, with hosting and domain for the first year. Monthly maintenance and SEO content plans.",
@@ -643,7 +642,7 @@
     "whatsappPlan": "Hi Luis, I'm interested in the {name} plan ({price} + VAT per month).",
     "viewAll": "See all prices and terms",
     "viewService": "View service details",
-    "conditionsTitle": "Clear terms",
+    "conditionsTitle": "Clear Terms",
     "conditions": [
       "Prices are before VAT and I issue invoices (facturas).",
       "You pay by bank transfer: 50% to start and 50% on delivery.",
@@ -658,7 +657,7 @@
     "maintenanceSubtitle": "Maintenance, content and SEO to keep your website growing. Pay month to month, no lock-in.",
     "packages": {
       "landing": {
-        "name": "Landing page",
+        "name": "Landing Page",
         "tagline": "A single page to present your business or a service and receive messages.",
         "includes": [
           "1 page with up to 6 sections",
@@ -696,7 +695,7 @@
         ]
       },
       "store": {
-        "name": "Online store",
+        "name": "Online Store",
         "tagline": "Your own store to sell online, take card payments and manage your orders.",
         "includes": [
           "Up to 20 products uploaded (I show you how to add the rest)",
@@ -847,7 +846,7 @@
   },
   "Diagnostic": {
     "eyebrow": "Free",
-    "title": "Not showing up on Google? I will check your site for free.",
+    "title": "Not Ranking on Google? Free Review",
     "text": "Send me your website address and I will tell you what is stopping customers from finding you, in plain language.",
     "points": [
       "I review your site the way Google sees it",
@@ -861,7 +860,7 @@
   },
   "Faq": {
     "eyebrow": "FAQ",
-    "title": "Frequently asked questions",
+    "title": "Frequently Asked Questions",
     "subtitle": "What people ask me most before starting. If you have another question, message me on WhatsApp.",
     "moreQuestions": "Have another question?",
     "askWhatsapp": "Ask me on WhatsApp",
@@ -990,7 +989,7 @@
     ]
   },
   "ContactStrip": {
-    "title": "Prefer to reach me directly?",
+    "title": "Get in Touch",
     "text": "I reply personally on WhatsApp or by email.",
     "whatsapp": "WhatsApp",
     "email": "Email",

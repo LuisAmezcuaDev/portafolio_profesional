@@ -50,20 +50,19 @@
   },
   "About": {
     "eyebrow": "Perfil",
-    "title": "Sobre mí",
+    "title": "Sobre Mí",
     "subtitle": "Desarrollo de software con criterio comercial y enfoque en posicionamiento.",
-    "profileTitle": "Perfil profesional",
+    "profileTitle": "Perfil Profesional",
     "profile": [
-      "Estudié Ingeniería en Tecnologías de la Información y Comunicaciones y trabajo en el punto donde se cruzan el desarrollo de software y el posicionamiento en buscadores. Construyo sitios y aplicaciones web pensando desde el primer día en cómo los va a encontrar Google y en cómo van a convertir visitas en clientes.",
-      "Desde hace aproximadamente un año trabajo de forma práctica en consultoría SEO, auditoría técnica de sitios web y creación de contenido digital. He participado en la gestión de estrategias SEO para proyectos comerciales de una empresa fundada por colegas de carrera, donde aprendí a detectar problemas técnicos, priorizar lo que más impacto tiene y dar seguimiento al rendimiento.",
-      "Desde la universidad desarrollo plantillas web enfocadas en SEO, proyectos independientes y prototipos funcionales. Me gusta resolver problemas reales con soluciones claras, bien estructuradas y fáciles de mantener, y sigo aprendiendo con cada proyecto."
+      "Soy Ingeniero en Tecnologías de la Información y Comunicaciones, especializado en el punto donde se unen el desarrollo web y el SEO. Construyo sitios y aplicaciones pensando desde el día uno en su visibilidad en Google y en convertir visitas en clientes.",
+"Con experiencia práctica en auditoría técnica, estrategia SEO y desarrollo de proyectos comerciales, me enfoco en detectar lo que frena el crecimiento de un sitio y crear soluciones rápidas, estructuradas y fáciles de mantener."
     ],
     "pillars": [
-      "Desarrollo de software",
-      "SEO técnico",
-      "Perspectiva comercial"
+      "Desarrollo de Software",
+      "SEO Técnico",
+      "Perspectiva Comercial"
     ],
-    "factsTitle": "Datos rápidos",
+    "factsTitle": "Datos Rápidos",
     "facts": {
       "education": {
         "label": "Formación",
@@ -78,7 +77,7 @@
         "value": "100% Remoto"
       }
     }
-  },
+  }, 
   "Services": {
     "eyebrow": "Servicios",
     "title": "Servicios",
@@ -95,24 +94,24 @@
     "perMonth": "al mes",
     "problemsTitle": "Qué resuelve",
     "includesTitle": "Qué incluye",
-    "packagesTitle": "Paquetes y precios",
+    "packagesTitle": "Paquetes y Precios",
     "plansTitle": "Planes mensuales",
-    "processTitle": "Cómo trabajamos",
-    "relatedProjectsTitle": "Proyectos relacionados",
-    "otherServicesTitle": "Otros servicios",
-    "ctaTitle": "¿Listo para empezar?",
+    "processTitle": "Cómo Trabajamos",
+    "relatedProjectsTitle": "Proyectos Relacionados",
+    "otherServicesTitle": "Otros Servicios",
+    "ctaTitle": "¿Listo para Empezar?",
     "ctaText": "Escríbeme por WhatsApp, cuéntame sobre tu negocio y te respondo con una propuesta.",
     "remoteNote": "Trabajo 100% en línea con clientes de todo México y de otros países.",
     "idealTitle": "Para quién es",
-    "faqTitle": "Preguntas frecuentes sobre este servicio",
+    "faqTitle": "Preguntas Frecuentes",
     "items": {
       "websites": {
-        "title": "Páginas Web con WordPress",
-        "tech": "Landing page o sitio completo",
+        "title": "Sitios Web Profesionales",
+        "tech": "Landing pages y sitios completos",
         "ideal": "Negocios y profesionales que necesitan una página para que sus clientes los encuentren y les escriban.",
         "metaTitle": "Páginas Web con WordPress para Negocios y Profesionales | AMEVAR",
         "metaDescription": "Landing page desde $6,900 MXN y sitio web desde $11,900 MXN + IVA, con hosting y dominio el primer año. Diseño para celular, botón de WhatsApp y listo para Google.",
-        "headline": "Páginas web con WordPress para que tus clientes te encuentren y te escriban",
+        "headline": "Páginas Web Para Negocios y Profesionales ",
         "intro": [
           "Si hoy tus clientes solo te encuentran por recomendación o por redes sociales, una página web te da un lugar propio en Internet donde pueden conocer lo que haces y escribirte en un clic.",
           "Hay dos opciones: una landing page, que es una sola página para presentar tu negocio o un servicio, o un sitio web con varias páginas que tú mismo puedes actualizar."
@@ -168,8 +167,8 @@
         ]
       },
       "web": {
-        "title": "Tiendas en Línea con WooCommerce",
-        "tech": "WordPress + WooCommerce",
+        "title": "Tiendas en Línea",
+        "tech": "Catálogo, carrito y pagos en línea",
         "ideal": "Emprendedores y pequeñas empresas que quieren vender sus productos por Internet.",
         "metaTitle": "Tiendas en Línea con WordPress y WooCommerce | AMEVAR",
         "metaDescription": "Tienda en línea con WooCommerce desde $17,900 MXN + IVA: hasta 20 productos, pagos con tarjeta, envíos, hosting y dominio el primer año. Sin comisión por venta de mi parte.",
@@ -233,8 +232,8 @@
         ]
       },
       "seo": {
-        "title": "Auditoría y Consultoría SEO",
-        "tech": "Posicionamiento en Google",
+        "title": "Posicionamiento en Google (SEO)",
+        "tech": "Auditoría y estrategia para atraer clientes",
         "ideal": "Negocios que ya tienen página web, pero no aparecen en Google cuando sus clientes los buscan.",
         "metaTitle": "Auditoría y Consultoría SEO para Negocios | AMEVAR",
         "metaDescription": "Diagnóstico SEO gratuito y auditoría completa de tu sitio: te digo qué impide que aparezcas en Google y qué hacer primero, sin tecnicismos.",
@@ -310,7 +309,7 @@
       },
       "apps": {
         "title": "Aplicaciones Web a Medida",
-        "tech": "Next.js y Django",
+        "tech": "Sistemas y herramientas para tu negocio",
         "ideal": "Negocios que necesitan un sistema propio: paneles, automatizar tareas o probar una idea con una primera versión.",
         "metaTitle": "Desarrollo de Aplicaciones Web a Medida | AMEVAR",
         "metaDescription": "Aplicaciones web a medida con Next.js y Django: paneles para tu negocio, automatización de tareas y primeras versiones de tu idea. Cotización según tu proyecto.",
@@ -378,8 +377,8 @@
         ]
       },
       "maintenance": {
-        "title": "Mantenimiento y Contenido SEO",
-        "tech": "Planes mensuales",
+        "title": "Mantenimiento y Crecimiento Web",
+        "tech": "Soporte técnico, creación de contenido y actualización constante",
         "ideal": "Negocios que ya tienen su página y quieren que alguien la mantenga al día, publique contenido y la haga crecer en Google.",
         "metaTitle": "Planes Mensuales de Mantenimiento Web y Contenido SEO | AMEVAR",
         "metaDescription": "Planes mensuales de mantenimiento, cambios, artículos de blog, mejoras SEO y reportes para tu página. Descuento al pagar 3 o 6 meses.",
@@ -549,7 +548,7 @@
   },
   "Contact": {
     "eyebrow": "Contacto",
-    "title": "¿Tienes un proyecto en mente?",
+    "title": "¿Tienes un Proyecto en Mente?",
     "description": "Escríbeme por WhatsApp o por correo y te respondo con una propuesta para tu proyecto.",
     "cta": "Comenzar una conversación",
     "ctaFallback": "Escribir por correo",
@@ -568,7 +567,7 @@
     },
     "remote": "Trabajo de forma 100% remota con clientes en México y otros países.",
     "orChannels": "O escríbeme directo",
-    "quickTitle": "¿Sobre qué quieres platicar?",
+    "quickTitle": "¿Contáctame?",
     "quickText": "Elige un tema y se abrirá WhatsApp con tu mensaje listo para enviar.",
     "quickEmail": "¿Prefieres correo? Escríbeme a",
     "emailSubject": "Proyecto para mi negocio",
@@ -620,7 +619,7 @@
   },
   "Pricing": {
     "eyebrow": "Precios",
-    "title": "Precios claros",
+    "title": "Precios Claros",
     "subtitle": "Elige el paquete que necesitas. El precio incluye hosting y dominio el primer año.",
     "metaTitle": "Precios de Páginas Web y Tiendas en Línea con WordPress | AMEVAR",
     "metaDescription": "Landing page desde $6,900, sitio web desde $11,900 y tienda en línea desde $17,900 MXN + IVA, con hosting y dominio el primer año. Planes mensuales de mantenimiento y contenido SEO.",
@@ -643,7 +642,7 @@
     "whatsappPlan": "Hola Luis, me interesa el plan {name} ({price} + IVA al mes).",
     "viewAll": "Ver todos los precios y condiciones",
     "viewService": "Ver detalles del servicio",
-    "conditionsTitle": "Condiciones claras",
+    "conditionsTitle": "Condiciones Claras",
     "conditions": [
       "Los precios son más IVA y emito factura.",
       "Pagas por transferencia bancaria: 50% para empezar y 50% al entregar.",
@@ -654,11 +653,11 @@
     ],
     "otherTitle": "Otros servicios",
     "otherText": "La auditoría SEO y las aplicaciones a medida se cotizan según tu proyecto. El diagnóstico SEO es gratis.",
-    "maintenanceTitle": "Planes mensuales",
+    "maintenanceTitle": "Planes Mensuales",
     "maintenanceSubtitle": "Mantenimiento, contenido y SEO para que tu página siga creciendo. Pagas mes a mes, sin plazo forzoso.",
     "packages": {
       "landing": {
-        "name": "Landing page",
+        "name": "Landing Page",
         "tagline": "Una sola página para presentar tu negocio o un servicio y recibir mensajes.",
         "includes": [
           "1 página con hasta 6 secciones",
@@ -676,7 +675,7 @@
         ]
       },
       "site": {
-        "name": "Sitio web",
+        "name": "Sitio Web",
         "tagline": "Varias páginas para mostrar todo lo que ofreces, con un panel para que tú mismo lo actualices.",
         "includes": [
           "Hasta 6 páginas (Inicio, Nosotros, Servicios, Contacto...)",
@@ -729,13 +728,13 @@
     "prepaySave": "ahorras {savings}",
     "bonusAudit": "Al pagar 3 o 6 meses: auditoría SEO completa incluida",
     "bonusArticle": "Al pagar 6 meses: {n, plural, one {# artículo extra} other {# artículos extra}} el primer mes",
-    "compareTitle": "Compara los planes",
+    "compareTitle": "Compara los Planes",
     "compareCaption": "Comparación de los planes mensuales",
     "featureColumn": "Qué incluye",
     "no": "No",
     "yes": "Sí",
     "smallChange": "Un cambio pequeño es, por ejemplo, cambiar un texto o una foto, actualizar precios u horarios, o agregar un producto. Rediseños, páginas nuevas o funciones nuevas se cotizan aparte.",
-    "rulesTitle": "Cómo funcionan los planes",
+    "rulesTitle": "Cómo Funcionan los Planes",
     "rules": [
       "Pagas por transferencia bancaria al inicio de cada mes y puedes cancelar avisando antes de tu siguiente pago.",
       "Al pagar 3 meses tienes 5% de descuento y al pagar 6 meses, 10%.",
@@ -744,7 +743,7 @@
       "Los cambios y artículos que no uses en el mes no se acumulan.",
       "El precio de lanzamiento no se acumula con los descuentos por pagar varios meses."
     ],
-    "renewalTitle": "Renovación básica",
+    "renewalTitle": "Renovación Básica",
     "renewalText": "Para clientes de mis paquetes, desde el segundo año: {renewal} + IVA al año. Mantiene tu página en línea (hosting, dominio y candado de seguridad), pero no incluye cambios, respaldos ni soporte. Para eso están los planes mensuales.",
     "plansFromLabel": "Planes mensuales desde",
     "growthHighlight": "Crecimiento: {price} al mes con precio de lanzamiento",
@@ -847,7 +846,7 @@
   },
   "Diagnostic": {
     "eyebrow": "Gratis",
-    "title": "¿Tu página no aparece en Google? Te la reviso gratis.",
+    "title": "¿No Apareces en Google? Lo Reviso Gratis",
     "text": "Mándame la dirección de tu sitio y te digo qué está impidiendo que tus clientes te encuentren, explicado en palabras sencillas.",
     "points": [
       "Reviso tu página como la ve Google",
@@ -990,7 +989,7 @@
     ]
   },
   "ContactStrip": {
-    "title": "¿Prefieres escribirme directo?",
+    "title": "Ponte en Contacto Conmigo",
     "text": "Te respondo personalmente por WhatsApp o por correo.",
     "whatsapp": "WhatsApp",
     "email": "Correo",
