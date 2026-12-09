@@ -55,7 +55,7 @@
     "profileTitle": "Perfil Profesional",
     "profile": [
       "Soy Ingeniero en Tecnologías de la Información y Comunicaciones, especializado en el punto donde se unen el desarrollo web y el SEO. Construyo sitios y aplicaciones pensando desde el día uno en su visibilidad en Google y en convertir visitas en clientes.",
-"Con experiencia práctica en auditoría técnica, estrategia SEO y desarrollo de proyectos comerciales, me enfoco en detectar lo que frena el crecimiento de un sitio y crear soluciones rápidas, estructuradas y fáciles de mantener."
+      "Con experiencia práctica en auditoría técnica, estrategia SEO y desarrollo de proyectos comerciales, me enfoco en detectar lo que frena el crecimiento de un sitio y crear soluciones rápidas, estructuradas y fáciles de mantener."
     ],
     "pillars": [
       "Desarrollo de Software",
@@ -77,13 +77,13 @@
         "value": "100% Remoto"
       }
     }
-  }, 
+  },
   "Services": {
     "eyebrow": "Servicios",
     "title": "Servicios",
     "subtitle": "Todo lo que necesitas para tener presencia en Internet y que tus clientes te encuentren.",
     "idealLabel": "Ideal para",
-    "includesLabel": "Qué incluye",
+    "includesLabel": "Qué Incluye",
     "modeLabel": "Cómo se cobra",
     "featuredBadge": "Más solicitado",
     "viewDetails": "Ver detalles",
@@ -92,17 +92,17 @@
     "quoteLabel": "Cotización a tu medida",
     "perYear": "al año",
     "perMonth": "al mes",
-    "problemsTitle": "Qué resuelve",
-    "includesTitle": "Qué incluye",
+    "problemsTitle": "Qué Resuelve",
+    "includesTitle": "Qué Incluye",
     "packagesTitle": "Paquetes y Precios",
-    "plansTitle": "Planes mensuales",
+    "plansTitle": "Planes Mensuales",
     "processTitle": "Cómo Trabajamos",
     "relatedProjectsTitle": "Proyectos Relacionados",
     "otherServicesTitle": "Otros Servicios",
     "ctaTitle": "¿Listo para Empezar?",
     "ctaText": "Escríbeme por WhatsApp, cuéntame sobre tu negocio y te respondo con una propuesta.",
     "remoteNote": "Trabajo 100% en línea con clientes de todo México y de otros países.",
-    "idealTitle": "Para quién es",
+    "idealTitle": "Para Quién Es",
     "faqTitle": "Preguntas Frecuentes",
     "items": {
       "websites": {
@@ -249,11 +249,11 @@
         ],
         "process": [
           {
-            "title": "Diagnóstico gratis",
+            "title": "Diagnóstico Gratis",
             "text": "Reviso tu sitio y te envío los problemas más importantes."
           },
           {
-            "title": "Revisión completa",
+            "title": "Revisión Completa",
             "text": "Analizo tu sitio a fondo y las palabras con las que te buscan."
           },
           {
@@ -333,7 +333,7 @@
             "text": "Defino cómo funcionará, qué datos guardará y con qué se conectará."
           },
           {
-            "title": "Construir por partes",
+            "title": "Construir por Partes",
             "text": "Desarrollo por etapas y te muestro avances para validar cada una."
           },
           {
@@ -394,15 +394,15 @@
         ],
         "process": [
           {
-            "title": "Revisión inicial",
+            "title": "Revisión Inicial",
             "text": "Reviso tu página y, si pagas 3 o 6 meses de un plan de contenido, hago la auditoría SEO completa."
           },
           {
-            "title": "Plan del mes",
+            "title": "Plan del Mes",
             "text": "Acordamos los temas de los artículos y los cambios del mes."
           },
           {
-            "title": "Trabajo continuo",
+            "title": "Trabajo Continuo",
             "text": "Publico, mejoro y actualizo tu página."
           },
           {
@@ -453,9 +453,9 @@
   },
   "Projects": {
     "eyebrow": "Portafolio",
-    "title": "Proyectos destacados",
+    "title": "Proyectos Destacados",
     "subtitle": "Experiencia práctica aplicada al desarrollo de soluciones digitales.",
-    "challengeLabel": "Qué resuelve",
+    "challengeLabel": "Qué Resuelve",
     "stackLabel": "Stack",
     "toolsLabel": "Herramientas",
     "demoLabel": "Ver demostración",
@@ -519,7 +519,7 @@
     "screenshotsLabel": "Capturas de pantalla",
     "screenshotsPending": "Las capturas de este proyecto se publicarán próximamente.",
     "screenshotAlt": "{title}, captura {number}",
-    "ctaTitle": "¿Necesitas algo similar para tu negocio?",
+    "ctaTitle": "¿Necesitas Algo Similar para Tu Negocio?",
     "ctaText": "Cuéntame tu idea y revisamos juntos cómo llevarla a cabo.",
     "ctaButton": "Platicar mi proyecto",
     "ctaWhatsapp": "Hola Luis, vi el proyecto \"{title}\" en amevar.com y me interesa algo similar.",
@@ -529,7 +529,7 @@
   },
   "Stack": {
     "eyebrow": "Tecnología",
-    "title": "Stack tecnológico",
+    "title": "Stack Tecnológico",
     "subtitle": "Herramientas y tecnologías que utilizo para construir soluciones digitales.",
     "groups": {
       "development": {
@@ -607,7 +607,7 @@
     "backToTop": "Volver arriba",
     "servicesTitle": "Servicios",
     "projectsLink": "Todos los proyectos",
-    "privacy": "Aviso de privacidad",
+    "privacy": "Aviso de Privacidad",
     "pricingLink": "Precios",
     "socialProfiles": "Perfiles"
   },
@@ -651,7 +651,7 @@
       "Incluye {revisions} rondas de cambios antes de publicar.",
       "Los días de entrega cuentan desde que recibo tus textos y fotos."
     ],
-    "otherTitle": "Otros servicios",
+    "otherTitle": "Otros Servicios",
     "otherText": "La auditoría SEO y las aplicaciones a medida se cotizan según tu proyecto. El diagnóstico SEO es gratis.",
     "maintenanceTitle": "Planes Mensuales",
     "maintenanceSubtitle": "Mantenimiento, contenido y SEO para que tu página siga creciendo. Pagas mes a mes, sin plazo forzoso.",
@@ -695,7 +695,7 @@
         ]
       },
       "store": {
-        "name": "Tienda en línea",
+        "name": "Tienda en Línea",
         "tagline": "Tu propia tienda para vender por Internet, cobrar con tarjeta y administrar tus pedidos.",
         "includes": [
           "Hasta 20 productos cargados (te enseño a subir los demás)",
@@ -723,14 +723,14 @@
     "regularPrice": "Precio normal: {price}",
     "recommendedTerm": "Recomendado: de 3 a 6 meses para ver resultados",
     "monthToMonth": "Pago mes a mes, sin plazo forzoso",
-    "prepayTitle": "Paga por adelantado y ahorra",
+    "prepayTitle": "Paga por Adelantado y Ahorra",
     "prepayLine": "{months} meses: {total} + IVA",
     "prepaySave": "ahorras {savings}",
     "bonusAudit": "Al pagar 3 o 6 meses: auditoría SEO completa incluida",
     "bonusArticle": "Al pagar 6 meses: {n, plural, one {# artículo extra} other {# artículos extra}} el primer mes",
     "compareTitle": "Compara los Planes",
     "compareCaption": "Comparación de los planes mensuales",
-    "featureColumn": "Qué incluye",
+    "featureColumn": "Qué Incluye",
     "no": "No",
     "yes": "Sí",
     "smallChange": "Un cambio pequeño es, por ejemplo, cambiar un texto o una foto, actualizar precios u horarios, o agregar un producto. Rediseños, páginas nuevas o funciones nuevas se cotizan aparte.",
@@ -859,8 +859,8 @@
     "whatsapp": "Hola Luis, quiero mi diagnóstico SEO gratuito. Mi sitio web es: "
   },
   "Faq": {
-    "eyebrow": "Preguntas frecuentes",
-    "title": "Preguntas frecuentes",
+    "eyebrow": "Preguntas Frecuentes",
+    "title": "Preguntas Frecuentes",
     "subtitle": "Lo que más me preguntan antes de empezar. Si tienes otra duda, escríbeme por WhatsApp.",
     "moreQuestions": "¿Tienes otra pregunta?",
     "askWhatsapp": "Pregúntame por WhatsApp",
@@ -937,38 +937,38 @@
   "Privacy": {
     "metaTitle": "Aviso de Privacidad | AMEVAR",
     "metaDescription": "Cómo trato los datos personales que me compartes por WhatsApp, correo o este sitio web.",
-    "title": "Aviso de privacidad",
+    "title": "Aviso de Privacidad",
     "updated": "Última actualización: {date}",
     "sections": [
       {
-        "title": "Quién es responsable de tus datos",
+        "title": "Quién Es Responsable de Tus Datos",
         "paragraphs": [
           "{name}, con la marca AMEVAR ({domain}), es responsable del uso y protección de los datos personales que me compartes. Para cualquier asunto relacionado con este aviso puedes escribirme a {email}."
         ]
       },
       {
-        "title": "Qué datos uso",
+        "title": "Qué Datos Uso",
         "paragraphs": [
           "Solo los que tú decides compartirme por WhatsApp, correo electrónico o videollamada: tu nombre, teléfono, correo, el nombre de tu negocio y la información de tu proyecto.",
           "Este sitio web no tiene formularios y no guarda datos personales: los mensajes llegan directamente a mi WhatsApp o a mi correo. No uso datos personales sensibles."
         ]
       },
       {
-        "title": "Para qué los uso",
+        "title": "Para Qué los Uso",
         "paragraphs": [
           "Para responder tus mensajes, preparar cotizaciones y propuestas, dar seguimiento a tu proyecto y emitir facturas cuando corresponda.",
           "No uso tus datos para publicidad ni los vendo."
         ]
       },
       {
-        "title": "Con quién los comparto",
+        "title": "Con Quién los Comparto",
         "paragraphs": [
           "No comparto tus datos con terceros, salvo cuando sea necesario para prestarte el servicio que contrataste (por ejemplo, al registrar tu dominio o contratar tu hosting a tu nombre) o cuando una autoridad lo requiera conforme a la ley.",
           "Los mensajes de WhatsApp se procesan en la plataforma de WhatsApp (Meta), de acuerdo con sus propios términos y políticas."
         ]
       },
       {
-        "title": "Tus derechos",
+        "title": "Tus Derechos",
         "paragraphs": [
           "Puedes pedir en cualquier momento acceder a tus datos, corregirlos, cancelarlos u oponerte a su uso (derechos ARCO), así como retirar tu consentimiento. Escríbeme a {email} indicando tu nombre, qué solicitas y un medio para responderte."
         ]
@@ -980,7 +980,7 @@
         ]
       },
       {
-        "title": "Cambios a este aviso",
+        "title": "Cambios a Este Aviso",
         "paragraphs": [
           "Cualquier cambio a este aviso se publicará en esta misma página, con su fecha de actualización.",
           "Este aviso se emite conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada en el Diario Oficial de la Federación el 20 de marzo de 2025."

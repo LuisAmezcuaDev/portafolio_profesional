@@ -58,9 +58,9 @@
       "With hands-on experience in technical audits, SEO strategy, and commercial web projects, I focus on identifying what holds a site back and creating fast, well-structured, and easy-to-maintain solutions."
     ],
     "pillars": [
-      "Software development",
+      "Software Development",
       "Technical SEO",
-      "Business perspective"
+      "Business Perspective"
     ],
     "factsTitle": "Quick Facts",
     "facts": {
@@ -83,7 +83,7 @@
     "title": "Services",
     "subtitle": "Everything you need to be online and help your customers find you.",
     "idealLabel": "Ideal for",
-    "includesLabel": "What's included",
+    "includesLabel": "What's Included",
     "modeLabel": "How it is priced",
     "featuredBadge": "Most requested",
     "viewDetails": "View details",
@@ -92,18 +92,18 @@
     "quoteLabel": "Custom quote",
     "perYear": "per year",
     "perMonth": "per month",
-    "problemsTitle": "What it solves",
-    "includesTitle": "What's included",
-    "packagesTitle": "Packages and pricing",
+    "problemsTitle": "What It Solves",
+    "includesTitle": "What's Included",
+    "packagesTitle": "Packages and Pricing",
     "plansTitle": "Monthly Plans",
-    "processTitle": "How we work",
-    "relatedProjectsTitle": "Related projects",
+    "processTitle": "How We Work",
+    "relatedProjectsTitle": "Related Projects",
     "otherServicesTitle": "Other Services",
-    "ctaTitle": "Ready to get started?",
+    "ctaTitle": "Ready to Get Started?",
     "ctaText": "Message me on WhatsApp, tell me about your business and I will reply with a proposal.",
     "remoteNote": "I work 100% online with clients across Mexico and abroad.",
-    "idealTitle": "Who it's for",
-    "faqTitle": "Frequently asked questions about this service",
+    "idealTitle": "Who It's For",
+    "faqTitle": "Frequently Asked Questions About This Service",
     "items": {
       "websites": {
         "title": "Professional Websites",
@@ -123,7 +123,7 @@
         ],
         "process": [
           {
-            "title": "We talk",
+            "title": "We Talk",
             "text": "You tell me about your business and what you want your website to achieve."
           },
           {
@@ -184,7 +184,7 @@
         ],
         "process": [
           {
-            "title": "We talk",
+            "title": "We Talk",
             "text": "You tell me what you sell, how you get paid and how you ship."
           },
           {
@@ -249,11 +249,11 @@
         ],
         "process": [
           {
-            "title": "Free check-up",
+            "title": "Free Check-Up",
             "text": "I review your site and send you the most important issues."
           },
           {
-            "title": "Full review",
+            "title": "Full Review",
             "text": "I analyze your site in depth and the words people use to find you."
           },
           {
@@ -333,7 +333,7 @@
             "text": "I define how it will work, what data it will store and what it will connect to."
           },
           {
-            "title": "Build in stages",
+            "title": "Build in Stages",
             "text": "I develop in stages and show you progress so each one can be validated."
           },
           {
@@ -394,15 +394,15 @@
         ],
         "process": [
           {
-            "title": "Initial review",
+            "title": "Initial Review",
             "text": "I review your site and, if you pay 3 or 6 months of a content plan, I run the full SEO audit."
           },
           {
-            "title": "Monthly plan",
+            "title": "Monthly Plan",
             "text": "We agree on the article topics and changes for the month."
           },
           {
-            "title": "Ongoing work",
+            "title": "Ongoing Work",
             "text": "I publish, improve and update your site."
           },
           {
@@ -455,7 +455,7 @@
     "eyebrow": "Portfolio",
     "title": "Featured Projects",
     "subtitle": "Hands-on experience applied to building digital solutions.",
-    "challengeLabel": "What it solves",
+    "challengeLabel": "What It Solves",
     "stackLabel": "Stack",
     "toolsLabel": "Tools",
     "demoLabel": "View demo",
@@ -519,7 +519,7 @@
     "screenshotsLabel": "Screenshots",
     "screenshotsPending": "Screenshots of this project will be published soon.",
     "screenshotAlt": "{title}, screenshot {number}",
-    "ctaTitle": "Need something similar for your business?",
+    "ctaTitle": "Need Something Similar for Your Business?",
     "ctaText": "Tell me about your idea and we will work out together how to make it happen.",
     "ctaButton": "Talk about my project",
     "ctaWhatsapp": "Hi Luis, I saw the \"{title}\" project on amevar.com and I am interested in something similar.",
@@ -567,7 +567,7 @@
     },
     "remote": "I work 100% remotely with clients in Mexico and abroad.",
     "orChannels": "Or reach me directly",
-    "quickTitle": "What would you like to talk about?",
+    "quickTitle": "What Would You Like to Talk About?",
     "quickText": "Pick a topic and WhatsApp will open with your message ready to send.",
     "quickEmail": "Prefer email? Write to",
     "emailSubject": "Project for my business",
@@ -607,7 +607,7 @@
     "backToTop": "Back to top",
     "servicesTitle": "Services",
     "projectsLink": "All projects",
-    "privacy": "Privacy notice",
+    "privacy": "Privacy Notice",
     "pricingLink": "Pricing",
     "socialProfiles": "Profiles"
   },
@@ -651,9 +651,9 @@
       "Includes {revisions} rounds of changes before launch.",
       "Delivery days start once I receive your text and photos."
     ],
-    "otherTitle": "Other services",
+    "otherTitle": "Other Services",
     "otherText": "SEO audits and custom applications are quoted per project. The SEO check-up is free.",
-    "maintenanceTitle": "Monthly plans",
+    "maintenanceTitle": "Monthly Plans",
     "maintenanceSubtitle": "Maintenance, content and SEO to keep your website growing. Pay month to month, no lock-in.",
     "packages": {
       "landing": {
@@ -723,18 +723,18 @@
     "regularPrice": "Regular price: {price}",
     "recommendedTerm": "Recommended: 3 to 6 months to see results",
     "monthToMonth": "Month-to-month, no lock-in",
-    "prepayTitle": "Pay ahead and save",
+    "prepayTitle": "Pay Ahead and Save",
     "prepayLine": "{months} months: {total} + VAT",
     "prepaySave": "you save {savings}",
     "bonusAudit": "Pay 3 or 6 months: full SEO audit included",
     "bonusArticle": "Pay 6 months: {n, plural, one {# extra article} other {# extra articles}} in the first month",
-    "compareTitle": "Compare the plans",
+    "compareTitle": "Compare the Plans",
     "compareCaption": "Monthly plan comparison",
-    "featureColumn": "What's included",
+    "featureColumn": "What's Included",
     "no": "No",
     "yes": "Yes",
     "smallChange": "A small change is, for example, changing a text or a photo, updating prices or opening hours, or adding a product. Redesigns, new pages or new features are quoted separately.",
-    "rulesTitle": "How the plans work",
+    "rulesTitle": "How the Plans Work",
     "rules": [
       "You pay by bank transfer at the start of each month and can cancel by letting me know before your next payment.",
       "Paying 3 months gets you 5% off and paying 6 months gets you 10% off.",
@@ -743,7 +743,7 @@
       "Changes and articles you do not use in a month do not roll over.",
       "The launch price cannot be combined with multi-month discounts."
     ],
-    "renewalTitle": "Basic renewal",
+    "renewalTitle": "Basic Renewal",
     "renewalText": "For clients of my packages, from the second year: {renewal} + VAT per year. It keeps your site online (hosting, domain and security padlock) but does not include changes, backups or support. That is what the monthly plans are for.",
     "plansFromLabel": "Monthly plans from",
     "growthHighlight": "Growth: {price} per month at launch price",
@@ -937,38 +937,38 @@
   "Privacy": {
     "metaTitle": "Privacy Notice | AMEVAR",
     "metaDescription": "How I handle the personal data you share with me through WhatsApp, email or this website.",
-    "title": "Privacy notice",
+    "title": "Privacy Notice",
     "updated": "Last updated: {date}",
     "sections": [
       {
-        "title": "Who is responsible for your data",
+        "title": "Who Is Responsible for Your Data",
         "paragraphs": [
           "{name}, under the AMEVAR brand ({domain}), is responsible for the use and protection of the personal data you share with me. For any matter related to this notice you can write to {email}."
         ]
       },
       {
-        "title": "What data I use",
+        "title": "What Data I Use",
         "paragraphs": [
           "Only what you choose to share through WhatsApp, email or video call: your name, phone, email, business name and information about your project.",
           "This website has no forms and does not store personal data: messages go straight to my WhatsApp or email. I do not use sensitive personal data."
         ]
       },
       {
-        "title": "What I use it for",
+        "title": "What I Use It For",
         "paragraphs": [
           "To reply to your messages, prepare quotes and proposals, follow up on your project and issue invoices when applicable.",
           "I do not use your data for advertising and I do not sell it."
         ]
       },
       {
-        "title": "Who I share it with",
+        "title": "Who I Share It With",
         "paragraphs": [
           "I do not share your data with third parties, except when needed to provide the service you hired (for example, registering your domain or hosting in your name) or when an authority requires it under the law.",
           "WhatsApp messages are processed on the WhatsApp platform (Meta), under its own terms and policies."
         ]
       },
       {
-        "title": "Your rights",
+        "title": "Your Rights",
         "paragraphs": [
           "At any time you can ask to access, correct or delete your data, or object to its use (ARCO rights), and withdraw your consent. Write to {email} with your name, your request and a way to reply to you."
         ]
@@ -980,7 +980,7 @@
         ]
       },
       {
-        "title": "Changes to this notice",
+        "title": "Changes to This Notice",
         "paragraphs": [
           "Any change to this notice will be published on this page with its update date.",
           "This notice is issued under Mexico's Federal Law on the Protection of Personal Data Held by Private Parties, published in the Official Gazette (DOF) on March 20, 2025."
