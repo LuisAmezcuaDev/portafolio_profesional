@@ -222,7 +222,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
               </ul>
               <Conditions locale={locale} className="mt-4 lg:mt-5" />
               <p className="mt-6 text-sm">
-                <a href={pricingPath(locale)} className="inline-flex items-center gap-1.5 font-semibold text-accent hover:text-sky-300">
+                <a href={pricingPath(locale)} className="inline-flex items-center gap-1.5 font-semibold text-accent hover:text-gold">
                   {tPricing("viewAll")}
                   <ArrowRight size={16} aria-hidden="true" />
                 </a>
@@ -299,7 +299,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
               <h2 id="related-title" className="text-3xl font-bold tracking-tight text-ice sm:text-4xl">
                 {t("relatedProjectsTitle")}
               </h2>
-              <a href={projectsPath(locale)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-sky-300">
+              <a href={projectsPath(locale)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-gold">
                 {tProjects("viewAll")}
                 <ArrowRight size={16} aria-hidden="true" />
               </a>
@@ -336,7 +336,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
                 <li key={otherId}>
                   <a
                     href={servicePath(locale, otherId)}
-                    className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-ink/60 p-4 transition-colors hover:border-sky-400/40"
+                    className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-ink/60 p-4 transition-colors hover:border-gold/50"
                   >
                     <CardIcon>
                       <OtherIcon size={20} />

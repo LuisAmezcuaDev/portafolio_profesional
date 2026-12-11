@@ -22,7 +22,7 @@ const base =
   "group inline-flex items-center justify-center gap-2 rounded-full font-semibold whitespace-nowrap transition-[background-color,color,border-color,transform] duration-200 active:scale-[0.98] focus-visible:outline-offset-4";
 
 const variants: Record<ButtonVariant, string> = {
-  primary: "bg-accent text-ink hover:bg-sky-300 active:bg-sky-500",
+  primary: "bg-accent text-ink hover:bg-[#ff3345] active:bg-[#b70a18]",
   secondary: "border border-white/15 bg-white/[0.03] text-ice hover:border-accent/50 hover:bg-white/[0.06]",
   ghost: "text-ice hover:text-accent",
 };

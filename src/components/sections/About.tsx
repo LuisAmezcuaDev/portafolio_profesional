@@ -45,7 +45,7 @@ export async function About({ locale }: { locale: Locale }) {
               {facts.map(({ key, icon: Icon, tone }) => (
                 <div
                   key={key}
-                  className="flex items-start gap-4 rounded-2xl border border-white/10 bg-ink/60 p-4 transition-colors hover:border-sky-400/40 sm:flex-col lg:flex-row lg:items-center"
+                  className="flex items-start gap-4 rounded-2xl border border-white/10 bg-ink/60 p-4 transition-colors hover:border-gold/50 sm:flex-col lg:flex-row lg:items-center"
                 >
                   <CardIcon tone={tone}>
                     <Icon size={20} />

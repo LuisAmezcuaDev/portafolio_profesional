@@ -188,7 +188,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                     <a
                       href={demoUrl}
                       {...externalLinkProps}
-                      className="mt-3 flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-sky-300"
+                      className="mt-3 flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-gold"
                     >
                       {t("demoLabel")}
                       <ArrowUpRight size={16} aria-hidden="true" />
@@ -265,7 +265,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               <p className="text-xs font-semibold tracking-wider text-ice/80 uppercase">{t("relatedServiceLabel")}</p>
               <a
                 href={servicePath(locale, relatedService)}
-                className="group mt-3 flex items-center gap-4 rounded-2xl border border-white/10 bg-ink/60 p-5 transition-colors hover:border-sky-400/40"
+                className="group mt-3 flex items-center gap-4 rounded-2xl border border-white/10 bg-ink/60 p-5 transition-colors hover:border-gold/50"
               >
                 <CardIcon>
                   <ServiceIcon size={20} />
@@ -292,7 +292,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             <h2 id="other-projects-title" className="text-2xl font-bold tracking-tight text-ice sm:text-3xl">
               {t("otherProjects")}
             </h2>
-            <a href={projectsPath(locale)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-sky-300">
+            <a href={projectsPath(locale)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-gold">
               {t("viewAll")}
               <ArrowRight size={16} aria-hidden="true" />
             </a>

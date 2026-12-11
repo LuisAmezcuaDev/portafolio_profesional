@@ -64,7 +64,7 @@ export async function Contact({ locale }: { locale: Locale }) {
                           <a
                             href={channel.href}
                             {...(channel.external ? externalLinkProps : {})}
-                            className="group flex items-center gap-3 rounded-2xl border border-white/10 bg-ink/60 p-3.5 transition-colors hover:border-sky-400/40"
+                            className="group flex items-center gap-3 rounded-2xl border border-white/10 bg-ink/60 p-3.5 transition-colors hover:border-gold/50"
                           >
                             <span
                               className={
@@ -121,7 +121,7 @@ export async function Contact({ locale }: { locale: Locale }) {
                 {mailto && email ? (
                   <p className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-1 border-t border-white/10 pt-5 text-sm">
                     <span>{t("quickEmail")}</span>
-                    <a href={mailto} className="inline-flex items-center gap-1.5 font-semibold text-accent hover:text-sky-300">
+                    <a href={mailto} className="inline-flex items-center gap-1.5 font-semibold text-accent hover:text-gold">
                       <Mail size={16} aria-hidden="true" />
                       {email}
                     </a>

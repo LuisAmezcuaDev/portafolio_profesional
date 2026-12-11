@@ -21,7 +21,7 @@ export async function Navbar({ locale }: { locale: Locale }) {
   };
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/70 backdrop-blur-md">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/60 shadow-[inset_0_1px_0_rgb(255_255_255/0.12),0_8px_32px_rgb(0_0_0/0.35)] backdrop-blur-xl backdrop-saturate-150">
       <div className="container-page flex h-16 items-center justify-between gap-6 sm:h-[4.5rem]">
         <Logo href={`/${locale}`} label={tCommon("brandHome")} />
 
@@ -44,7 +44,7 @@ export async function Navbar({ locale }: { locale: Locale }) {
           <LocaleSwitcher {...switcherProps} />
           <a
             href={cta.href}
-            className="inline-flex h-10 items-center rounded-full bg-accent px-5 text-sm font-semibold text-ink transition-colors hover:bg-sky-300 active:bg-sky-500"
+            className="inline-flex h-10 items-center rounded-full bg-accent px-5 text-sm font-semibold text-ink transition-colors hover:bg-[#ff3345] active:bg-[#b70a18]"
           >
             {cta.label}
           </a>

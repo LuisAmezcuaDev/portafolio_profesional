@@ -12,7 +12,7 @@ export default function GlobalNotFound() {
           <p className="mt-3">Page not found</p>
           <Link
             href="/es"
-            className="mt-8 inline-flex h-11 items-center rounded-full bg-accent px-6 text-sm font-semibold text-ink hover:bg-sky-300"
+            className="mt-8 inline-flex h-11 items-center rounded-full bg-accent px-6 text-sm font-semibold text-ink hover:bg-[#ff3345]"
           >
             amevar.com
           </Link>

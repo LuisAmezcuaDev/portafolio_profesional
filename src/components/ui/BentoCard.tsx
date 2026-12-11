@@ -15,9 +15,9 @@ export function BentoCard({ children, className, featured = false, as: Tag = "di
   return (
     <Tag
       className={cn(
-        "reveal relative overflow-hidden rounded-card border p-6 sm:p-8",
-        featured ? "border-accent/25 bg-panel" : "border-white/10 bg-white/[0.03]",
-        interactive && "transition-colors duration-300 hover:border-sky-400/40",
+        "reveal relative overflow-hidden rounded-card border p-6 shadow-[inset_0_1px_0_rgb(255_255_255/0.12)] sm:p-8",
+        featured ? "border-gold/30 bg-panel/80 backdrop-blur-md" : "border-white/10 bg-white/[0.04] backdrop-blur-md",
+        interactive && "transition-colors duration-300 hover:border-gold/50",
         className,
       )}
     >

@@ -126,7 +126,7 @@ export default async function PricingPage({ params }: PricingPageProps) {
             </div>
             <div className="flex shrink-0 flex-col gap-2 sm:flex-row sm:gap-6">
               {(["seo", "apps"] as const).map((id) => (
-                <a key={id} href={servicePath(locale, id)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-sky-300">
+                <a key={id} href={servicePath(locale, id)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-gold">
                   {tServices(`items.${id}.title`)}
                   <ArrowRight size={16} aria-hidden="true" />
                 </a>
