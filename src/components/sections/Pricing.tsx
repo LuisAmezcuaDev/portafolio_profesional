@@ -47,7 +47,7 @@ export async function Pricing({ locale }: { locale: Locale }) {
             </div>
             <a
               href={servicePath(locale, "maintenance")}
-              className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:text-sky-300"
+              className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:text-gold"
             >
               {t("viewService")}
               <ArrowRight size={16} aria-hidden="true" />
@@ -60,7 +60,7 @@ export async function Pricing({ locale }: { locale: Locale }) {
             </div>
             <a
               href={servicePath(locale, "seo")}
-              className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:text-sky-300"
+              className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:text-gold"
             >
               {tServices("items.seo.title")}
               <ArrowRight size={16} aria-hidden="true" />

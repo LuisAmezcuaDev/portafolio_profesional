@@ -29,7 +29,7 @@ export async function TechStack({ locale }: { locale: Locale }) {
                     <li
                       key={item}
                       className={cn(
-                        "rounded-xl border border-white/10 bg-ink/60 font-medium text-ice transition-colors hover:border-sky-400/40",
+                        "rounded-xl border border-white/10 bg-ink/60 font-medium text-ice transition-colors hover:border-gold/50",
                         primary ? "px-4 py-2.5 text-sm sm:text-[0.95rem]" : "px-3.5 py-2 text-sm",
                       )}
                     >

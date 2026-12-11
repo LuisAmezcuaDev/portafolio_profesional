@@ -92,7 +92,7 @@ export function MobileMenu({ items, cta, openLabel, closeLabel, menuLabel, local
             <a
               href={cta.href}
               onClick={() => close(false)}
-              className="inline-flex h-11 items-center rounded-full bg-accent px-5 text-sm font-semibold text-ink transition-colors hover:bg-sky-300"
+              className="inline-flex h-11 items-center rounded-full bg-accent px-5 text-sm font-semibold text-ink transition-colors hover:bg-[#ff3345]"
             >
               {cta.label}
             </a>

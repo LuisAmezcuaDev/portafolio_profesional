@@ -21,7 +21,7 @@ async function getContactLinks(locale: Locale): Promise<ContactLinks> {
 }
 
 const chipClass =
-  "group inline-flex min-h-12 items-center gap-3 rounded-full border border-white/10 bg-ink/70 py-2 pr-5 pl-2 transition-colors hover:border-sky-400/50";
+  "group inline-flex min-h-12 items-center gap-3 rounded-full border border-white/10 bg-ink/60 backdrop-blur-md py-2 pr-5 pl-2 transition-colors hover:border-gold/50";
 
 /** Botón tipo píldora con el dato de contacto visible. */
 function ContactChip({

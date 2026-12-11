@@ -2,16 +2,18 @@
 
 /* ------------------------------------------------------------------
    Sistema de diseño AMEVAR
-   70% minimalismo · 20% bento grid · 10% glass
+   70% minimalismo · 20% bento grid · 10% liquid glass
+   Paleta: negro #000000, rojo #F10A1C, dorado #E3B341
    ------------------------------------------------------------------ */
 @theme {
-  --color-ink: #090d16;
-  --color-panel: #0f172a;
-  --color-halo: #1e293b;
+  --color-ink: #000000;
+  --color-panel: #0d0d0d;
+  --color-halo: #241414;
   --color-ice: #f8fafc;
-  --color-muted: #94a3b8;
-  --color-accent: #38bdf8;
-  --color-success: #10b981;
+  --color-muted: #a3a3a3;
+  --color-accent: #f10a1c;
+  --color-gold: #e3b341;
+  --color-success: #e3b341;
 
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 
@@ -48,7 +50,7 @@
   }
 
   ::selection {
-    background-color: rgb(56 189 248 / 0.3);
+    background-color: rgb(241 10 28 / 0.35);
     color: var(--color-ice);
   }
 }
@@ -58,11 +60,12 @@
     @apply mx-auto w-full max-w-6xl px-5 sm:px-6 lg:px-8;
   }
 
-  /* Halo radial detrás del Hero (glass, uso puntual). */
+  /* Halo radial detrás del Hero (liquid glass, uso puntual). */
   .hero-halo {
     background:
-      radial-gradient(ellipse 60% 55% at 50% 38%, rgb(30 41 59 / 0.9), transparent 70%),
-      radial-gradient(ellipse 34% 30% at 62% 30%, rgb(56 189 248 / 0.1), transparent 70%);
+      radial-gradient(ellipse 60% 55% at 50% 38%, rgb(24 8 8 / 0.95), transparent 70%),
+      radial-gradient(ellipse 34% 30% at 62% 30%, rgb(241 10 28 / 0.14), transparent 70%),
+      radial-gradient(ellipse 28% 24% at 30% 28%, rgb(227 179 65 / 0.08), transparent 70%);
   }
 
   /* Rejilla sutil para el panel informativo de proyectos sin captura. */

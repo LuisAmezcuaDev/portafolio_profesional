@@ -170,7 +170,7 @@ export function WhatsAppForm({ whatsappNumber, labels, types, budgets, privacyHr
       <div className="flex flex-col gap-4">
         <button
           type="submit"
-          className="group inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-accent px-6 font-semibold whitespace-nowrap text-ink transition-[background-color,transform] hover:bg-sky-300 active:scale-[0.98] active:bg-sky-500"
+          className="group inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-accent px-6 font-semibold whitespace-nowrap text-ink transition-[background-color,transform] hover:bg-[#ff3345] active:scale-[0.98] active:bg-[#b70a18]"
         >
           <Send size={18} aria-hidden="true" />
           {labels.submit}
