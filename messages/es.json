@@ -237,7 +237,7 @@
         "ideal": "Negocios que ya tienen página web, pero no aparecen en Google cuando sus clientes los buscan.",
         "metaTitle": "Auditoría y Consultoría SEO para Negocios | AMEVAR",
         "metaDescription": "Diagnóstico SEO gratuito y auditoría completa de tu sitio: te digo qué impide que aparezcas en Google y qué hacer primero, sin tecnicismos.",
-        "headline": "Consultoría y auditoría SEO para que tu negocio aparezca en Google",
+        "headline": "Analizamos Cómo ve Google tu Web para Mejorarla",
         "intro": [
           "Tener página web no garantiza que tus clientes te encuentren. Si no apareces en Google cuando buscan lo que vendes, esas visitas se van con la competencia.",
           "Reviso tu sitio como lo revisa Google, encuentro lo que te está frenando y te entrego un reporte claro, sin tecnicismos, con lo que hay que arreglar primero. También dejo listas las herramientas para que sepas cuántas personas te visitan."
@@ -382,7 +382,7 @@
         "ideal": "Negocios que ya tienen su página y quieren que alguien la mantenga al día, publique contenido y la haga crecer en Google.",
         "metaTitle": "Planes Mensuales de Mantenimiento Web y Contenido SEO | AMEVAR",
         "metaDescription": "Planes mensuales de mantenimiento, cambios, artículos de blog, mejoras SEO y reportes para tu página. Descuento al pagar 3 o 6 meses.",
-        "headline": "Planes mensuales para mantener tu página al día y hacerla crecer en Google",
+        "headline": "Tu Web Siempre al Día en Google",
         "intro": [
           "Una página web necesita cuidados constantes: actualizaciones, respaldos, cambios de fotos y precios, y contenido nuevo para que Google la siga mostrando.",
           "Elige según lo que necesitas: el plan Esencial si solo quieres tu página al día con cambios pequeños, o un plan de contenido si quieres que publique artículos, mejore tus páginas y mida tus resultados cada mes. Tú solo me escribes por WhatsApp."
@@ -651,9 +651,9 @@
       "Incluye {revisions} rondas de cambios antes de publicar.",
       "Los días de entrega cuentan desde que recibo tus textos y fotos."
     ],
-    "otherTitle": "Otros Servicios",
+    "otherTitle": "Auditoria Gratuita",
     "otherText": "La auditoría SEO y las aplicaciones a medida se cotizan según tu proyecto. El diagnóstico SEO es gratis.",
-    "maintenanceTitle": "Planes Mensuales",
+    "maintenanceTitle": "Mantenimiento y Crecimiento Web",
     "maintenanceSubtitle": "Mantenimiento, contenido y SEO para que tu página siga creciendo. Pagas mes a mes, sin plazo forzoso.",
     "packages": {
       "landing": {
@@ -746,8 +746,7 @@
     "renewalTitle": "Renovación Básica",
     "renewalText": "Para clientes de mis paquetes, desde el segundo año: {renewal} + IVA al año. Mantiene tu página en línea (hosting, dominio y candado de seguridad), pero no incluye cambios, respaldos ni soporte. Para eso están los planes mensuales.",
     "plansFromLabel": "Planes mensuales desde",
-    "growthHighlight": "Crecimiento: {price} al mes con precio de lanzamiento",
-    "plansList": {
+     "plansList": {
       "essential": {
         "name": "Esencial",
         "tagline": "Tu página al día, segura y con cambios pequeños cada mes."

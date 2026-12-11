@@ -44,12 +44,6 @@ export async function Pricing({ locale }: { locale: Locale }) {
               <p className="mt-1 text-sm">
                 {t("plansFromLabel")} {formatPrice(plansFrom, locale)} {t("plusTax")} {t("perMonth")}
               </p>
-              {featured && isLaunchActive(featured) ? (
-                <p className="mt-2 inline-flex items-center gap-2 text-sm font-medium text-success">
-                  <span aria-hidden="true" className="size-1.5 rounded-full bg-success" />
-                  {t("growthHighlight", { price: formatPrice(currentMonthlyPrice(featured), locale) })}
-                </p>
-              ) : null}
             </div>
             <a
               href={servicePath(locale, "maintenance")}
