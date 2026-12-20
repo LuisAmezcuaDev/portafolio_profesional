@@ -746,7 +746,7 @@
     "renewalTitle": "Renovación Básica",
     "renewalText": "Para clientes de mis paquetes, desde el segundo año: {renewal} + IVA al año. Mantiene tu página en línea (hosting, dominio y candado de seguridad), pero no incluye cambios, respaldos ni soporte. Para eso están los planes mensuales.",
     "plansFromLabel": "Planes mensuales desde",
-     "plansList": {
+    "plansList": {
       "essential": {
         "name": "Esencial",
         "tagline": "Tu página al día, segura y con cambios pequeños cada mes."
@@ -993,5 +993,138 @@
     "whatsapp": "WhatsApp",
     "email": "Correo",
     "inline": "O escríbeme directo:"
+  },
+  "Cv": {
+    "metaTitle": "Luis Antonio Amezcua Vargas — Desarrollador Web y Consultor SEO | CV",
+    "metaDescription": "CV profesional de Luis Antonio Amezcua Vargas: desarrollo web, SEO técnico, experiencia con WordPress, WooCommerce y Next.js, proyectos y stack técnico.",
+    "nav": {
+      "label": "Secciones del CV",
+      "profile": "Perfil",
+      "experience": "Experiencia",
+      "projects": "Proyectos",
+      "stack": "Stack",
+      "education": "Educación",
+      "contact": "Contacto",
+      "download": "Descargar CV",
+      "brandHome": "Ir al inicio del CV"
+    },
+    "hero": {
+      "badge": "Perfil profesional",
+      "role": "Desarrollador Web & Consultor SEO",
+      "summary": "Ingeniero en Tecnologías de la Información y Comunicaciones, especializado en el punto donde se unen el desarrollo web y el SEO técnico. Construyo sitios y aplicaciones pensando desde el día uno en su visibilidad en Google, su velocidad y su facilidad de mantenimiento.",
+      "download": "Descargar CV (PDF)",
+      "downloadHint": "Se abre el diálogo de impresión: elige «Guardar como PDF».",
+      "viewProjects": "Ver proyectos",
+      "facts": {
+        "education": {
+          "label": "Formación",
+          "value": "Ingeniería en TIC"
+        },
+        "experience": {
+          "label": "Experiencia",
+          "value": "+1 año en SEO técnico y desarrollo web"
+        },
+        "mode": {
+          "label": "Modalidad",
+          "value": "México · Remoto"
+        }
+      }
+    },
+    "profile": {
+      "eyebrow": "Perfil",
+      "title": "Resumen profesional",
+      "paragraphs": [
+        "Desarrollo sitios web, tiendas en línea y aplicaciones a medida con criterio técnico y comercial: estructura semántica, velocidad de carga y SEO desde la base, no como parche al final.",
+        "Experiencia práctica en auditoría SEO técnica, arquitectura de contenidos y desarrollo de proyectos comerciales con WordPress/WooCommerce y Next.js. Me enfoco en detectar lo que frena el crecimiento de un sitio y convertirlo en prioridades claras y ejecutables."
+      ],
+      "pillars": [
+        "Desarrollo de software",
+        "SEO técnico",
+        "Perspectiva comercial"
+      ]
+    },
+    "experience": {
+      "eyebrow": "Trayectoria",
+      "title": "Experiencia",
+      "subtitle": "Trabajo comercial y freelance presentado como lo que es: experiencia profesional con clientes y proyectos reales.",
+      "visitSite": "Visitar sitio",
+      "items": {
+        "copper": {
+          "role": "SEO técnico y desarrollo WordPress",
+          "org": "Copper Delux — Artesanías de cobre",
+          "place": "Santa Clara del Cobre, Michoacán",
+          "period": "Proyecto en curso",
+          "bullets": [
+            "Construcción y ajuste de la página de inicio y de contacto en Elementor: hero, categorías, historia del taller, proceso de elaboración, testimonios y pie de página.",
+            "SEO on-page con Rank Math: título, meta descripción y palabra clave principal de la homepage, además de preguntas frecuentes con datos estructurados FAQPage.",
+            "Consistencia de datos de contacto (NAP) en todo el sitio y revisión de enlaces de WhatsApp, teléfono y correo.",
+            "Trabajo sobre una tienda WooCommerce en producción, con respaldo previo y verificación de cambios en incógnito y en móvil."
+          ]
+        },
+        "amevar": {
+          "role": "Desarrollador Web y Consultor SEO",
+          "org": "AMEVAR — marca personal",
+          "place": "Remoto, México",
+          "period": "En curso",
+          "bullets": [
+            "Desarrollo de sitios web, tiendas en línea y aplicaciones a medida para emprendedores y pequeñas empresas.",
+            "Auditoría SEO técnica y estrategia de contenidos para proyectos comerciales, con seguimiento en Google Search Console y GA4.",
+            "Diseño de paquetes y planes de mantenimiento propios, con procesos de entrega y soporte definidos."
+          ]
+        }
+      }
+    },
+    "projects": {
+      "eyebrow": "Evidencia",
+      "title": "Proyectos destacados",
+      "subtitle": "Proyectos reales y prototipos funcionales. Cada tarjeta indica el stack usado y enlaza al sitio o al código cuando es público.",
+      "viewSite": "Ver sitio",
+      "viewGithub": "Ver en GitHub",
+      "items": {
+        "seo": {
+          "title": "Copper Delux — SEO y tienda de artesanías de cobre",
+          "description": "Optimización técnica, arquitectura de contenidos y mejora de la tienda WooCommerce de un taller de cobre martillado en Santa Clara del Cobre.",
+          "role": "SEO técnico y desarrollo WordPress"
+        },
+        "amevar": {
+          "title": "AMEVAR — sitio comercial bilingüe",
+          "description": "Sitio bilingüe ES/EN con Next.js, Tailwind CSS y next-intl: servicios, proyectos, precios, datos estructurados y SEO técnico desde la base.",
+          "role": "Diseño y desarrollo completo"
+        }
+      }
+    },
+    "stack": {
+      "eyebrow": "Herramientas",
+      "title": "Stack técnico",
+      "subtitle": "Ordenado por nivel real de uso, no por moda.",
+      "primaryTitle": "Principal",
+      "primaryText": "Lo que uso a diario y puedo defender en entrevista técnica.",
+      "inUseTitle": "En uso en proyectos",
+      "inUseText": "Tecnologías presentes en mis proyectos actuales, en fortalecimiento continuo."
+    },
+    "education": {
+      "eyebrow": "Formación",
+      "title": "Educación e idiomas",
+      "degree": "Ingeniería en Tecnologías de la Información y Comunicaciones",
+      "degreeNote": "Formación en desarrollo de software, redes y sistemas de información.",
+      "languagesTitle": "Idiomas",
+      "languages": [
+        "Español — nativo",
+        "Inglés — técnico (lectura y escritura)"
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contacto",
+      "title": "¿Tienes una vacante o un proyecto?",
+      "text": "Escríbeme por correo o LinkedIn y platicamos. También puedes descargar este CV en PDF para compartirlo con tu equipo.",
+      "email": "Enviar correo",
+      "download": "Descargar CV (PDF)",
+      "commercial": "Mi marca comercial para clientes es amevar.com"
+    },
+    "footer": {
+      "tagline": "CV profesional de Luis Antonio Amezcua Vargas.",
+      "commercial": "Sitio comercial: amevar.com",
+      "backToTop": "Volver arriba"
+    }
   }
 }

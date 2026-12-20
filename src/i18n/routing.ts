@@ -21,6 +21,8 @@ export const routing = defineRouting({
     "/projects/[slug]": { es: "/proyectos/[slug]", en: "/projects/[slug]" },
     "/pricing": { es: "/precios", en: "/pricing" },
     "/privacy": { es: "/aviso-de-privacidad", en: "/privacy-notice" },
+    // CV profesional (cv.amevar.com reescribe a estas rutas en src/proxy.ts).
+    "/cv": { es: "/cv", en: "/resume" },
   },
 });
 

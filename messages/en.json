@@ -994,5 +994,138 @@
     "whatsapp": "WhatsApp",
     "email": "Email",
     "inline": "Or reach me directly:"
+  },
+  "Cv": {
+    "metaTitle": "Luis Antonio Amezcua Vargas — Web Developer and SEO Consultant | Resume",
+    "metaDescription": "Professional resume of Luis Antonio Amezcua Vargas: web development, technical SEO, experience with WordPress, WooCommerce and Next.js, projects and tech stack.",
+    "nav": {
+      "label": "Resume sections",
+      "profile": "Profile",
+      "experience": "Experience",
+      "projects": "Projects",
+      "stack": "Stack",
+      "education": "Education",
+      "contact": "Contact",
+      "download": "Download resume",
+      "brandHome": "Go to the top of the resume"
+    },
+    "hero": {
+      "badge": "Professional profile",
+      "role": "Web Developer & SEO Consultant",
+      "summary": "Information and Communications Technology Engineer specializing in the intersection of web development and technical SEO. I build websites and applications with Google visibility, speed and maintainability in mind from day one.",
+      "download": "Download resume (PDF)",
+      "downloadHint": "Opens the print dialog: choose “Save as PDF”.",
+      "viewProjects": "View projects",
+      "facts": {
+        "education": {
+          "label": "Education",
+          "value": "ICT Engineering"
+        },
+        "experience": {
+          "label": "Experience",
+          "value": "1+ year in technical SEO and web development"
+        },
+        "mode": {
+          "label": "Work mode",
+          "value": "Mexico · Remote"
+        }
+      }
+    },
+    "profile": {
+      "eyebrow": "Profile",
+      "title": "Professional summary",
+      "paragraphs": [
+        "I develop websites, online stores and custom applications with technical and business judgment: semantic structure, loading speed and SEO built in from the start, not patched on at the end.",
+        "Hands-on experience in technical SEO audits, content architecture and commercial web projects with WordPress/WooCommerce and Next.js. I focus on finding what holds a site back and turning it into clear, actionable priorities."
+      ],
+      "pillars": [
+        "Software development",
+        "Technical SEO",
+        "Business perspective"
+      ]
+    },
+    "experience": {
+      "eyebrow": "Background",
+      "title": "Experience",
+      "subtitle": "Commercial and freelance work presented as what it is: professional experience with real clients and projects.",
+      "visitSite": "Visit website",
+      "items": {
+        "copper": {
+          "role": "Technical SEO and WordPress development",
+          "org": "Copper Delux — Copper crafts",
+          "place": "Santa Clara del Cobre, Michoacán, Mexico",
+          "period": "Ongoing project",
+          "bullets": [
+            "Built and refined the homepage and contact page in Elementor: hero, categories, workshop story, crafting process, testimonials and footer.",
+            "On-page SEO with Rank Math: homepage title, meta description and focus keyword, plus FAQs with FAQPage structured data.",
+            "Contact-data consistency (NAP) across the site and verification of WhatsApp, phone and email links.",
+            "Work on a production WooCommerce store, with prior backups and verification of changes in incognito and on mobile."
+          ]
+        },
+        "amevar": {
+          "role": "Web Developer and SEO Consultant",
+          "org": "AMEVAR — personal brand",
+          "place": "Remote, Mexico",
+          "period": "Ongoing",
+          "bullets": [
+            "Development of websites, online stores and custom applications for entrepreneurs and small businesses.",
+            "Technical SEO audits and content strategy for commercial projects, tracked with Google Search Console and GA4.",
+            "Design of my own service packages and maintenance plans, with defined delivery and support processes."
+          ]
+        }
+      }
+    },
+    "projects": {
+      "eyebrow": "Evidence",
+      "title": "Featured projects",
+      "subtitle": "Real projects and working prototypes. Each card lists the stack used and links to the website or code when public.",
+      "viewSite": "View website",
+      "viewGithub": "View on GitHub",
+      "items": {
+        "seo": {
+          "title": "Copper Delux — SEO and copper crafts store",
+          "description": "Technical optimization, content architecture and improvements to the WooCommerce store of a hand-hammered copper workshop in Santa Clara del Cobre.",
+          "role": "Technical SEO and WordPress development"
+        },
+        "amevar": {
+          "title": "AMEVAR — bilingual commercial website",
+          "description": "Bilingual ES/EN website built with Next.js, Tailwind CSS and next-intl: services, projects, pricing, structured data and technical SEO from the ground up.",
+          "role": "Full design and development"
+        }
+      }
+    },
+    "stack": {
+      "eyebrow": "Tools",
+      "title": "Tech stack",
+      "subtitle": "Ordered by real level of use, not by trend.",
+      "primaryTitle": "Core",
+      "primaryText": "What I use daily and can defend in a technical interview.",
+      "inUseTitle": "Used in projects",
+      "inUseText": "Technologies present in my current projects, continuously strengthening."
+    },
+    "education": {
+      "eyebrow": "Education",
+      "title": "Education and languages",
+      "degree": "B.Eng. in Information and Communications Technology",
+      "degreeNote": "Training in software development, networks and information systems.",
+      "languagesTitle": "Languages",
+      "languages": [
+        "Spanish — native",
+        "English — technical (reading and writing)"
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Have an opening or a project?",
+      "text": "Reach out by email or LinkedIn and let's talk. You can also download this resume as a PDF to share with your team.",
+      "email": "Send email",
+      "download": "Download resume (PDF)",
+      "commercial": "My commercial brand for clients is amevar.com"
+    },
+    "footer": {
+      "tagline": "Professional resume of Luis Antonio Amezcua Vargas.",
+      "commercial": "Commercial website: amevar.com",
+      "backToTop": "Back to top"
+    }
   }
 }

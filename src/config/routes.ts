@@ -14,6 +14,7 @@ const segments = {
   projects: { es: "proyectos", en: "projects" },
   pricing: { es: "precios", en: "pricing" },
   privacy: { es: "aviso-de-privacidad", en: "privacy-notice" },
+  cv: { es: "cv", en: "resume" },
 } as const satisfies Record<string, Record<Locale, string>>;
 
 export const serviceSlugs: Record<ServiceId, Record<Locale, string>> = {
@@ -56,6 +57,11 @@ export function privacyPath(locale: Locale): string {
   return `/${locale}/${segments.privacy[locale]}`;
 }
 
+/** Ruta interna del CV profesional. En producción se sirve como cv.amevar.com. */
+export function cvPath(locale: Locale): string {
+  return `/${locale}/${segments.cv[locale]}`;
+}
+
 /** La misma ruta expresada en cada idioma (para hreflang y sitemap). */
 export function pathsFor(build: (locale: Locale) => string): Record<Locale, string> {
   return { es: build("es"), en: build("en") };
@@ -95,6 +101,7 @@ export function alternatePath(pathname: string, target: Locale): string {
 
   if (segment === segments.pricing[current]) return pricingPath(target);
   if (segment === segments.privacy[current]) return privacyPath(target);
+  if (segment === segments.cv[current]) return cvPath(target);
 
   return homePath(target);
 }
