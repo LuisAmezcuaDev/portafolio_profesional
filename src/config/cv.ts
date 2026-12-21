@@ -27,9 +27,9 @@ export const cvExperience = [
     stack: ["WordPress", "SEO de contenidos", "Optimización web", "Resolución de problemas"],
   },
   {
-    id: "amevar",
-    url: "https://amevar.com",
-    stack: ["Next.js", "JavaScript", "WordPress", "WooCommerce", "SEO técnico"],
+    id: "meson",
+    url: "https://mesondelaconcordia.com/",
+    stack: ["Next.js", "React", "Tailwind CSS", "JavaScript", "SEO técnico", "Datos estructurados"],
   },
 ] as const;
 
@@ -51,15 +51,18 @@ export const cvProjectOrder: ReadonlyArray<ProjectId | "amevar" | "meson"> = [
   "weather",
 ];
 
-/** Enlace público de cada proyecto en el CV. Null = se enlaza el perfil de GitHub. */
+/** Enlace público de cada proyecto en el CV. Null = sin enlace (repo privado o trabajo de agencia). */
 export const cvProjectLinks: Record<ProjectId | "amevar" | "meson", string | null> = {
   seo: "https://artesaniascopperdelux.com",
   // Restaurante ya cerrado, pero el sitio sigue en línea como evidencia del trabajo.
   meson: "https://mesondelaconcordia.com/",
   amevar: "https://amevar.com",
   fitness: null,
+  // TataLu es repo privado: enlazarlo daría 404 a un reclutador. Sin enlace.
   health: null,
-  weather: null,
+  // ClimaMX es repo público: se enlaza como prueba de trabajo.
+  weather: "https://github.com/LuisAmezcuaDev/ClimaMX",
+  // Clientes de agencia: sin enlace (ni GitHub ni sitios), por decisión de Luis.
   templates: null,
 };
 

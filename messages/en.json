@@ -1055,7 +1055,7 @@
           "role": "Technical SEO and WordPress development",
           "org": "Copper Delux — Copper crafts",
           "place": "Santa Clara del Cobre, Michoacán, Mexico",
-          "period": "Finished website · Ongoing optimization",
+          "period": "Dec 2026 — Present",
           "bullets": [
             "Finished website in production; I currently handle its ongoing optimization: homepage and contact page in Elementor (hero, categories, workshop story, process, testimonials and footer).",
             "On-page SEO with Rank Math: homepage title, meta description and focus keyword, plus FAQs with FAQPage structured data.",
@@ -1067,7 +1067,7 @@
           "role": "Web and content optimization",
           "org": "International clients through an agency",
           "place": "Remote",
-          "period": "Previous role",
+          "period": "Dec 2025 — Dec 2026",
           "bullets": [
             "Improved existing content and created new content for client websites across industries: real estate, signage, pest control, construction and wine.",
             "SEO and performance optimizations on already-published WordPress websites.",
@@ -1075,15 +1075,15 @@
             "Work done as part of another company's team, which is why clients are not named in this resume."
           ]
         },
-        "amevar": {
-          "role": "Web Developer and SEO Consultant",
-          "org": "AMEVAR — personal brand",
-          "place": "Remote, Mexico",
-          "period": "Ongoing",
+        "meson": {
+          "role": "Freelance web developer",
+          "org": "Mesón de la Concordia — Restaurant in Pátzcuaro",
+          "place": "Pátzcuaro, Michoacán, Mexico",
+          "period": "May 2026 — Jun 2026",
           "bullets": [
-            "Development of websites, online stores and custom applications for entrepreneurs and small businesses.",
-            "Technical SEO audits and content strategy for commercial projects, tracked with Google Search Console and GA4.",
-            "Design of my own service packages and maintenance plans, with defined delivery and support processes."
+            "Full development of the restaurant website with Next.js and Tailwind CSS: story, hours, location, FAQs and contact.",
+            "Technical SEO from the ground up: semantic structure, metadata and restaurant structured data.",
+            "Website delivered and published; the restaurant later closed, but the website remains online."
           ]
         }
       }
@@ -1119,13 +1119,19 @@
           "title": "TataLu — mobile health monitoring app",
           "description": "Mobile app built with React Native and Firebase/Firestore to track glucose, blood pressure and medications, with real-time sync and per-user data in progress.",
           "role": "Full mobile development"
+        },
+        "weather": {
+          "title": "ClimaMX — Android weather app",
+          "description": "Finished Android app in Kotlin for personal use by me and my close circle, with rain and temperature-change notifications, a widget, and Open-Meteo and CONAGUA data. It keeps receiving updates.",
+          "role": "Full Android development"
         }
       },
       "status": {
         "seo": "Finished · Ongoing optimization",
         "meson": "Delivered",
         "templates": "Agency clients",
-        "health": "In development"
+        "health": "In development",
+        "weather": "Personal use · Finished"
       }
     },
     "stack": {

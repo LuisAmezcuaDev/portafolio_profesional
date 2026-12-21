@@ -257,7 +257,7 @@ export default async function CvPage({ params }: CvPageProps) {
         <div className="grid gap-6 md:grid-cols-2">
           {cvProjectOrder.map((id) => {
             const isCustom = id === "amevar" || id === "meson";
-            const hasOverride = isCustom || id === "seo" || id === "templates" || id === "health";
+            const hasOverride = isCustom || id === "seo" || id === "templates" || id === "health" || id === "weather";
             const project = isCustom ? null : getProject(id);
             const title = hasOverride ? t(`projects.items.${id}.title`) : tProjects(`items.${id}.title`);
             const description = hasOverride
@@ -272,13 +272,12 @@ export default async function CvPage({ params }: CvPageProps) {
                     ? ["WordPress", "SEO de contenidos", "Optimización web"]
                     : (project?.stack ?? []);
             const statusLabel =
-              id === "seo" || id === "meson" || id === "templates" || id === "health"
+              id === "seo" || id === "meson" || id === "templates" || id === "health" || id === "weather"
                 ? t(`projects.status.${id}`)
                 : project
                   ? tProjects(`status.${project.status}`)
                   : null;
             const link = cvProjectLinks[id];
-            const href = link ?? siteConfig.social.github;
 
             return (
               <BentoCard key={id} as="article" featured={id === "seo" || id === "meson"} className="flex flex-col">
@@ -297,17 +296,19 @@ export default async function CvPage({ params }: CvPageProps) {
                     </Badge>
                   ))}
                 </ul>
+                {link ? (
                 <p className="mt-6 print:hidden">
                   <a
-                    href={href}
+                    href={link}
                     className="inline-flex items-center gap-1.5 text-sm font-semibold text-ice transition-colors hover:text-accent"
                     {...externalLinkProps}
                   >
-                    {link ? t("projects.viewSite") : t("projects.viewGithub")}
+                    {link.includes("github.com") ? t("projects.viewGithub") : t("projects.viewSite")}
                     <ArrowUpRight size={15} aria-hidden="true" />
                     <span className="sr-only">({tCommon("opensInNewTab")})</span>
                   </a>
                 </p>
+                ) : null}
               </BentoCard>
             );
           })}

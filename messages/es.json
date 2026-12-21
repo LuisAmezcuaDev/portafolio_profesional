@@ -1054,7 +1054,7 @@
           "role": "SEO técnico y desarrollo WordPress",
           "org": "Copper Delux — Artesanías de cobre",
           "place": "Santa Clara del Cobre, Michoacán",
-          "period": "Sitio terminado · Optimización continua",
+          "period": "Dic 2026 — Actualidad",
           "bullets": [
             "Sitio web terminado y en producción; actualmente me encargo de su optimización continua: página de inicio y de contacto en Elementor (hero, categorías, historia del taller, proceso, testimonios y pie de página).",
             "SEO on-page con Rank Math: título, meta descripción y palabra clave principal de la homepage, además de preguntas frecuentes con datos estructurados FAQPage.",
@@ -1066,7 +1066,7 @@
           "role": "Optimización web y de contenidos",
           "org": "Clientes internacionales a través de una agencia",
           "place": "Remoto",
-          "period": "Etapa anterior",
+          "period": "Dic 2025 — Dic 2026",
           "bullets": [
             "Mejora de contenidos existentes y creación de contenido nuevo para sitios de clientes de distintos sectores: inmobiliaria, señalización, control de plagas, construcción y vino.",
             "Optimizaciones SEO y de rendimiento sobre sitios WordPress ya publicados.",
@@ -1074,15 +1074,15 @@
             "Trabajo realizado como parte del equipo de otra empresa; por eso los clientes no se nombran en este CV."
           ]
         },
-        "amevar": {
-          "role": "Desarrollador Web y Consultor SEO",
-          "org": "AMEVAR — marca personal",
-          "place": "Remoto, México",
-          "period": "En curso",
+        "meson": {
+          "role": "Desarrollador web freelance",
+          "org": "Mesón de la Concordia — Restaurante en Pátzcuaro",
+          "place": "Pátzcuaro, Michoacán",
+          "period": "May 2026 — Jun 2026",
           "bullets": [
-            "Desarrollo de sitios web, tiendas en línea y aplicaciones a medida para emprendedores y pequeñas empresas.",
-            "Auditoría SEO técnica y estrategia de contenidos para proyectos comerciales, con seguimiento en Google Search Console y GA4.",
-            "Diseño de paquetes y planes de mantenimiento propios, con procesos de entrega y soporte definidos."
+            "Desarrollo completo del sitio web del restaurante con Next.js y Tailwind CSS: historia, horarios, ubicación, preguntas frecuentes y contacto.",
+            "SEO técnico desde la base: estructura semántica, metadatos y datos estructurados de restaurante.",
+            "Sitio entregado y publicado; el establecimiento cerró después, pero el sitio sigue en línea."
           ]
         }
       }
@@ -1118,13 +1118,19 @@
           "title": "TataLu — app móvil de monitoreo de salud",
           "description": "Aplicación móvil en React Native con Firebase/Firestore para registrar glucosa, presión arterial y medicamentos, con sincronización en tiempo real y datos por usuario en evolución.",
           "role": "Desarrollo móvil completo"
+        },
+        "weather": {
+          "title": "ClimaMX — app Android de clima",
+          "description": "Aplicación Android en Kotlin, terminada y de uso personal y de mi círculo cercano, con notificaciones de lluvia y cambios de temperatura, widget y datos de Open-Meteo y CONAGUA. Sigue recibiendo actualizaciones.",
+          "role": "Desarrollo Android completo"
         }
       },
       "status": {
         "seo": "Terminado · Optimización",
         "meson": "Entregado",
         "templates": "Clientes de agencia",
-        "health": "En desarrollo"
+        "health": "En desarrollo",
+        "weather": "Uso personal · Terminada"
       }
     },
     "stack": {

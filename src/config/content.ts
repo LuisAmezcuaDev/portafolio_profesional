@@ -91,7 +91,7 @@ export const projects: readonly ProjectDefinition[] = [
   {
     id: "weather",
     icon: CloudSun,
-    status: "prototype",
+    status: "completed",
     category: "kotlinApp",
     featured: false,
     stack: ["Kotlin", "Open-Meteo API", "CONAGUA"],
