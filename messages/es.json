@@ -480,10 +480,10 @@
         "imageAlt": "Captura de un panel de seguimiento SEO"
       },
       "health": {
-        "title": "Sistema de Monitoreo de Salud y Medicación",
-        "description": "Aplicación web diseñada para el registro histórico de presión arterial, niveles de glucosa y control de horarios de medicamentos.",
-        "challenge": "Ordena el historial de mediciones y los horarios de medicación en una sola herramienta.",
-        "imageAlt": "Captura del prototipo de monitoreo de salud"
+        "title": "TataLu — App Móvil de Monitoreo de Salud",
+        "description": "Aplicación móvil en React Native con Firebase para el registro de glucosa, presión arterial y control de medicamentos.",
+        "challenge": "Ordena el historial de mediciones y los horarios de medicación en una sola herramienta móvil.",
+        "imageAlt": "Captura de la app móvil de monitoreo de salud"
       },
       "templates": {
         "title": "Plantillas Web Optimizadas para SEO y Proyectos Independientes",
@@ -502,7 +502,8 @@
       "webApp": "Aplicación web",
       "seoCase": "Caso SEO · 1 año",
       "web": "Desarrollo web",
-      "kotlinApp": "App en Kotlin"
+      "kotlinApp": "App en Kotlin",
+      "mobileApp": "App móvil"
     },
     "viewProject": "Ver proyecto",
     "viewAll": "Ver más proyectos",
@@ -746,7 +747,7 @@
     "renewalTitle": "Renovación Básica",
     "renewalText": "Para clientes de mis paquetes, desde el segundo año: {renewal} + IVA al año. Mantiene tu página en línea (hosting, dominio y candado de seguridad), pero no incluye cambios, respaldos ni soporte. Para eso están los planes mensuales.",
     "plansFromLabel": "Planes mensuales desde",
-     "plansList": {
+    "plansList": {
       "essential": {
         "name": "Esencial",
         "tagline": "Tu página al día, segura y con cambios pequeños cada mes."
@@ -993,5 +994,187 @@
     "whatsapp": "WhatsApp",
     "email": "Correo",
     "inline": "O escríbeme directo:"
+  },
+  "Cv": {
+    "metaTitle": "Luis Antonio Amezcua Vargas — Desarrollador Web y Consultor SEO | CV",
+    "metaDescription": "CV profesional de Luis Antonio Amezcua Vargas: desarrollo web, SEO técnico, experiencia con WordPress, WooCommerce y Next.js, proyectos y stack técnico.",
+    "nav": {
+      "label": "Secciones del CV",
+      "profile": "Perfil",
+      "experience": "Experiencia",
+      "projects": "Proyectos",
+      "stack": "Stack",
+      "education": "Educación",
+      "contact": "Contacto",
+      "download": "Descargar CV",
+      "brandHome": "Ir al inicio del CV"
+    },
+    "hero": {
+      "badge": "Perfil profesional",
+      "role": "Desarrollador Web & Consultor SEO",
+      "summary": "Ingeniero en Tecnologías de la Información y Comunicaciones, especializado en el punto donde se unen el desarrollo web y el SEO técnico. Construyo sitios y aplicaciones pensando desde el día uno en su visibilidad en Google, su velocidad y su facilidad de mantenimiento.",
+      "download": "Descargar CV (PDF)",
+      "downloadHint": "Se abre el diálogo de impresión: elige «Guardar como PDF».",
+      "viewProjects": "Ver proyectos",
+      "facts": {
+        "education": {
+          "label": "Formación",
+          "value": "Ingeniería en TIC"
+        },
+        "experience": {
+          "label": "Experiencia",
+          "value": "+1 año en SEO técnico y desarrollo web"
+        },
+        "mode": {
+          "label": "Modalidad",
+          "value": "México · Remoto"
+        }
+      }
+    },
+    "profile": {
+      "eyebrow": "Perfil",
+      "title": "Resumen profesional",
+      "paragraphs": [
+        "Desarrollo sitios web, tiendas en línea y aplicaciones a medida con criterio técnico y comercial: estructura semántica, velocidad de carga y SEO desde la base, no como parche al final.",
+        "Experiencia práctica en auditoría SEO técnica, arquitectura de contenidos y desarrollo de proyectos comerciales con WordPress/WooCommerce y Next.js. Me enfoco en detectar lo que frena el crecimiento de un sitio y convertirlo en prioridades claras y ejecutables."
+      ],
+      "pillars": [
+        "Desarrollo de software",
+        "SEO técnico",
+        "Perspectiva comercial"
+      ]
+    },
+    "experience": {
+      "eyebrow": "Trayectoria",
+      "title": "Experiencia",
+      "subtitle": "Trabajo comercial y freelance presentado como lo que es: experiencia profesional con clientes y proyectos reales.",
+      "visitSite": "Visitar sitio",
+      "items": {
+        "copper": {
+          "role": "SEO técnico y desarrollo WordPress",
+          "org": "Copper Delux — Artesanías de cobre",
+          "place": "Santa Clara del Cobre, Michoacán",
+          "period": "Dic 2026 — Actualidad",
+          "bullets": [
+            "Sitio web terminado y en producción; actualmente me encargo de su optimización continua: página de inicio y de contacto en Elementor (hero, categorías, historia del taller, proceso, testimonios y pie de página).",
+            "SEO on-page con Rank Math: título, meta descripción y palabra clave principal de la homepage, además de preguntas frecuentes con datos estructurados FAQPage.",
+            "Consistencia de datos de contacto (NAP) en todo el sitio y revisión de enlaces de WhatsApp, teléfono y correo.",
+            "Trabajo sobre una tienda WooCommerce en producción, con respaldo previo y verificación de cambios en incógnito y en móvil."
+          ]
+        },
+        "agency": {
+          "role": "Optimización web y de contenidos",
+          "org": "Clientes internacionales a través de una agencia",
+          "place": "Remoto",
+          "period": "Dic 2025 — Dic 2026",
+          "bullets": [
+            "Mejora de contenidos existentes y creación de contenido nuevo para sitios de clientes de distintos sectores: inmobiliaria, señalización, control de plagas, construcción y vino.",
+            "Optimizaciones SEO y de rendimiento sobre sitios WordPress ya publicados.",
+            "Resolución de problemas en sitios en producción: ajustes de diseño, enlaces, formularios y errores visibles para el visitante.",
+            "Trabajo realizado como parte del equipo de otra empresa; por eso los clientes no se nombran en este CV."
+          ]
+        },
+        "meson": {
+          "role": "Desarrollador web freelance",
+          "org": "Mesón de la Concordia — Restaurante en Pátzcuaro",
+          "place": "Pátzcuaro, Michoacán",
+          "period": "May 2026 — Jun 2026",
+          "bullets": [
+            "Desarrollo completo del sitio web del restaurante con Next.js y Tailwind CSS: historia, horarios, ubicación, preguntas frecuentes y contacto.",
+            "SEO técnico desde la base: estructura semántica, metadatos y datos estructurados de restaurante.",
+            "Dominio y DNS administrados con Cloudflare.",
+            "Sitio entregado y publicado; el establecimiento cerró después, pero el sitio sigue en línea."
+          ]
+        }
+      }
+    },
+    "projects": {
+      "eyebrow": "Evidencia",
+      "title": "Proyectos destacados",
+      "subtitle": "Proyectos reales y prototipos funcionales. Cada tarjeta indica el stack usado y enlaza al sitio o al código cuando es público.",
+      "viewSite": "Ver sitio",
+      "viewGithub": "Ver en GitHub",
+      "items": {
+        "seo": {
+          "title": "Copper Delux — SEO y tienda de artesanías de cobre",
+          "description": "Optimización técnica, arquitectura de contenidos y mejora de la tienda WooCommerce de un taller de cobre martillado en Santa Clara del Cobre.",
+          "role": "SEO técnico y desarrollo WordPress"
+        },
+        "amevar": {
+          "title": "AMEVAR — sitio comercial bilingüe",
+          "description": "Sitio bilingüe ES/EN con Next.js, Tailwind CSS y next-intl: servicios, proyectos, precios, datos estructurados y SEO técnico desde la base.",
+          "role": "Diseño y desarrollo completo"
+        },
+        "meson": {
+          "title": "Mesón de la Concordia — sitio para restaurante en Pátzcuaro",
+          "description": "Sitio web desarrollado con Next.js y Tailwind CSS para un restaurante de cocina tradicional michoacana en los Portales de Pátzcuaro: historia, horarios, ubicación, preguntas frecuentes y datos estructurados. El establecimiento ya cerró, pero el sitio sigue en línea como evidencia del trabajo.",
+          "role": "Diseño y desarrollo completo"
+        },
+        "templates": {
+          "title": "Optimización de sitios para clientes de agencia",
+          "description": "Mejora y creación de contenidos, optimizaciones SEO y resolución de problemas en sitios WordPress de clientes internacionales de sectores como inmobiliaria, señalización, control de plagas, construcción y vino, trabajando para otra empresa.",
+          "role": "Contenidos, SEO y soporte web"
+        },
+        "health": {
+          "title": "TataLu — app móvil de monitoreo de salud",
+          "description": "Aplicación móvil en React Native con Firebase/Firestore para registrar glucosa, presión arterial y medicamentos, con sincronización en tiempo real y datos por usuario en evolución.",
+          "role": "Desarrollo móvil completo"
+        },
+        "weather": {
+          "title": "ClimaMX — app Android de clima",
+          "description": "Aplicación Android en Kotlin, terminada y de uso personal y de mi círculo cercano, con notificaciones de lluvia y cambios de temperatura, widget y datos de Open-Meteo y CONAGUA. Sigue recibiendo actualizaciones.",
+          "role": "Desarrollo Android completo"
+        }
+      },
+      "status": {
+        "seo": "Terminado · Optimización",
+        "meson": "Entregado",
+        "templates": "Clientes de agencia",
+        "health": "En desarrollo",
+        "weather": "Uso personal · Terminada"
+      }
+    },
+    "stack": {
+      "eyebrow": "Herramientas",
+      "title": "Stack técnico",
+      "subtitle": "Enfoque principal actual: sitios WordPress y SEO. Además, desarrollo de aplicaciones web y móviles.",
+      "wordpressSeoTitle": "WordPress y SEO · Enfoque principal",
+      "wordpressSeoText": "Lo que trabajo a diario con clientes: construir, optimizar y posicionar sitios.",
+      "developmentTitle": "Desarrollo web y móvil",
+      "developmentText": "Aplicaciones con JavaScript y su ecosistema, más Python/Django y Kotlin en proyectos.",
+      "workflowTitle": "Flujo de trabajo e IA",
+      "workflowText": "Uso de IA como apoyo en desarrollo, contenidos y resolución de problemas, con revisión y criterio propio."
+    },
+    "education": {
+      "eyebrow": "Formación",
+      "title": "Educación e idiomas",
+      "degree": "Ingeniería en Tecnologías de la Información y Comunicaciones",
+      "degreeNote": "Formación en desarrollo de software, redes y sistemas de información.",
+      "languagesTitle": "Idiomas",
+      "languages": [
+        "Español — nativo",
+        "Inglés — B2"
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contacto",
+      "title": "¿Tienes una vacante o un proyecto?",
+      "text": "Escríbeme por correo o LinkedIn y platicamos. También puedes descargar este CV en PDF para compartirlo con tu equipo.",
+      "email": "Enviar correo",
+      "download": "Descargar CV (PDF)"
+    },
+    "footer": {
+      "tagline": "CV profesional de Luis Antonio Amezcua Vargas.",
+      "backToTop": "Volver arriba"
+    },
+    "cta": {
+      "profileLink": "¿Te interesa mi perfil? Escríbeme por correo",
+      "midpointTitle": "¿Buscas a alguien con experiencia en WordPress y SEO?",
+      "midpointText": "Cuéntame de la vacante o del proyecto y platicamos. Respondo por correo; si urge, también por WhatsApp.",
+      "email": "Enviar correo",
+      "whatsapp": "WhatsApp",
+      "whatsappMessage": "Hola Luis, vi tu CV en cv.amevar.com y me gustaría platicar sobre una oportunidad laboral.",
+      "projectsGithub": "Más código en mi GitHub"
+    }
   }
 }

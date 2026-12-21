@@ -8,6 +8,9 @@ import { siteConfig } from "@/config/site";
 import { routing } from "@/i18n/routing";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
+import { CvChrome } from "@/components/cv/CvChrome";
+import { CvFooter } from "@/components/cv/CvFooter";
+import { CvNavbar } from "@/components/cv/CvNavbar";
 import "../globals.css";
 
 const jakarta = Plus_Jakarta_Sans({
@@ -57,11 +60,15 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
         >
           {t("skipToContent")}
         </a>
-        <Navbar locale={locale} />
-        <main id="main" tabIndex={-1} className="outline-none">
+        {/* El CV (cv.amevar.com) lleva su propio navbar/footer; el resto, los comerciales. */}
+        <CvChrome
+          siteHeader={<Navbar locale={locale} />}
+          siteFooter={<Footer locale={locale} />}
+          cvHeader={<CvNavbar locale={locale} />}
+          cvFooter={<CvFooter locale={locale} />}
+        >
           {children}
-        </main>
-        <Footer locale={locale} />
+        </CvChrome>
       </body>
     </html>
   );

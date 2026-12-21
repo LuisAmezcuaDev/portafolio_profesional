@@ -67,9 +67,10 @@ export const projects: readonly ProjectDefinition[] = [
     id: "health",
     icon: HeartPulse,
     status: "prototype",
-    category: "webApp",
+    category: "mobileApp",
     featured: true,
-    stack: ["Python", "Django", "HTML", "CSS", "JavaScript"],
+    // TataLu: app móvil en React Native + Firebase (no es aplicación web).
+    stack: ["React Native", "JavaScript", "Firebase", "Firestore"],
     repository: { type: "profile" },
     screenshots: [],
     demoUrl: null,
@@ -90,7 +91,7 @@ export const projects: readonly ProjectDefinition[] = [
   {
     id: "weather",
     icon: CloudSun,
-    status: "prototype",
+    status: "completed",
     category: "kotlinApp",
     featured: false,
     stack: ["Kotlin", "Open-Meteo API", "CONAGUA"],
@@ -138,7 +139,7 @@ export const stackGroups: readonly StackGroup[] = [
   {
     id: "workflow",
     icon: Workflow,
-    items: ["Git", "GitHub", "Railway", "Render", "Postman"],
+    items: ["Git", "GitHub", "Railway", "Cloudflare", "Render", "Postman"],
     layout: "lg:col-span-5",
   },
 ];

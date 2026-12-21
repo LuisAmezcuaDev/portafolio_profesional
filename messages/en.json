@@ -480,10 +480,10 @@
         "imageAlt": "Screenshot of an SEO tracking dashboard"
       },
       "health": {
-        "title": "Health and Medication Monitoring System",
-        "description": "Web application designed to keep a history of blood pressure and glucose readings and to manage medication schedules.",
-        "challenge": "Organizes reading history and medication schedules in a single tool.",
-        "imageAlt": "Screenshot of the health monitoring prototype"
+        "title": "TataLu — Mobile Health Monitoring App",
+        "description": "Mobile app built with React Native and Firebase to track glucose, blood pressure and medication schedules.",
+        "challenge": "Keeps measurement history and medication schedules organized in a single mobile tool.",
+        "imageAlt": "Screenshot of the mobile health monitoring app"
       },
       "templates": {
         "title": "SEO-Optimized Web Templates and Independent Projects",
@@ -502,7 +502,8 @@
       "webApp": "Web application",
       "seoCase": "SEO case · 1 year",
       "web": "Web development",
-      "kotlinApp": "Kotlin app"
+      "kotlinApp": "Kotlin app",
+      "mobileApp": "Mobile app"
     },
     "viewProject": "View project",
     "viewAll": "See more projects",
@@ -994,5 +995,187 @@
     "whatsapp": "WhatsApp",
     "email": "Email",
     "inline": "Or reach me directly:"
+  },
+  "Cv": {
+    "metaTitle": "Luis Antonio Amezcua Vargas — Web Developer and SEO Consultant | Resume",
+    "metaDescription": "Professional resume of Luis Antonio Amezcua Vargas: web development, technical SEO, experience with WordPress, WooCommerce and Next.js, projects and tech stack.",
+    "nav": {
+      "label": "Resume sections",
+      "profile": "Profile",
+      "experience": "Experience",
+      "projects": "Projects",
+      "stack": "Stack",
+      "education": "Education",
+      "contact": "Contact",
+      "download": "Download resume",
+      "brandHome": "Go to the top of the resume"
+    },
+    "hero": {
+      "badge": "Professional profile",
+      "role": "Web Developer & SEO Consultant",
+      "summary": "Information and Communications Technology Engineer specializing in the intersection of web development and technical SEO. I build websites and applications with Google visibility, speed and maintainability in mind from day one.",
+      "download": "Download resume (PDF)",
+      "downloadHint": "Opens the print dialog: choose “Save as PDF”.",
+      "viewProjects": "View projects",
+      "facts": {
+        "education": {
+          "label": "Education",
+          "value": "ICT Engineering"
+        },
+        "experience": {
+          "label": "Experience",
+          "value": "1+ year in technical SEO and web development"
+        },
+        "mode": {
+          "label": "Work mode",
+          "value": "Mexico · Remote"
+        }
+      }
+    },
+    "profile": {
+      "eyebrow": "Profile",
+      "title": "Professional summary",
+      "paragraphs": [
+        "I develop websites, online stores and custom applications with technical and business judgment: semantic structure, loading speed and SEO built in from the start, not patched on at the end.",
+        "Hands-on experience in technical SEO audits, content architecture and commercial web projects with WordPress/WooCommerce and Next.js. I focus on finding what holds a site back and turning it into clear, actionable priorities."
+      ],
+      "pillars": [
+        "Software development",
+        "Technical SEO",
+        "Business perspective"
+      ]
+    },
+    "experience": {
+      "eyebrow": "Background",
+      "title": "Experience",
+      "subtitle": "Commercial and freelance work presented as what it is: professional experience with real clients and projects.",
+      "visitSite": "Visit website",
+      "items": {
+        "copper": {
+          "role": "Technical SEO and WordPress development",
+          "org": "Copper Delux — Copper crafts",
+          "place": "Santa Clara del Cobre, Michoacán, Mexico",
+          "period": "Dec 2026 — Present",
+          "bullets": [
+            "Finished website in production; I currently handle its ongoing optimization: homepage and contact page in Elementor (hero, categories, workshop story, process, testimonials and footer).",
+            "On-page SEO with Rank Math: homepage title, meta description and focus keyword, plus FAQs with FAQPage structured data.",
+            "Contact-data consistency (NAP) across the site and verification of WhatsApp, phone and email links.",
+            "Work on a production WooCommerce store, with prior backups and verification of changes in incognito and on mobile."
+          ]
+        },
+        "agency": {
+          "role": "Web and content optimization",
+          "org": "International clients through an agency",
+          "place": "Remote",
+          "period": "Dec 2025 — Dec 2026",
+          "bullets": [
+            "Improved existing content and created new content for client websites across industries: real estate, signage, pest control, construction and wine.",
+            "SEO and performance optimizations on already-published WordPress websites.",
+            "Troubleshooting on production websites: design tweaks, links, forms and visitor-facing errors.",
+            "Work done as part of another company's team, which is why clients are not named in this resume."
+          ]
+        },
+        "meson": {
+          "role": "Freelance web developer",
+          "org": "Mesón de la Concordia — Restaurant in Pátzcuaro",
+          "place": "Pátzcuaro, Michoacán, Mexico",
+          "period": "May 2026 — Jun 2026",
+          "bullets": [
+            "Full development of the restaurant website with Next.js and Tailwind CSS: story, hours, location, FAQs and contact.",
+            "Technical SEO from the ground up: semantic structure, metadata and restaurant structured data.",
+            "Domain and DNS managed with Cloudflare.",
+            "Website delivered and published; the restaurant later closed, but the website remains online."
+          ]
+        }
+      }
+    },
+    "projects": {
+      "eyebrow": "Evidence",
+      "title": "Featured projects",
+      "subtitle": "Real projects and working prototypes. Each card lists the stack used and links to the website or code when public.",
+      "viewSite": "View website",
+      "viewGithub": "View on GitHub",
+      "items": {
+        "seo": {
+          "title": "Copper Delux — SEO and copper crafts store",
+          "description": "Technical optimization, content architecture and improvements to the WooCommerce store of a hand-hammered copper workshop in Santa Clara del Cobre.",
+          "role": "Technical SEO and WordPress development"
+        },
+        "amevar": {
+          "title": "AMEVAR — bilingual commercial website",
+          "description": "Bilingual ES/EN website built with Next.js, Tailwind CSS and next-intl: services, projects, pricing, structured data and technical SEO from the ground up.",
+          "role": "Full design and development"
+        },
+        "meson": {
+          "title": "Mesón de la Concordia — restaurant website in Pátzcuaro",
+          "description": "Website built with Next.js and Tailwind CSS for a traditional Michoacán restaurant in the Portales of Pátzcuaro: story, hours, location, FAQs and structured data. The restaurant has since closed, but the website remains online as evidence of the work.",
+          "role": "Full design and development"
+        },
+        "templates": {
+          "title": "Website optimization for agency clients",
+          "description": "Content improvement and creation, SEO optimizations and troubleshooting on WordPress websites for international clients in industries such as real estate, signage, pest control, construction and wine, working for another company.",
+          "role": "Content, SEO and web support"
+        },
+        "health": {
+          "title": "TataLu — mobile health monitoring app",
+          "description": "Mobile app built with React Native and Firebase/Firestore to track glucose, blood pressure and medications, with real-time sync and per-user data in progress.",
+          "role": "Full mobile development"
+        },
+        "weather": {
+          "title": "ClimaMX — Android weather app",
+          "description": "Finished Android app in Kotlin for personal use by me and my close circle, with rain and temperature-change notifications, a widget, and Open-Meteo and CONAGUA data. It keeps receiving updates.",
+          "role": "Full Android development"
+        }
+      },
+      "status": {
+        "seo": "Finished · Ongoing optimization",
+        "meson": "Delivered",
+        "templates": "Agency clients",
+        "health": "In development",
+        "weather": "Personal use · Finished"
+      }
+    },
+    "stack": {
+      "eyebrow": "Tools",
+      "title": "Tech stack",
+      "subtitle": "Current main focus: WordPress websites and SEO. Plus web and mobile application development.",
+      "wordpressSeoTitle": "WordPress and SEO · Main focus",
+      "wordpressSeoText": "What I work on daily with clients: building, optimizing and ranking websites.",
+      "developmentTitle": "Web and mobile development",
+      "developmentText": "Applications with JavaScript and its ecosystem, plus Python/Django and Kotlin in projects.",
+      "workflowTitle": "Workflow and AI",
+      "workflowText": "AI as support for development, content and troubleshooting, with my own review and judgment."
+    },
+    "education": {
+      "eyebrow": "Education",
+      "title": "Education and languages",
+      "degree": "B.Eng. in Information and Communications Technology",
+      "degreeNote": "Training in software development, networks and information systems.",
+      "languagesTitle": "Languages",
+      "languages": [
+        "Spanish — native",
+        "English — B2"
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Have an opening or a project?",
+      "text": "Reach out by email or LinkedIn and let's talk. You can also download this resume as a PDF to share with your team.",
+      "email": "Send email",
+      "download": "Download resume (PDF)"
+    },
+    "footer": {
+      "tagline": "Professional resume of Luis Antonio Amezcua Vargas.",
+      "backToTop": "Back to top"
+    },
+    "cta": {
+      "profileLink": "Interested in my profile? Email me",
+      "midpointTitle": "Looking for someone with WordPress and SEO experience?",
+      "midpointText": "Tell me about the opening or project and let's talk. I reply by email; if it's urgent, WhatsApp works too.",
+      "email": "Send email",
+      "whatsapp": "WhatsApp",
+      "whatsappMessage": "Hi Luis, I saw your resume at cv.amevar.com and I'd like to talk about a job opportunity.",
+      "projectsGithub": "More code on my GitHub"
+    }
   }
 }

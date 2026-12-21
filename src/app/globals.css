@@ -126,3 +126,37 @@
     }
   }
 }
+
+/* Impresión del CV (botón "Descargar CV (PDF)"): fondo claro, sin barras ni
+   botones, para que el PDF guardado se lea como un documento. */
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #1a1a1a !important;
+  }
+
+  header,
+  footer {
+    display: none !important;
+  }
+
+  main section {
+    padding-top: 1.25rem !important;
+    padding-bottom: 1.25rem !important;
+    break-inside: avoid;
+  }
+
+  main * {
+    color: #1a1a1a !important;
+    background: transparent !important;
+    border-color: #d4d4d4 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    animation: none !important;
+  }
+
+  main a {
+    text-decoration: none !important;
+  }
+}

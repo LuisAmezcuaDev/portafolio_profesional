@@ -66,7 +66,7 @@ export type ProjectId = "fitness" | "seo" | "health" | "templates" | "weather";
 export type ProjectStatus = "completed" | "prototype" | "in-progress";
 
 /** Etiqueta de tipo de proyecto (se traduce en messages, Projects.category). */
-export type ProjectCategory = "webApp" | "seoCase" | "web" | "kotlinApp";
+export type ProjectCategory = "webApp" | "seoCase" | "web" | "kotlinApp" | "mobileApp";
 
 export interface ProjectImage {
   /** Ruta dentro de /public, por ejemplo "/images/projects/fitness-1.webp". */

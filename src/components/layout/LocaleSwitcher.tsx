@@ -11,6 +11,12 @@ interface LocaleSwitcherProps {
   groupLabel: string;
   /** Texto accesible por idioma, escrito en ese mismo idioma. */
   localeLabels: Record<Locale, string>;
+  /**
+   * Ruta fija por idioma (p. ej. el CV: /es/cv ↔ /en/resume). Sin esto, el
+   * enlace sin JavaScript lleva al inicio comercial del otro idioma y solo
+   * el clic con JavaScript traduce la URL actual.
+   */
+  paths?: Record<Locale, string>;
   className?: string;
 }
 
@@ -33,7 +39,7 @@ function currentSectionHash(): string {
  * incluidos los slugs (/es/servicios/tiendas-en-linea → /en/services/online-stores),
  * y en la página de inicio conserva la sección visible (#hash).
  */
-export function LocaleSwitcher({ currentLocale, groupLabel, localeLabels, className }: LocaleSwitcherProps) {
+export function LocaleSwitcher({ currentLocale, groupLabel, localeLabels, paths, className }: LocaleSwitcherProps) {
   const router = useRouter();
 
   function handleClick(event: MouseEvent<HTMLAnchorElement>, target: Locale) {
@@ -43,8 +49,8 @@ export function LocaleSwitcher({ currentLocale, groupLabel, localeLabels, classN
     }
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
     event.preventDefault();
-    const destination = alternatePath(window.location.pathname, target);
-    const hash = destination === homePath(target) ? currentSectionHash() : "";
+    const destination = paths?.[target] ?? alternatePath(window.location.pathname, target);
+    const hash = paths || destination === homePath(target) ? currentSectionHash() : "";
     router.push(`${destination}${hash}`);
   }
 
@@ -60,7 +66,7 @@ export function LocaleSwitcher({ currentLocale, groupLabel, localeLabels, classN
               </span>
             ) : null}
             <a
-              href={homePath(locale)}
+              href={paths?.[locale] ?? homePath(locale)}
               hrefLang={locale}
               lang={locale}
               aria-label={localeLabels[locale]}
