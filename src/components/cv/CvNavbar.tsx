@@ -1,6 +1,7 @@
 import { Download } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { cvNavigation } from "@/config/navigation";
+import { cvPath } from "@/config/routes";
 import type { Locale } from "@/i18n/routing";
 import { LocaleSwitcher } from "@/components/layout/LocaleSwitcher";
 import { Logo } from "@/components/layout/Logo";
@@ -23,6 +24,8 @@ export async function CvNavbar({ locale }: { locale: Locale }) {
     currentLocale: locale,
     groupLabel: tLocale("label"),
     localeLabels: { es: tLocale("es"), en: tLocale("en") },
+    // El selector debe quedarse en el CV: /es/cv ↔ /en/resume, nunca al inicio comercial.
+    paths: { es: cvPath("es"), en: cvPath("en") },
   };
 
   return (
