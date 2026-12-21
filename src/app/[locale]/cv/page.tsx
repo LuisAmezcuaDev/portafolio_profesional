@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -110,6 +111,8 @@ export default async function CvPage({ params }: CvPageProps) {
       <section id="top" aria-labelledby="cv-title" className="relative isolate overflow-hidden">
         <div aria-hidden="true" className="hero-halo pointer-events-none absolute inset-0 -z-10 print:hidden" />
         <div className="container-page pt-32 pb-16 sm:pt-40 sm:pb-20">
+          <div className="grid items-center gap-10 lg:grid-cols-[1.5fr_1fr]">
+            <div>
           <p className="mb-8 inline-flex w-fit items-center gap-2.5 rounded-full border border-gold/25 bg-gold/10 px-3.5 py-1.5 text-xs font-medium text-gold sm:text-sm">
             <StatusDot />
             {t("hero.badge")}
@@ -159,6 +162,18 @@ export default async function CvPage({ params }: CvPageProps) {
               </a>
             </li>
           </ul>
+            </div>
+            <figure className="mx-auto w-full max-w-sm lg:mx-0 lg:justify-self-end">
+              <Image
+                src="/images/luis-amezcua-vargas.webp"
+                alt={t("hero.photoAlt")}
+                width={800}
+                height={719}
+                priority
+                className="w-full rounded-3xl border border-gold/25 object-cover shadow-[0_24px_60px_rgb(0_0_0/0.45)]"
+              />
+            </figure>
+          </div>
 
           <dl className="mt-12 grid gap-4 sm:grid-cols-3">
             {facts.map((fact) => (
