@@ -1161,13 +1161,20 @@
       "title": "Have an opening or a project?",
       "text": "Reach out by email or LinkedIn and let's talk. You can also download this resume as a PDF to share with your team.",
       "email": "Send email",
-      "download": "Download resume (PDF)",
-      "commercial": "My commercial brand for clients is amevar.com"
+      "download": "Download resume (PDF)"
     },
     "footer": {
       "tagline": "Professional resume of Luis Antonio Amezcua Vargas.",
-      "commercial": "Commercial website: amevar.com",
       "backToTop": "Back to top"
+    },
+    "cta": {
+      "profileLink": "Interested in my profile? Email me",
+      "midpointTitle": "Looking for someone with WordPress and SEO experience?",
+      "midpointText": "Tell me about the opening or project and let's talk. I reply by email; if it's urgent, WhatsApp works too.",
+      "email": "Send email",
+      "whatsapp": "WhatsApp",
+      "whatsappMessage": "Hi Luis, I saw your resume at cv.amevar.com and I'd like to talk about a job opportunity.",
+      "projectsGithub": "More code on my GitHub"
     }
   }
 }

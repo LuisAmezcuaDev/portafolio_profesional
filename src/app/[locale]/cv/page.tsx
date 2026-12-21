@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ArrowDown, ArrowUpRight, Check, Download, GraduationCap, Languages, Mail } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Check, Download, GraduationCap, Languages, Mail, MessageCircle } from "lucide-react";
 import { getProject } from "@/config/content";
 import { cvExperience, cvProjectLinks, cvProjectOrder, cvStack } from "@/config/cv";
 import { siteConfig } from "@/config/site";
 import { routing } from "@/i18n/routing";
-import { externalLinkProps, getSameAs } from "@/lib/utils";
+import { externalLinkProps, getSameAs, whatsappUrl } from "@/lib/utils";
 import { Badge, StatusDot } from "@/components/ui/Badge";
 import { BentoCard, CardIcon } from "@/components/ui/BentoCard";
 import { ButtonLink } from "@/components/ui/Button";
@@ -69,6 +69,7 @@ export default async function CvPage({ params }: CvPageProps) {
   const paragraphs = t.raw("profile.paragraphs") as string[];
   const languages = t.raw("education.languages") as string[];
   const facts = ["education", "experience", "mode"] as const;
+  const whatsapp = whatsappUrl(t("cta.whatsappMessage"));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -180,6 +181,15 @@ export default async function CvPage({ params }: CvPageProps) {
             {paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
+            <p className="print:hidden">
+              <a
+                href={`mailto:${siteConfig.contact.email}`}
+                className="inline-flex items-center gap-2 text-base font-semibold text-ice transition-colors hover:text-accent"
+              >
+                {t("cta.profileLink")}
+                <ArrowRight size={16} aria-hidden="true" className="text-accent" />
+              </a>
+            </p>
           </div>
           <ul className="space-y-3">
             {pillars.map((pillar) => (
@@ -244,6 +254,35 @@ export default async function CvPage({ params }: CvPageProps) {
             );
           })}
         </div>
+      </section>
+
+      {/* ---------- CTA intermedio: correo principal, WhatsApp secundario ---------- */}
+      <section aria-labelledby="cta-intermedio-title" className="container-page pb-16 print:hidden sm:pb-20">
+        <BentoCard featured className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+          <div className="max-w-xl">
+            <h2 id="cta-intermedio-title" className="text-2xl font-bold tracking-tight text-balance text-ice">
+              {t("cta.midpointTitle")}
+            </h2>
+            <p className="mt-2 leading-relaxed">{t("cta.midpointText")}</p>
+          </div>
+          <div className="flex flex-col gap-3 sm:flex-row md:shrink-0">
+            <ButtonLink href={`mailto:${siteConfig.contact.email}`} size="lg" icon={<Mail size={18} aria-hidden="true" />}>
+              {t("cta.email")}
+            </ButtonLink>
+            {whatsapp ? (
+              <ButtonLink
+                href={whatsapp}
+                external
+                newTabLabel={tCommon("opensInNewTab")}
+                variant="secondary"
+                size="lg"
+                icon={<MessageCircle size={18} aria-hidden="true" />}
+              >
+                {t("cta.whatsapp")}
+              </ButtonLink>
+            ) : null}
+          </div>
+        </BentoCard>
       </section>
 
       {/* ---------- Proyectos ---------- */}
@@ -313,6 +352,18 @@ export default async function CvPage({ params }: CvPageProps) {
             );
           })}
         </div>
+        <p className="mt-8 print:hidden">
+          <a
+            href={siteConfig.social.github}
+            className="inline-flex items-center gap-2 font-semibold text-ice transition-colors hover:text-accent"
+            {...externalLinkProps}
+          >
+            <GitHubIcon size={17} className="text-accent" />
+            {t("cta.projectsGithub")}
+            <ArrowUpRight size={15} aria-hidden="true" />
+            <span className="sr-only">({tCommon("opensInNewTab")})</span>
+          </a>
+        </p>
       </section>
 
       {/* ---------- Stack ---------- */}
@@ -396,15 +447,22 @@ export default async function CvPage({ params }: CvPageProps) {
             <ButtonLink href={`mailto:${siteConfig.contact.email}`} size="lg" icon={<Mail size={18} aria-hidden="true" />}>
               {t("contact.email")}
             </ButtonLink>
+            {whatsapp ? (
+              <ButtonLink
+                href={whatsapp}
+                external
+                newTabLabel={tCommon("opensInNewTab")}
+                variant="secondary"
+                size="lg"
+                icon={<MessageCircle size={18} aria-hidden="true" />}
+              >
+                {t("cta.whatsapp")}
+              </ButtonLink>
+            ) : null}
             <PrintButton size="lg" variant="secondary" icon={<Download size={18} aria-hidden="true" />}>
               {t("contact.download")}
             </PrintButton>
           </div>
-          <p className="mt-6 text-sm print:hidden">
-            <a href={siteConfig.url} className="font-medium text-ice transition-colors hover:text-accent" {...externalLinkProps}>
-              {t("contact.commercial")}
-            </a>
-          </p>
         </BentoCard>
       </section>
     </>

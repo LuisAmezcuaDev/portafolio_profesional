@@ -15,11 +15,6 @@ export async function CvFooter({ locale }: { locale: Locale }) {
         <div className="max-w-sm">
           <Logo href="#top" label={t("nav.brandHome")} />
           <p className="mt-4 text-sm leading-relaxed">{t("footer.tagline")}</p>
-          <p className="mt-2 text-sm">
-            <a href={siteConfig.url} className="font-medium text-ice transition-colors hover:text-accent" {...externalLinkProps}>
-              {t("footer.commercial")}
-            </a>
-          </p>
         </div>
 
         <ul className="grid gap-2.5 text-sm">

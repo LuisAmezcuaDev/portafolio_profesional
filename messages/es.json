@@ -1160,13 +1160,20 @@
       "title": "¿Tienes una vacante o un proyecto?",
       "text": "Escríbeme por correo o LinkedIn y platicamos. También puedes descargar este CV en PDF para compartirlo con tu equipo.",
       "email": "Enviar correo",
-      "download": "Descargar CV (PDF)",
-      "commercial": "Mi marca comercial para clientes es amevar.com"
+      "download": "Descargar CV (PDF)"
     },
     "footer": {
       "tagline": "CV profesional de Luis Antonio Amezcua Vargas.",
-      "commercial": "Sitio comercial: amevar.com",
       "backToTop": "Volver arriba"
+    },
+    "cta": {
+      "profileLink": "¿Te interesa mi perfil? Escríbeme por correo",
+      "midpointTitle": "¿Buscas a alguien con experiencia en WordPress y SEO?",
+      "midpointText": "Cuéntame de la vacante o del proyecto y platicamos. Respondo por correo; si urge, también por WhatsApp.",
+      "email": "Enviar correo",
+      "whatsapp": "WhatsApp",
+      "whatsappMessage": "Hola Luis, vi tu CV en cv.amevar.com y me gustaría platicar sobre una oportunidad laboral.",
+      "projectsGithub": "Más código en mi GitHub"
     }
   }
 }
