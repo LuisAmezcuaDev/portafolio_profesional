@@ -107,7 +107,6 @@ export const cvStack = {
     "IA aplicada a desarrollo y contenidos",
     "Git",
     "GitHub",
-    "Vercel",
     "Railway",
     "Render",
     "Postman",

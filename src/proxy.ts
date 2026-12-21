@@ -54,7 +54,7 @@ export default function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Excluye API, archivos internos de Next, Vercel y cualquier archivo con extensión
+  // Excluye API, archivos internos de Next y cualquier archivo con extensión
   // (sitemap.xml, robots.txt, imágenes, manifest, etc.) y el icono generado /apple-icon.
   matcher: "/((?!api|_next|_vercel|apple-icon|.*\\..*).*)",
 };
