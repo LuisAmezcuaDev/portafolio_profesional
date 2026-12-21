@@ -29,7 +29,7 @@ export const cvExperience = [
   {
     id: "meson",
     url: "https://mesondelaconcordia.com/",
-    stack: ["Next.js", "React", "Tailwind CSS", "JavaScript", "SEO técnico", "Datos estructurados"],
+    stack: ["Next.js", "React", "Tailwind CSS", "JavaScript", "SEO técnico", "Datos estructurados", "Cloudflare"],
   },
 ] as const;
 
@@ -108,6 +108,7 @@ export const cvStack = {
     "Git",
     "GitHub",
     "Railway",
+    "Cloudflare",
     "Render",
     "Postman",
   ],

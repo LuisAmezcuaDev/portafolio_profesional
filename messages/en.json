@@ -1083,6 +1083,7 @@
           "bullets": [
             "Full development of the restaurant website with Next.js and Tailwind CSS: story, hours, location, FAQs and contact.",
             "Technical SEO from the ground up: semantic structure, metadata and restaurant structured data.",
+            "Domain and DNS managed with Cloudflare.",
             "Website delivered and published; the restaurant later closed, but the website remains online."
           ]
         }

@@ -139,7 +139,7 @@ export const stackGroups: readonly StackGroup[] = [
   {
     id: "workflow",
     icon: Workflow,
-    items: ["Git", "GitHub", "Railway", "Render", "Postman"],
+    items: ["Git", "GitHub", "Railway", "Cloudflare", "Render", "Postman"],
     layout: "lg:col-span-5",
   },
 ];
