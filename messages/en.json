@@ -1020,7 +1020,7 @@
       "facts": {
         "education": {
           "label": "Education",
-          "value": "ICT Engineering"
+          "value": "ICT Engineering · Class of 2024"
         },
         "experience": {
           "label": "Experience",
@@ -1030,7 +1030,8 @@
           "label": "Work mode",
           "value": "Mexico · Remote"
         }
-      }
+      },
+      "photoAlt": "Professional portrait of Luis Antonio Amezcua Vargas"
     },
     "profile": {
       "eyebrow": "Profile",
@@ -1150,7 +1151,7 @@
       "eyebrow": "Education",
       "title": "Education and languages",
       "degree": "B.Eng. in Information and Communications Technology",
-      "degreeNote": "Training in software development, networks and information systems.",
+      "degreeNote": "Instituto Tecnológico Superior de Pátzcuaro · Class of 2024. Training in software development, networks and information systems.",
       "languagesTitle": "Languages",
       "languages": [
         "Spanish — native",

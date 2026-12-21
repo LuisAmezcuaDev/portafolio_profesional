@@ -1019,7 +1019,7 @@
       "facts": {
         "education": {
           "label": "Formación",
-          "value": "Ingeniería en TIC"
+          "value": "Ingeniería en TIC · Egreso 2024"
         },
         "experience": {
           "label": "Experiencia",
@@ -1029,7 +1029,8 @@
           "label": "Modalidad",
           "value": "México · Remoto"
         }
-      }
+      },
+      "photoAlt": "Retrato profesional de Luis Antonio Amezcua Vargas"
     },
     "profile": {
       "eyebrow": "Perfil",
@@ -1149,7 +1150,7 @@
       "eyebrow": "Formación",
       "title": "Educación e idiomas",
       "degree": "Ingeniería en Tecnologías de la Información y Comunicaciones",
-      "degreeNote": "Formación en desarrollo de software, redes y sistemas de información.",
+      "degreeNote": "Instituto Tecnológico Superior de Pátzcuaro · Egreso 2024. Formación en desarrollo de software, redes y sistemas de información.",
       "languagesTitle": "Idiomas",
       "languages": [
         "Español — nativo",
