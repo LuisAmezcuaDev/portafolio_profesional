@@ -7,6 +7,7 @@ import { ArrowDown, ArrowRight, ArrowUpRight, Check, Download, GraduationCap, La
 import { getProject } from "@/config/content";
 import { cvExperience, cvProjectLinks, cvProjectOrder, cvStack } from "@/config/cv";
 import { siteConfig } from "@/config/site";
+import { cvPhotoDataUri } from "@/config/photo";
 import { routing } from "@/i18n/routing";
 import { externalLinkProps, getSameAs, whatsappUrl } from "@/lib/utils";
 import { Badge, StatusDot } from "@/components/ui/Badge";
@@ -165,7 +166,7 @@ export default async function CvPage({ params }: CvPageProps) {
             </div>
             <figure className="mx-auto w-full max-w-sm lg:mx-0 lg:justify-self-end">
               <Image
-                src="/images/luis-amezcua-vargas.webp"
+                src={cvPhotoDataUri}
                 alt={t("hero.photoAlt")}
                 width={800}
                 height={719}
