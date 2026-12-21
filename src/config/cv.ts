@@ -20,6 +20,13 @@ export const cvExperience = [
     stack: ["WordPress", "WooCommerce", "Elementor", "Rank Math", "Google Search Console", "GA4"],
   },
   {
+    id: "agency",
+    // Clientes atendidos a través de otra empresa: no se nombran ni enlazan
+    // hasta tener permiso de la empresa o de los clientes.
+    url: null,
+    stack: ["WordPress", "SEO de contenidos", "Optimización web", "Resolución de problemas"],
+  },
+  {
     id: "amevar",
     url: "https://amevar.com",
     stack: ["Next.js", "JavaScript", "WordPress", "WooCommerce", "SEO técnico"],
@@ -34,18 +41,21 @@ export type CvExperienceId = (typeof cvExperience)[number]["id"];
  * El proyecto "seo" se presenta en el CV como Copper Delux (con permiso),
  * mientras en el sitio comercial sigue anonimizado.
  */
-export const cvProjectOrder: ReadonlyArray<ProjectId | "amevar"> = [
+export const cvProjectOrder: ReadonlyArray<ProjectId | "amevar" | "meson"> = [
   "seo",
+  "meson",
   "amevar",
-  "fitness",
-  "health",
-  "weather",
   "templates",
+  "health",
+  "fitness",
+  "weather",
 ];
 
 /** Enlace público de cada proyecto en el CV. Null = se enlaza el perfil de GitHub. */
-export const cvProjectLinks: Record<ProjectId | "amevar", string | null> = {
+export const cvProjectLinks: Record<ProjectId | "amevar" | "meson", string | null> = {
   seo: "https://artesaniascopperdelux.com",
+  // Restaurante ya cerrado, pero el sitio sigue en línea como evidencia del trabajo.
+  meson: "https://mesondelaconcordia.com/",
   amevar: "https://amevar.com",
   fitness: null,
   health: null,
@@ -53,33 +63,48 @@ export const cvProjectLinks: Record<ProjectId | "amevar", string | null> = {
   templates: null,
 };
 
-/** Stack del CV, ordenado por nivel real: principal vs. en uso en proyectos. */
+/**
+ * Stack del CV por enfoque, como lo pidió Luis:
+ * 1) WordPress y SEO (enfoque principal actual), 2) desarrollo web y móvil,
+ * 3) flujo de trabajo con IA y herramientas.
+ * TypeScript va en desarrollo como tecnología en uso, no como dominio:
+ * Luis programa en JavaScript.
+ */
 export const cvStack = {
-  primary: [
-    "JavaScript",
-    "HTML5",
-    "CSS3",
+  wordpressSeo: [
     "WordPress",
     "WooCommerce",
+    "Elementor",
     "Rank Math",
+    "SEO técnico",
+    "SEO de contenidos",
+    "Arquitectura de contenidos",
+    "Datos estructurados (Schema)",
     "Google Search Console",
     "Google Analytics 4",
-    "Git",
-    "GitHub",
+    "Google Business Profile",
+    "Optimización de velocidad",
   ],
-  // TypeScript va aquí, no en principal: Luis programa en JavaScript y lo usa
-  // dentro de proyectos Next.js. Declararlo como dominio no se sostiene en entrevista.
-  inUse: [
+  development: [
+    "JavaScript",
     "Next.js",
     "React",
+    "React Native",
     "Tailwind CSS",
+    "HTML5",
+    "CSS3",
+    "Firebase / Firestore",
     "TypeScript",
     "Python",
     "Django",
     "HTMX",
     "Kotlin",
-    "Elementor",
-    "Google Business Profile",
+  ],
+  workflow: [
+    "IA aplicada a desarrollo y contenidos",
+    "Git",
+    "GitHub",
+    "Vercel",
     "Railway",
     "Render",
     "Postman",

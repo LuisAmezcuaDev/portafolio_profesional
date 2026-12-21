@@ -92,7 +92,7 @@ export default async function CvPage({ params }: CvPageProps) {
         url: CV_URL,
         email: `mailto:${siteConfig.contact.email}`,
         sameAs: getSameAs(),
-        knowsAbout: [...cvStack.primary, ...cvStack.inUse],
+        knowsAbout: [...cvStack.wordpressSeo, ...cvStack.development, ...cvStack.workflow],
         worksFor: { "@type": "Organization", name: "Copper Delux", url: "https://artesaniascopperdelux.com" },
       },
     ],
@@ -213,6 +213,7 @@ export default async function CvPage({ params }: CvPageProps) {
                       {t(`experience.items.${job.id}.place`)} · {t(`experience.items.${job.id}.period`)}
                     </p>
                   </div>
+                  {job.url ? (
                   <a
                     href={job.url}
                     className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-4 py-2 text-sm font-semibold text-ice transition-colors hover:border-accent/50 hover:text-accent print:hidden"
@@ -222,6 +223,7 @@ export default async function CvPage({ params }: CvPageProps) {
                     <ArrowUpRight size={15} aria-hidden="true" />
                     <span className="sr-only">({tCommon("opensInNewTab")})</span>
                   </a>
+                  ) : null}
                 </div>
                 <ul className="mt-6 space-y-3 leading-relaxed">
                   {bullets.map((bullet) => (
@@ -254,22 +256,37 @@ export default async function CvPage({ params }: CvPageProps) {
         />
         <div className="grid gap-6 md:grid-cols-2">
           {cvProjectOrder.map((id) => {
-            const isAmevar = id === "amevar";
-            const project = isAmevar ? null : getProject(id);
-            const title = isAmevar || id === "seo" ? t(`projects.items.${id}.title`) : tProjects(`items.${id}.title`);
-            const description =
-              isAmevar || id === "seo" ? t(`projects.items.${id}.description`) : tProjects(`items.${id}.description`);
-            const stack = isAmevar ? ["Next.js", "Tailwind CSS", "next-intl", "TypeScript"] : (project?.stack ?? []);
+            const isCustom = id === "amevar" || id === "meson";
+            const hasOverride = isCustom || id === "seo" || id === "templates" || id === "health";
+            const project = isCustom ? null : getProject(id);
+            const title = hasOverride ? t(`projects.items.${id}.title`) : tProjects(`items.${id}.title`);
+            const description = hasOverride
+              ? t(`projects.items.${id}.description`)
+              : tProjects(`items.${id}.description`);
+            const stack =
+              id === "amevar"
+                ? ["Next.js", "React", "Tailwind CSS", "next-intl", "TypeScript"]
+                : id === "meson"
+                  ? ["Next.js", "React", "Tailwind CSS", "JavaScript", "SEO técnico"]
+                  : id === "templates"
+                    ? ["WordPress", "SEO de contenidos", "Optimización web"]
+                    : (project?.stack ?? []);
+            const statusLabel =
+              id === "seo" || id === "meson" || id === "templates" || id === "health"
+                ? t(`projects.status.${id}`)
+                : project
+                  ? tProjects(`status.${project.status}`)
+                  : null;
             const link = cvProjectLinks[id];
             const href = link ?? siteConfig.social.github;
 
             return (
-              <BentoCard key={id} as="article" featured={id === "seo" || isAmevar} className="flex flex-col">
+              <BentoCard key={id} as="article" featured={id === "seo" || id === "meson"} className="flex flex-col">
                 <div className="flex items-start justify-between gap-4">
                   <h3 className="text-lg font-bold text-balance text-ice">{title}</h3>
-                  {project ? <Badge tone="outline">{tProjects(`status.${project.status}`)}</Badge> : null}
+                  {statusLabel ? <Badge tone="outline">{statusLabel}</Badge> : null}
                 </div>
-                {isAmevar || id === "seo" ? (
+                {hasOverride ? (
                   <p className="mt-2 text-sm font-semibold text-gold">{t(`projects.items.${id}.role`)}</p>
                 ) : null}
                 <p className="mt-3 flex-1 leading-relaxed">{description}</p>
@@ -302,10 +319,10 @@ export default async function CvPage({ params }: CvPageProps) {
         <SectionHeading id="stack-title" eyebrow={t("stack.eyebrow")} title={t("stack.title")} subtitle={t("stack.subtitle")} />
         <div className="grid gap-6 lg:grid-cols-2">
           <BentoCard featured>
-            <h3 className="text-lg font-bold text-ice">{t("stack.primaryTitle")}</h3>
-            <p className="mt-2 text-sm leading-relaxed">{t("stack.primaryText")}</p>
+            <h3 className="text-lg font-bold text-ice">{t("stack.wordpressSeoTitle")}</h3>
+            <p className="mt-2 text-sm leading-relaxed">{t("stack.wordpressSeoText")}</p>
             <ul className="mt-5 flex flex-wrap gap-2">
-              {cvStack.primary.map((item) => (
+              {cvStack.wordpressSeo.map((item) => (
                 <Badge key={item} as="li" tone="accent">
                   {item}
                 </Badge>
@@ -313,11 +330,22 @@ export default async function CvPage({ params }: CvPageProps) {
             </ul>
           </BentoCard>
           <BentoCard>
-            <h3 className="text-lg font-bold text-ice">{t("stack.inUseTitle")}</h3>
-            <p className="mt-2 text-sm leading-relaxed">{t("stack.inUseText")}</p>
+            <h3 className="text-lg font-bold text-ice">{t("stack.developmentTitle")}</h3>
+            <p className="mt-2 text-sm leading-relaxed">{t("stack.developmentText")}</p>
             <ul className="mt-5 flex flex-wrap gap-2">
-              {cvStack.inUse.map((item) => (
+              {cvStack.development.map((item) => (
                 <Badge key={item} as="li">
+                  {item}
+                </Badge>
+              ))}
+            </ul>
+          </BentoCard>
+          <BentoCard className="lg:col-span-2">
+            <h3 className="text-lg font-bold text-ice">{t("stack.workflowTitle")}</h3>
+            <p className="mt-2 text-sm leading-relaxed">{t("stack.workflowText")}</p>
+            <ul className="mt-5 flex flex-wrap gap-2">
+              {cvStack.workflow.map((item) => (
+                <Badge key={item} as="li" tone="success">
                   {item}
                 </Badge>
               ))}

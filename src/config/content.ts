@@ -67,9 +67,10 @@ export const projects: readonly ProjectDefinition[] = [
     id: "health",
     icon: HeartPulse,
     status: "prototype",
-    category: "webApp",
+    category: "mobileApp",
     featured: true,
-    stack: ["Python", "Django", "HTML", "CSS", "JavaScript"],
+    // TataLu: app móvil en React Native + Firebase (no es aplicación web).
+    stack: ["React Native", "JavaScript", "Firebase", "Firestore"],
     repository: { type: "profile" },
     screenshots: [],
     demoUrl: null,

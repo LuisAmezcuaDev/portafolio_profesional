@@ -480,10 +480,10 @@
         "imageAlt": "Captura de un panel de seguimiento SEO"
       },
       "health": {
-        "title": "Sistema de Monitoreo de Salud y Medicación",
-        "description": "Aplicación web diseñada para el registro histórico de presión arterial, niveles de glucosa y control de horarios de medicamentos.",
-        "challenge": "Ordena el historial de mediciones y los horarios de medicación en una sola herramienta.",
-        "imageAlt": "Captura del prototipo de monitoreo de salud"
+        "title": "TataLu — App Móvil de Monitoreo de Salud",
+        "description": "Aplicación móvil en React Native con Firebase para el registro de glucosa, presión arterial y control de medicamentos.",
+        "challenge": "Ordena el historial de mediciones y los horarios de medicación en una sola herramienta móvil.",
+        "imageAlt": "Captura de la app móvil de monitoreo de salud"
       },
       "templates": {
         "title": "Plantillas Web Optimizadas para SEO y Proyectos Independientes",
@@ -502,7 +502,8 @@
       "webApp": "Aplicación web",
       "seoCase": "Caso SEO · 1 año",
       "web": "Desarrollo web",
-      "kotlinApp": "App en Kotlin"
+      "kotlinApp": "App en Kotlin",
+      "mobileApp": "App móvil"
     },
     "viewProject": "Ver proyecto",
     "viewAll": "Ver más proyectos",
@@ -1053,12 +1054,24 @@
           "role": "SEO técnico y desarrollo WordPress",
           "org": "Copper Delux — Artesanías de cobre",
           "place": "Santa Clara del Cobre, Michoacán",
-          "period": "Proyecto en curso",
+          "period": "Sitio terminado · Optimización continua",
           "bullets": [
-            "Construcción y ajuste de la página de inicio y de contacto en Elementor: hero, categorías, historia del taller, proceso de elaboración, testimonios y pie de página.",
+            "Sitio web terminado y en producción; actualmente me encargo de su optimización continua: página de inicio y de contacto en Elementor (hero, categorías, historia del taller, proceso, testimonios y pie de página).",
             "SEO on-page con Rank Math: título, meta descripción y palabra clave principal de la homepage, además de preguntas frecuentes con datos estructurados FAQPage.",
             "Consistencia de datos de contacto (NAP) en todo el sitio y revisión de enlaces de WhatsApp, teléfono y correo.",
             "Trabajo sobre una tienda WooCommerce en producción, con respaldo previo y verificación de cambios en incógnito y en móvil."
+          ]
+        },
+        "agency": {
+          "role": "Optimización web y de contenidos",
+          "org": "Clientes internacionales a través de una agencia",
+          "place": "Remoto",
+          "period": "Etapa anterior",
+          "bullets": [
+            "Mejora de contenidos existentes y creación de contenido nuevo para sitios de clientes de distintos sectores: inmobiliaria, señalización, control de plagas, construcción y vino.",
+            "Optimizaciones SEO y de rendimiento sobre sitios WordPress ya publicados.",
+            "Resolución de problemas en sitios en producción: ajustes de diseño, enlaces, formularios y errores visibles para el visitante.",
+            "Trabajo realizado como parte del equipo de otra empresa; por eso los clientes no se nombran en este CV."
           ]
         },
         "amevar": {
@@ -1090,17 +1103,40 @@
           "title": "AMEVAR — sitio comercial bilingüe",
           "description": "Sitio bilingüe ES/EN con Next.js, Tailwind CSS y next-intl: servicios, proyectos, precios, datos estructurados y SEO técnico desde la base.",
           "role": "Diseño y desarrollo completo"
+        },
+        "meson": {
+          "title": "Mesón de la Concordia — sitio para restaurante en Pátzcuaro",
+          "description": "Sitio web desarrollado con Next.js y Tailwind CSS para un restaurante de cocina tradicional michoacana en los Portales de Pátzcuaro: historia, horarios, ubicación, preguntas frecuentes y datos estructurados. El establecimiento ya cerró, pero el sitio sigue en línea como evidencia del trabajo.",
+          "role": "Diseño y desarrollo completo"
+        },
+        "templates": {
+          "title": "Optimización de sitios para clientes de agencia",
+          "description": "Mejora y creación de contenidos, optimizaciones SEO y resolución de problemas en sitios WordPress de clientes internacionales de sectores como inmobiliaria, señalización, control de plagas, construcción y vino, trabajando para otra empresa.",
+          "role": "Contenidos, SEO y soporte web"
+        },
+        "health": {
+          "title": "TataLu — app móvil de monitoreo de salud",
+          "description": "Aplicación móvil en React Native con Firebase/Firestore para registrar glucosa, presión arterial y medicamentos, con sincronización en tiempo real y datos por usuario en evolución.",
+          "role": "Desarrollo móvil completo"
         }
+      },
+      "status": {
+        "seo": "Terminado · Optimización",
+        "meson": "Entregado",
+        "templates": "Clientes de agencia",
+        "health": "En desarrollo"
       }
     },
     "stack": {
       "eyebrow": "Herramientas",
       "title": "Stack técnico",
-      "subtitle": "Ordenado por nivel real de uso, no por moda.",
-      "primaryTitle": "Principal",
-      "primaryText": "Lo que uso a diario y puedo defender en entrevista técnica.",
-      "inUseTitle": "En uso en proyectos",
-      "inUseText": "Tecnologías presentes en mis proyectos actuales, en fortalecimiento continuo."
+      "subtitle": "Enfoque principal actual: sitios WordPress y SEO. Además, desarrollo de aplicaciones web y móviles.",
+      "wordpressSeoTitle": "WordPress y SEO · Enfoque principal",
+      "wordpressSeoText": "Lo que trabajo a diario con clientes: construir, optimizar y posicionar sitios.",
+      "developmentTitle": "Desarrollo web y móvil",
+      "developmentText": "Aplicaciones con JavaScript y su ecosistema, más Python/Django y Kotlin en proyectos.",
+      "workflowTitle": "Flujo de trabajo e IA",
+      "workflowText": "Uso de IA como apoyo en desarrollo, contenidos y resolución de problemas, con revisión y criterio propio."
     },
     "education": {
       "eyebrow": "Formación",
@@ -1110,7 +1146,7 @@
       "languagesTitle": "Idiomas",
       "languages": [
         "Español — nativo",
-        "Inglés — técnico (lectura y escritura)"
+        "Inglés — B2"
       ]
     },
     "contact": {
